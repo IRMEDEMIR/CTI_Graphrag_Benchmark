@@ -1,0 +1,50 @@
+[
+    {
+        "system": "Classic RAG",
+        "question": "Which vulnerability was exploited by APT29?",
+        "answer": "APT29 exploited CVE-2023-23397 in Microsoft Outlook [CTI-001].",
+        "retrieved_report_ids": [
+            "CTI-001",
+            "CTI-005"
+        ],
+        "retrieved_document_count": 2,
+        "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+        "context_characters": 320,
+        "indexing_time_seconds": 1.5800756999960868,
+        "retrieval_time_seconds": 0.3323073000065051,
+        "generation_time_seconds": 0.5589345000043977,
+        "total_time_seconds": 0.8912555999995675,
+        "usage_metadata": {
+            "input_tokens": 192,
+            "output_tokens": 27,
+            "total_tokens": 219,
+            "input_token_details": {
+                "cache_read": 0
+            }
+        }
+    },
+    {
+        "system": "Classic RAG",
+        "question": "What mitigation measures can reduce the risk of forced authentication attacks associated with APT29?",
+        "answer": "Based on the provided context, organizations can reduce the risk of forced authentication risks by:\n* Restricting outbound SMB traffic, especially TCP port 445 [CTI-004].\n* Applying appropriate account protection policies [CTI-004].",
+        "retrieved_report_ids": [
+            "CTI-001",
+            "CTI-004"
+        ],
+        "retrieved_document_count": 2,
+        "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+        "context_characters": 360,
+        "indexing_time_seconds": 1.5800756999960868,
+        "retrieval_time_seconds": 0.3141107999981614,
+        "generation_time_seconds": 0.4944995999976527,
+        "total_time_seconds": 0.8086221999983536,
+        "usage_metadata": {
+            "input_tokens": 191,
+            "output_tokens": 55,
+            "total_tokens": 246,
+            "input_token_details": {
+                "cache_read": 0
+            }
+        }
+    }
+]

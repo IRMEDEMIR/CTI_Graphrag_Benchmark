@@ -1,0 +1,154 @@
+[
+    {
+        "system": "GraphRAG",
+        "question": "Which vulnerability was exploited by APT29?",
+        "answer": "Based on the provided context, APT29 exploited CVE-2023-23397 [CTI-001].",
+        "seed_entities": [
+            "APT29"
+        ],
+        "retrieved_report_ids": [
+            "CTI-001",
+            "CTI-002"
+        ],
+        "retrieved_document_count": 2,
+        "candidate_report_count": 2,
+        "report_scores": {
+            "CTI-001": 1.0,
+            "CTI-002": 0.5
+        },
+        "retrieved_edges": [
+            {
+                "subject": "APT29",
+                "relation": "EXPLOITS",
+                "object": "CVE-2023-23397",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "distance": 0
+            },
+            {
+                "subject": "APT29",
+                "relation": "TARGETS",
+                "object": "microsoft outlook",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "distance": 0
+            },
+            {
+                "subject": "CVE-2023-23397",
+                "relation": "ENABLES",
+                "object": "credential theft",
+                "source_id": "CTI-001",
+                "evidence": "The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "distance": 1
+            },
+            {
+                "subject": "CVE-2023-23397",
+                "relation": "AFFECTS",
+                "object": "microsoft outlook",
+                "source_id": "CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "distance": 1
+            },
+            {
+                "subject": "CVE-2023-23397",
+                "relation": "EXPLOIT_RESULTS_IN",
+                "object": "ntlm hashes",
+                "source_id": "CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "distance": 1
+            }
+        ],
+        "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+        "context_characters": 315,
+        "indexing_time_seconds": 4.9500490999926114,
+        "graph_loading_time_seconds": 0.008729900000616908,
+        "retrieval_time_seconds": 0.001018299997667782,
+        "generation_time_seconds": 0.5814399999944726,
+        "total_time_seconds": 0.5824639000056777,
+        "usage_metadata": {
+            "input_tokens": 187,
+            "output_tokens": 30,
+            "total_tokens": 217,
+            "input_token_details": {
+                "cache_read": 0
+            }
+        }
+    },
+    {
+        "system": "GraphRAG",
+        "question": "What mitigation measures can reduce the risk of forced authentication attacks associated with APT29?",
+        "answer": "Based on the provided context, organizations can reduce forced authentication risks by:\n\n* Restricting outbound SMB traffic, especially TCP port 445 [CTI-004].\n* Applying appropriate account protection policies [CTI-004].",
+        "seed_entities": [
+            "APT29",
+            "T1187"
+        ],
+        "retrieved_report_ids": [
+            "CTI-001",
+            "CTI-004"
+        ],
+        "retrieved_document_count": 2,
+        "candidate_report_count": 3,
+        "report_scores": {
+            "CTI-001": 1.0,
+            "CTI-002": 0.5,
+            "CTI-004": 1.0
+        },
+        "retrieved_edges": [
+            {
+                "subject": "APT29",
+                "relation": "EXPLOITS",
+                "object": "CVE-2023-23397",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "distance": 0
+            },
+            {
+                "subject": "APT29",
+                "relation": "TARGETS",
+                "object": "microsoft outlook",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "distance": 0
+            },
+            {
+                "subject": "CVE-2023-23397",
+                "relation": "ENABLES",
+                "object": "credential theft",
+                "source_id": "CTI-001",
+                "evidence": "The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "distance": 1
+            },
+            {
+                "subject": "restricting outbound smb traffic, especially tcp port 445",
+                "relation": "MITIGATES",
+                "object": "T1187",
+                "source_id": "CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "distance": 0
+            },
+            {
+                "subject": "applying appropriate account protection policies",
+                "relation": "MITIGATES",
+                "object": "T1187",
+                "source_id": "CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "distance": 0
+            }
+        ],
+        "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+        "context_characters": 360,
+        "indexing_time_seconds": 4.9500490999926114,
+        "graph_loading_time_seconds": 0.008729900000616908,
+        "retrieval_time_seconds": 0.0001824999926611781,
+        "generation_time_seconds": 0.42058629999519326,
+        "total_time_seconds": 0.4207734999945387,
+        "usage_metadata": {
+            "input_tokens": 191,
+            "output_tokens": 52,
+            "total_tokens": 243,
+            "input_token_details": {
+                "cache_read": 0
+            }
+        }
+    }
+]
