@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": "CTI-001",
+    "title": "APT29 and CVE-2023-23397",
+    "date": "2024",
+    "source": "APT29 threat intelligence report",
+    "text": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": "CTI-002",
+    "title": "CVE-2023-23397 Outlook Vulnerability",
+    "date": "2023",
+    "source": "CVE-2023-23397 vulnerability report",
+    "text": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": "CTI-003",
+    "title": "NTLM Hash Theft and T1187",
+    "date": "2023",
+    "source": "MITRE ATT&CK",
+    "text": "An attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": "CTI-004",
+    "title": "Mitigations Against Forced Authentication",
+    "date": "2023",
+    "source": "Security mitigation report",
+    "text": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": "CTI-005",
+    "title": "APT41 and Log4Shell",
+    "date": "2021",
+    "source": "APT41 threat intelligence report",
+    "text": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+    "entities": [],
+    "relations": []
+  },
+  {
+    "id": "CTI-006",
+    "title": "Log4j JNDI Injection and Mitigation",
+    "date": "2021",
+    "source": "Log4j vulnerability report",
+    "text": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+    "entities": [],
+    "relations": []
+  }
+]

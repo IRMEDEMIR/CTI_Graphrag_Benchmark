@@ -1,0 +1,183 @@
+
+[
+    {
+        "id": "Q001",
+        "category": "single_hop",
+        "question": "Which vulnerability was exploited by APT29?",
+        "ground_truth": "APT29 exploited CVE-2023-23397.",
+        "relevant_report_ids": ["CTI-001"],
+        "answerable": true,
+        "required_facts": ["CVE-2023-23397"]
+    },
+    {
+        "id": "Q002",
+        "category": "single_hop",
+        "question": "Which software is affected by CVE-2023-23397?",
+        "ground_truth": "Microsoft Outlook.",
+        "relevant_report_ids": ["CTI-001", "CTI-002"],
+        "answerable": true,
+        "required_facts": ["Microsoft Outlook"]
+    },
+    {
+        "id": "Q003",
+        "category": "single_hop",
+        "question": "What is another name for APT29?",
+        "ground_truth": "Midnight Blizzard.",
+        "relevant_report_ids": ["CTI-001"],
+        "answerable": true,
+        "required_facts": ["Midnight Blizzard"]
+    },
+    {
+        "id": "Q004",
+        "category": "single_hop",
+        "question": "Which CVE identifier corresponds to Log4Shell?",
+        "ground_truth": "CVE-2021-44228.",
+        "relevant_report_ids": ["CTI-005"],
+        "answerable": true,
+        "required_facts": ["CVE-2021-44228"]
+    },
+    {
+        "id": "Q005",
+        "category": "single_hop",
+        "question": "What attack technique is identified as T1187?",
+        "ground_truth": "Forced Authentication.",
+        "relevant_report_ids": ["CTI-003"],
+        "answerable": true,
+        "required_facts": ["Forced Authentication"]
+    },
+    {
+        "id": "Q006",
+        "category": "multi_hop",
+        "question": "What type of credential information can be disclosed through the vulnerability exploited by APT29?",
+        "ground_truth": "NTLM hashes can be disclosed through CVE-2023-23397.",
+        "relevant_report_ids": ["CTI-001", "CTI-002"],
+        "answerable": true,
+        "required_facts": ["CVE-2023-23397", "NTLM hashes"]
+    },
+    {
+        "id": "Q007",
+        "category": "multi_hop",
+        "question": "Does exploiting the Outlook vulnerability associated with Midnight Blizzard require user interaction?",
+        "ground_truth": "No. Midnight Blizzard exploited CVE-2023-23397, which can be exploited without user interaction.",
+        "relevant_report_ids": ["CTI-001", "CTI-002"],
+        "answerable": true,
+        "required_facts": ["CVE-2023-23397", "No user interaction required"]
+    },
+    {
+        "id": "Q008",
+        "category": "multi_hop",
+        "question": "What injection mechanism is involved in the vulnerability exploited by APT41?",
+        "ground_truth": "APT41 exploited CVE-2021-44228, which involves JNDI injection.",
+        "relevant_report_ids": ["CTI-005", "CTI-006"],
+        "answerable": true,
+        "required_facts": ["CVE-2021-44228", "JNDI injection"]
+    },
+    {
+        "id": "Q009",
+        "category": "multi_hop",
+        "question": "How can organizations mitigate the vulnerability associated with APT41?",
+        "ground_truth": "Apply the appropriate security update for the Log4j version affected by CVE-2021-44228.",
+        "relevant_report_ids": ["CTI-005", "CTI-006"],
+        "answerable": true,
+        "required_facts": ["CVE-2021-44228", "Appropriate Log4j security update"]
+    },
+    {
+        "id": "Q010",
+        "category": "multi_hop",
+        "question": "Which network traffic should be restricted to mitigate the attack technique associated with capturing NTLM credentials through forced outbound authentication?",
+        "ground_truth": "The behavior is associated with T1187, Forced Authentication. Outbound SMB traffic, especially TCP port 445, should be restricted.",
+        "relevant_report_ids": ["CTI-003", "CTI-004"],
+        "answerable": true,
+        "required_facts": ["T1187", "Outbound SMB traffic", "TCP port 445"]
+    },
+    {
+        "id": "Q011",
+        "category": "comparative",
+        "question": "Which vulnerabilities are associated with APT29 and APT41 respectively?",
+        "ground_truth": "APT29 is associated with CVE-2023-23397 and APT41 with CVE-2021-44228.",
+        "relevant_report_ids": ["CTI-001", "CTI-005"],
+        "answerable": true,
+        "required_facts": ["APT29: CVE-2023-23397", "APT41: CVE-2021-44228"]
+    },
+    {
+        "id": "Q012",
+        "category": "comparative",
+        "question": "Compare the software products targeted by APT29 and APT41 in the provided reports.",
+        "ground_truth": "APT29 targeted Microsoft Outlook, while APT41 was associated with exploitation of Apache Log4j.",
+        "relevant_report_ids": ["CTI-001", "CTI-005"],
+        "answerable": true,
+        "required_facts": ["APT29: Microsoft Outlook", "APT41: Apache Log4j"]
+    },
+    {
+        "id": "Q013",
+        "category": "comparative",
+        "question": "Compare the credential-related effect of CVE-2023-23397 with the injection mechanism of CVE-2021-44228.",
+        "ground_truth": "CVE-2023-23397 can disclose NTLM hashes, while CVE-2021-44228 involves JNDI injection.",
+        "relevant_report_ids": ["CTI-002", "CTI-006"],
+        "answerable": true,
+        "required_facts": ["NTLM hashes", "JNDI injection"]
+    },
+    {
+        "id": "Q014",
+        "category": "mitigation",
+        "question": "What mitigation measures can reduce forced authentication risks?",
+        "ground_truth": "Restrict outbound SMB traffic, especially TCP port 445, and apply appropriate account protection policies.",
+        "relevant_report_ids": ["CTI-004"],
+        "answerable": true,
+        "required_facts": ["Restrict outbound SMB traffic", "TCP port 445", "Account protection policies"]
+    },
+    {
+        "id": "Q015",
+        "category": "mitigation",
+        "question": "How should CVE-2021-44228 be mitigated?",
+        "ground_truth": "Apply the appropriate security update for the affected Log4j version.",
+        "relevant_report_ids": ["CTI-006"],
+        "answerable": true,
+        "required_facts": ["Appropriate security update", "Affected Log4j version"]
+    },
+    {
+        "id": "Q016",
+        "category": "mitigation",
+        "question": "Which TCP port is specifically mentioned in the mitigation recommendations for forced authentication?",
+        "ground_truth": "TCP port 445.",
+        "relevant_report_ids": ["CTI-004"],
+        "answerable": true,
+        "required_facts": ["TCP port 445"]
+    },
+    {
+        "id": "Q017",
+        "category": "unanswerable",
+        "question": "Which malware family was deployed by APT29 after exploiting CVE-2023-23397?",
+        "ground_truth": "The provided reports do not specify a malware family.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+    },
+    {
+        "id": "Q018",
+        "category": "unanswerable",
+        "question": "What is the exact CVSS score of CVE-2021-44228?",
+        "ground_truth": "The exact CVSS score is not provided in the reports.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+    },
+    {
+        "id": "Q019",
+        "category": "unanswerable",
+        "question": "Which IP addresses were used by APT41 as command-and-control servers?",
+        "ground_truth": "The reports do not provide command-and-control IP addresses.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+    },
+    {
+        "id": "Q020",
+        "category": "unanswerable",
+        "question": "Which specific organizations were compromised by APT29 through CVE-2023-23397?",
+        "ground_truth": "The reports do not identify specific compromised organizations.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+    }
+]
