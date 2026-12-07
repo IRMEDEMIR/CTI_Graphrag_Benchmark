@@ -1,7 +1,7 @@
 
 import json
 import re
-from time import perf_counter
+from time import perf_counter, sleep
 
 import networkx as nx
 from pydantic import BaseModel, Field
@@ -288,6 +288,7 @@ class GraphBuilder:
 
             try:
 
+                sleep(5)
                 triplets = self.extract_triplets(report)
 
                 for triplet in triplets:

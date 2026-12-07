@@ -1,0 +1,403 @@
+[
+  {
+    "id": "Q101",
+    "category": "single_hop",
+    "question": "Which sector is the primary focus of Volt Typhoon?",
+    "ground_truth": "Critical infrastructure.",
+    "relevant_report_ids": [
+      "CTI-101"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "critical infrastructure"
+    ]
+  },
+  {
+    "id": "Q102",
+    "category": "single_hop",
+    "question": "Which GRU unit is Sandworm Team attributed to?",
+    "ground_truth": "Unit 74455.",
+    "relevant_report_ids": [
+      "CTI-102"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "74455"
+    ]
+  },
+  {
+    "id": "Q103",
+    "category": "single_hop",
+    "question": "Which actor is also known as Fancy Bear?",
+    "ground_truth": "APT28.",
+    "relevant_report_ids": [
+      "CTI-103"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "APT28"
+    ]
+  },
+  {
+    "id": "Q104",
+    "category": "single_hop",
+    "question": "Which CVE was exploited in the Nearest Neighbor campaign?",
+    "ground_truth": "CVE-2022-38028.",
+    "relevant_report_ids": [
+      "CTI-104"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "CVE-2022-38028"
+    ]
+  },
+  {
+    "id": "Q105",
+    "category": "single_hop",
+    "question": "Which malware is associated with Volt Typhoon botnet activity?",
+    "ground_truth": "KV Botnet.",
+    "relevant_report_ids": [
+      "CTI-105"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "KV Botnet"
+    ]
+  },
+  {
+    "id": "Q106",
+    "category": "single_hop",
+    "question": "What is the NVD CVSS 3.1 score for CVE-2023-4966?",
+    "ground_truth": "7.5.",
+    "relevant_report_ids": [
+      "CTI-108"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "7.5"
+    ]
+  },
+  {
+    "id": "Q107",
+    "category": "single_hop",
+    "question": "Which ATT&CK technique describes encryption that disrupts data availability?",
+    "ground_truth": "T1486.",
+    "relevant_report_ids": [
+      "CTI-114"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "T1486"
+    ]
+  },
+  {
+    "id": "Q108",
+    "category": "multi_hop",
+    "question": "Which GRU unit is associated with the actor behind the Nearest Neighbor campaign?",
+    "ground_truth": "APT28 is attributed to unit 26165.",
+    "relevant_report_ids": [
+      "CTI-103",
+      "CTI-104"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "APT28",
+      "26165"
+    ]
+  },
+  {
+    "id": "Q109",
+    "category": "multi_hop",
+    "question": "What alternative name identifies the Russian actor that uses botnet infrastructure?",
+    "ground_truth": "Sandworm Team is also called APT44.",
+    "relevant_report_ids": [
+      "CTI-102",
+      "CTI-105"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Sandworm Team",
+      "APT44"
+    ]
+  },
+  {
+    "id": "Q110",
+    "category": "multi_hop",
+    "question": "Which parent ATT&CK technique contains the botnet sub-technique used by Volt Typhoon?",
+    "ground_truth": "T1584, Compromise Infrastructure.",
+    "relevant_report_ids": [
+      "CTI-105",
+      "CTI-106"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "T1584",
+      "Compromise Infrastructure"
+    ]
+  },
+  {
+    "id": "Q111",
+    "category": "multi_hop",
+    "question": "What remediation is recommended for the vulnerability affecting NetScaler ADC?",
+    "ground_truth": "Apply vendor remediation and terminate active and persistent sessions.",
+    "relevant_report_ids": [
+      "CTI-108",
+      "CTI-109"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "vendor remediation",
+      "terminate active and persistent sessions"
+    ]
+  },
+  {
+    "id": "Q112",
+    "category": "multi_hop",
+    "question": "Which log categories should defenders review for the Chinese state-sponsored actor targeting critical infrastructure?",
+    "ground_truth": "For Volt Typhoon, review application, security and system event logs.",
+    "relevant_report_ids": [
+      "CTI-101",
+      "CTI-107"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Volt Typhoon",
+      "application logs",
+      "security logs",
+      "system logs"
+    ]
+  },
+  {
+    "id": "Q113",
+    "category": "multi_hop",
+    "question": "Which campaign involving exploitation of CVE-2022-38028 is an example of T1584?",
+    "ground_truth": "APT28 Nearest Neighbor Campaign.",
+    "relevant_report_ids": [
+      "CTI-104",
+      "CTI-106"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "APT28 Nearest Neighbor Campaign"
+    ]
+  },
+  {
+    "id": "Q114",
+    "category": "multi_hop",
+    "question": "Which GRU unit is associated with the actor linked to NotPetya and botnet infrastructure?",
+    "ground_truth": "Sandworm Team, unit 74455.",
+    "relevant_report_ids": [
+      "CTI-102",
+      "CTI-105"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Sandworm Team",
+      "74455"
+    ]
+  },
+  {
+    "id": "Q115",
+    "category": "multi_hop",
+    "question": "Which mitigation supports recovery from the ransomware behavior described by T1486?",
+    "ground_truth": "Data Backup (M1053).",
+    "relevant_report_ids": [
+      "CTI-114",
+      "CTI-115"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Data Backup",
+      "M1053"
+    ]
+  },
+  {
+    "id": "Q116",
+    "category": "comparative",
+    "question": "Compare the state attribution of Volt Typhoon and Sandworm Team.",
+    "ground_truth": "China and Russia, respectively.",
+    "relevant_report_ids": [
+      "CTI-101",
+      "CTI-102"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Volt Typhoon: China",
+      "Sandworm Team: Russia"
+    ]
+  },
+  {
+    "id": "Q117",
+    "category": "comparative",
+    "question": "Compare the GRU unit numbers of APT28 and Sandworm Team.",
+    "ground_truth": "APT28: 26165; Sandworm Team: 74455.",
+    "relevant_report_ids": [
+      "CTI-102",
+      "CTI-103"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "APT28: 26165",
+      "Sandworm Team: 74455"
+    ]
+  },
+  {
+    "id": "Q118",
+    "category": "comparative",
+    "question": "Compare the CVSS scores of CVE-2023-4966 and CVE-2024-3400.",
+    "ground_truth": "7.5 and 10, respectively.",
+    "relevant_report_ids": [
+      "CTI-108",
+      "CTI-110"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "CVE-2023-4966: 7.5",
+      "CVE-2024-3400: 10"
+    ]
+  },
+  {
+    "id": "Q119",
+    "category": "comparative",
+    "question": "Compare the primary purpose of T1078 and T1486.",
+    "ground_truth": "T1078 misuses accounts for access or persistence; T1486 disrupts availability through encryption.",
+    "relevant_report_ids": [
+      "CTI-111",
+      "CTI-114"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "account misuse",
+      "encryption disrupting availability"
+    ]
+  },
+  {
+    "id": "Q120",
+    "category": "comparative",
+    "question": "How do M1032 and M1026 differ in their protective focus?",
+    "ground_truth": "M1032 strengthens authentication; M1026 limits and monitors privileged access.",
+    "relevant_report_ids": [
+      "CTI-112",
+      "CTI-113"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "M1032: authentication",
+      "M1026: privileged access"
+    ]
+  },
+  {
+    "id": "Q121",
+    "category": "mitigation",
+    "question": "What two defensive approaches help identify suspicious living-off-the-land activity in the CISA guidance?",
+    "ground_truth": "Behavioral baselines and anomaly detection.",
+    "relevant_report_ids": [
+      "CTI-107"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "behavioral baselines",
+      "anomaly detection"
+    ]
+  },
+  {
+    "id": "Q122",
+    "category": "mitigation",
+    "question": "What should organizations do if remediation for CVE-2023-4966 is unavailable?",
+    "ground_truth": "Discontinue use.",
+    "relevant_report_ids": [
+      "CTI-109"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "discontinue use"
+    ]
+  },
+  {
+    "id": "Q123",
+    "category": "mitigation",
+    "question": "How can M1032 address risky sign-ins?",
+    "ground_truth": "Require MFA through conditional access policies.",
+    "relevant_report_ids": [
+      "CTI-112"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "conditional access",
+      "MFA"
+    ]
+  },
+  {
+    "id": "Q124",
+    "category": "mitigation",
+    "question": "Which permission principles does M1026 recommend?",
+    "ground_truth": "Least privilege and role-based access control.",
+    "relevant_report_ids": [
+      "CTI-113"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "least privilege",
+      "role-based access control"
+    ]
+  },
+  {
+    "id": "Q125",
+    "category": "mitigation",
+    "question": "What two backup practices does M1053 recommend for recovery?",
+    "ground_truth": "Isolate backups and regularly test restoration.",
+    "relevant_report_ids": [
+      "CTI-115"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "isolate backups",
+      "test restoration"
+    ]
+  },
+  {
+    "id": "Q126",
+    "category": "unanswerable",
+    "question": "What is the exact number of Volt Typhoon victims worldwide?",
+    "ground_truth": "Insufficient information in the provided corpus.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q127",
+    "category": "unanswerable",
+    "question": "What is the exact financial loss caused by the Nearest Neighbor campaign?",
+    "ground_truth": "Insufficient information in the provided corpus.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q128",
+    "category": "unanswerable",
+    "question": "What is the exact number of devices in the KV Botnet?",
+    "ground_truth": "Insufficient information in the provided corpus.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q129",
+    "category": "unanswerable",
+    "question": "What was the exact ransom amount demanded in the NotPetya incident?",
+    "ground_truth": "Insufficient information in the provided corpus.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q130",
+    "category": "unanswerable",
+    "question": "What is the exact number of organizations affected by CVE-2024-3400?",
+    "ground_truth": "Insufficient information in the provided corpus.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  }
+]

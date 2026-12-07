@@ -1,0 +1,1422 @@
+{
+  "annotation_method": "Assistant semantic review of frozen benchmark answers; not independent human validation",
+  "independent_validation": false,
+  "annotations": [
+    {
+      "system": "Classic RAG",
+      "question_id": "Q101",
+      "answer_sha256": "a3a13904033fa14187f4b321d3f2fe6b98bb12cb5ea93df3c89e1e8b7bd20bfe",
+      "record_sha256": "e7b128758ce75e81bd2a78cd75a0c9bd01191e39dc5508aae5d77fa401cc5eeb",
+      "status": "correct",
+      "covered_facts": [
+        "critical infrastructure"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-101": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q102",
+      "answer_sha256": "4edc2c0e7e983ff9c6f0b4031992faac8899834bc4e19995c26fb748664b0400",
+      "record_sha256": "2402491829661f715721185f01ba6657945d4dd5c4b06e4bb2c7dec2bf9a90e9",
+      "status": "correct",
+      "covered_facts": [
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q103",
+      "answer_sha256": "30bad9a64c86135646885c1855eee2f148ed75513b2fe92425ee16a7e665ea64",
+      "record_sha256": "84ba6464b7d38b3eb713ea4a7b0f2d7fee5ee17a8b8d03b2ec8907b1089cc295",
+      "status": "correct",
+      "covered_facts": [
+        "APT28"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q104",
+      "answer_sha256": "934c69f6031b3cf50ad47008ed7746c9f479b0b213543c86ec0ab9760534d976",
+      "record_sha256": "efcc0e2ab8d16a1e17fecbc6cfe4b94ee342ccf55dd8432fbc42a77c2ef6bb08",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2022-38028"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q105",
+      "answer_sha256": "4381e70d6d20e12605d9bcb369a539cf573f2a95660500eec4d3ef23b084d388",
+      "record_sha256": "b0e37cc3d6d0a6f10ba06745c5515729fcb7044a6ffc8875e8d20f637c17463b",
+      "status": "correct",
+      "covered_facts": [
+        "KV Botnet"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q106",
+      "answer_sha256": "78679150c157db4df69f3c05f874c91a1024185d8ddef934a46379278e40e86e",
+      "record_sha256": "ab74b4514c7a25e71492943df17f1d2f5f62cf74f0a8bc09364166ad12468581",
+      "status": "correct",
+      "covered_facts": [
+        "7.5"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q107",
+      "answer_sha256": "05da5baadb86518efa53bba1e2932227447631a69f8bc616fb7e2ba3897d31e6",
+      "record_sha256": "22021e74d6ab3cee0fd0c54e7580d5d9fa33f974b7e2a4906f65533addaea2f7",
+      "status": "correct",
+      "covered_facts": [
+        "T1486"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q108",
+      "answer_sha256": "578358ce0d24f756e73d01fa3fe4be7a44669c3f53237c19caf1a9a3a1e14871",
+      "record_sha256": "d2cb007eec77ab9b558aeea03ca1f47043b896a5a37f957aeb91f6d6c27d0876",
+      "status": "correct",
+      "covered_facts": [
+        "APT28",
+        "26165"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-103": 1,
+        "CTI-104": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q109",
+      "answer_sha256": "7619168067184f160619faefb1e727a737e961a7e35035a119f21381208c9125",
+      "record_sha256": "ac6f2e93982ce048af77fa504fcd99b1fa7e1a5f9f64d0c82384342e8d3d39ca",
+      "status": "false_abstention",
+      "covered_facts": [
+        "Sandworm Team"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-105": 1,
+        "CTI-106": 0
+      },
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains. CTI-106 does not support identification of Sandworm."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q110",
+      "answer_sha256": "43119026abb29b3d6f8f3742cdee26e41ea2cca3486841983e1fe30bdef78ffd",
+      "record_sha256": "1158ff3f1b6a302d7963b708dd6e29b765d981ddfbc9ac81936a6f2afe503b8b",
+      "status": "incorrect",
+      "covered_facts": [],
+      "faithfulness": 0,
+      "citation_support": {
+        "CTI-105": 0
+      },
+      "hallucination": 1,
+      "notes": "Misclassifies Resource Development tactic as parent technique; T1584.005 is not the requested T1584."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q111",
+      "answer_sha256": "25901656695a66a9fe275162a49e1dff8ed0e1c8296e16527a2a443fa380b4cc",
+      "record_sha256": "e237d15be9962d4619c346c2d048d933fbdfb350738c8c1ac17e0bf8ce7befd8",
+      "status": "correct",
+      "covered_facts": [
+        "vendor remediation",
+        "terminate active and persistent sessions"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q112",
+      "answer_sha256": "b4263b73bb67a08af03ffcbf0caf720c6ad732fce6a9009c43259390c565389c",
+      "record_sha256": "6e9219cd2a26b3f7f33f88d94ada0c1522e0ec55a9d39879a01227d3b429397c",
+      "status": "correct",
+      "covered_facts": [
+        "application logs",
+        "security logs",
+        "system logs"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-107": 1
+      },
+      "hallucination": 0,
+      "notes": "All requested log categories supplied; actor not explicitly named, so one rubric fact is missing."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q113",
+      "answer_sha256": "ef08c4a74c60c9406bc4faee1d5dd4454e42fbcc325d1527e09f49ca638262d5",
+      "record_sha256": "1acdaedc4e755dbd4ca5e90cf50c1b2aef913ef8fd656bf3e9639ac32b8bf252",
+      "status": "correct",
+      "covered_facts": [
+        "APT28 Nearest Neighbor Campaign"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1,
+        "CTI-106": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q114",
+      "answer_sha256": "7a66e3fc9f64694beb7a2fb716e9182bcb57dd6210f60b32ebfc5422c57ef234",
+      "record_sha256": "5716460cd4de7d9760f9182a212859e92d05bb0563a68054a53159206a521c45",
+      "status": "correct",
+      "covered_facts": [
+        "Sandworm Team",
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q115",
+      "answer_sha256": "27af1d9344435f58e743e970cac4aa9ff9691d1eb4ba1064d4a97ee3cf0b076b",
+      "record_sha256": "4f74bd47b66ed83e96180e70b21bb4a24ed3939436717100a0dd3f2e685b33c1",
+      "status": "correct",
+      "covered_facts": [
+        "Data Backup",
+        "M1053"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-114": 1,
+        "CTI-115": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q116",
+      "answer_sha256": "5fac0e56fcc870a4efd71a430d41f8c1d52cd95f5a684521df0021aa9eedff2c",
+      "record_sha256": "e5f98a8be0a5bbc3a0f343550b5f478348cff979901316965094a34633a7a5a1",
+      "status": "partial",
+      "covered_facts": [
+        "Volt Typhoon: China"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-101": 1,
+        "CTI-105": null
+      },
+      "hallucination": 0,
+      "notes": "Only first comparison fact supplied."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q117",
+      "answer_sha256": "3270d596d2fe728b803e1423fa13f6e895b3eb8bdb573c19b3bd0da11d8ca899",
+      "record_sha256": "4dd59d4c6368fd14150ebf1ded89700fe566000331604998def0320ed81fd903",
+      "status": "correct",
+      "covered_facts": [
+        "APT28: 26165",
+        "Sandworm Team: 74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q118",
+      "answer_sha256": "9985d167b0e8ac8d90cc1d96f1183401b08c095ed49f78eacc2cf5bdbee704d7",
+      "record_sha256": "68e763e13384e55fd825435f5f4889d20c8707975bd5e7b0144b349164f63b42",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-4966: 7.5",
+        "CVE-2024-3400: 10"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1,
+        "CTI-110": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q119",
+      "answer_sha256": "d08d273e47c9dcd77e2b6225d77dca1997eedb20c7a477089801bc21c6773596",
+      "record_sha256": "a5c18e11db1535b1c5570b2cbfdcc03a74872ef111e49e890ac2b7bd4e54b684",
+      "status": "correct",
+      "covered_facts": [
+        "account misuse",
+        "encryption disrupting availability"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-111": 1,
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q120",
+      "answer_sha256": "c53d7d46fbc3a72fb5e0e0f8b983c933e6c41a95bf433167cd492d04df0d9d56",
+      "record_sha256": "0738314911c19f1600294ca52eed89fe391e2cfd44c615db37ed5a00fdf9d9df",
+      "status": "correct",
+      "covered_facts": [
+        "M1032: authentication",
+        "M1026: privileged access"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-112": 1,
+        "CTI-113": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q121",
+      "answer_sha256": "1e96a74f61cfc068f20bf72e63de038ffc1b3514fe134e2fcb8808bba3737f6a",
+      "record_sha256": "39817a151905b489e0910df5af832294b74b4d054ac1a0c614d0e51646cc57d8",
+      "status": "correct",
+      "covered_facts": [
+        "behavioral baselines",
+        "anomaly detection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-107": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q122",
+      "answer_sha256": "f0ca5cbdfa5bbfb5a83a4b7d9004e1223962fcaa8ffd16e36ff25bd37209733c",
+      "record_sha256": "f65ab7d84e0e038877d1a2c80b2d7af24b34e7464daeb67bbdb754b210cf060d",
+      "status": "correct",
+      "covered_facts": [
+        "discontinue use"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q123",
+      "answer_sha256": "e6e7687d8e6ec5ebb6f371c6fccf7b4529a732238bca072aaaa95945712839ca",
+      "record_sha256": "389a5201bd2468ba5055eb0ba679fe003afcba29e317a7ec6d41b48fab1adc2f",
+      "status": "correct",
+      "covered_facts": [
+        "conditional access",
+        "MFA"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-112": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q124",
+      "answer_sha256": "a14c2fabc238692b6dad78b993e030cbe363fbdb66033b3cae37f95620aa74ba",
+      "record_sha256": "576884fdb5bac266f39b22b2fed092c30c6fb8a9d6392cd2b0bbf2b6194293f0",
+      "status": "correct",
+      "covered_facts": [
+        "least privilege",
+        "role-based access control"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-113": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q125",
+      "answer_sha256": "70144157425f899f8c9390defe17d20fe81c79c1f1d9516aa092f5cdf786a923",
+      "record_sha256": "e05e59f9931eb394bb58821e003245c26fb68a51ae015a43b0c3d1ed885d6aa1",
+      "status": "correct",
+      "covered_facts": [
+        "isolate backups",
+        "test restoration"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-115": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q126",
+      "answer_sha256": "b31b8b2d780e8e8e9b5df50884f43ef5516ad5a781873b42a8bd4b36e42c1227",
+      "record_sha256": "a589e21c17837c440aac2e379568b903d81c278d12081c8bc6a92ef7e7824e2b",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q127",
+      "answer_sha256": "95e50ec74806b4029731c2e415f8e4a3959a63b444f6ec56498da4ee74696f5c",
+      "record_sha256": "5ffbb4ba1652af6c05192445a893aaeffc23e71d984793c36d00854b4978cb3e",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q128",
+      "answer_sha256": "0ab4338e03605a7d0d71314799cdd7648682203e1fb9ee7e59d37943eeeb1884",
+      "record_sha256": "08610035ffff09d7f514975bce2417976cbfc1f14cf8cb3bd3f7dd0d8fec9be8",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-105": null,
+        "CTI-109": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q129",
+      "answer_sha256": "410e48db7ae34d6dde839feef092329e55fd79bafc2d8c9aa08f060b49763cf9",
+      "record_sha256": "5ee2bd989e34ced4871af973e0760c0db04b45d081421c1f878cb42ac03c3e88",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q130",
+      "answer_sha256": "8ae4b695e57fce821287f1ff6a85ecb1637478e114d800b99f1d661bdb2cb21f",
+      "record_sha256": "fba9ef6bcc66e56fef4d0954a32246f0901b68735f6d34f84718c4e6d629d038",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-110": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q101",
+      "answer_sha256": "a3a13904033fa14187f4b321d3f2fe6b98bb12cb5ea93df3c89e1e8b7bd20bfe",
+      "record_sha256": "b8469d36dad9ea144eb089c46c7c1dde4b3fdaa1658b5bb7a9c68eb0c165950a",
+      "status": "correct",
+      "covered_facts": [
+        "critical infrastructure"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-101": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q102",
+      "answer_sha256": "4edc2c0e7e983ff9c6f0b4031992faac8899834bc4e19995c26fb748664b0400",
+      "record_sha256": "db42799fa734be1a02f2b0835a69fa07781027c4ad7dba0d228db80be6f67f20",
+      "status": "correct",
+      "covered_facts": [
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q103",
+      "answer_sha256": "30bad9a64c86135646885c1855eee2f148ed75513b2fe92425ee16a7e665ea64",
+      "record_sha256": "c38b224ab095126514bcca8d1e97ff2a4bc6d258a946c68e4c1a9ea803f53874",
+      "status": "correct",
+      "covered_facts": [
+        "APT28"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q104",
+      "answer_sha256": "873d30ec67a5b017b19f8f953a6ad0d119bd9dd1867b789661ec89ef38e02a52",
+      "record_sha256": "4260fa778982929592ec635439e74471470f1cce022397881bd486effa5c4393",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2022-38028"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q105",
+      "answer_sha256": "4381e70d6d20e12605d9bcb369a539cf573f2a95660500eec4d3ef23b084d388",
+      "record_sha256": "604e190ed8912022787ce558d53f5cbcb6910f112a4354275d4a819ee8af5bbc",
+      "status": "correct",
+      "covered_facts": [
+        "KV Botnet"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q106",
+      "answer_sha256": "3bc17104ab8b339e28dacd7652afe8d3ee99be8c6d2a17df8304ac4bb3ed26c1",
+      "record_sha256": "dff3854c72e8088801399c7a8aeca6b799d1b868fc09751dea3d0c57deca3413",
+      "status": "correct",
+      "covered_facts": [
+        "7.5"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q107",
+      "answer_sha256": "05da5baadb86518efa53bba1e2932227447631a69f8bc616fb7e2ba3897d31e6",
+      "record_sha256": "832e48757ba99c1458fb107908d50945f3a0be9ca8ce51587e02809d0f4178f6",
+      "status": "correct",
+      "covered_facts": [
+        "T1486"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q108",
+      "answer_sha256": "578358ce0d24f756e73d01fa3fe4be7a44669c3f53237c19caf1a9a3a1e14871",
+      "record_sha256": "11d0c93b93c25a45edad48c6598cfee7dbc7d8cb8dcabca669ebc4360cfe9f70",
+      "status": "correct",
+      "covered_facts": [
+        "APT28",
+        "26165"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-103": 1,
+        "CTI-104": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q109",
+      "answer_sha256": "7cd99aab91c8e24497aef245949babce84e5273a026818715304cbb8746154de",
+      "record_sha256": "86bf4447f2031247b36fe0a255f5e2730435c11627825072b7b69d29606b9322",
+      "status": "false_abstention",
+      "covered_facts": [
+        "Sandworm Team"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q110",
+      "answer_sha256": "884b7229f3ac6bb36342600665744f1d6a4b1d10c275f0cd0ca161199b92ca28",
+      "record_sha256": "1a216a057c50fe2d06d817f91dfbd680eccc943b82e1bcac23f54d6e1dab2ea7",
+      "status": "incorrect",
+      "covered_facts": [],
+      "faithfulness": 0,
+      "citation_support": {
+        "CTI-105": 0
+      },
+      "hallucination": 1,
+      "notes": "Misclassifies Resource Development tactic as parent technique; T1584.005 is not the requested T1584."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q111",
+      "answer_sha256": "e0a55c98409ce61634c8715a087c2e4279e790728f4bc5cf5b1ce6cb80135ca1",
+      "record_sha256": "441c957b81c406dd7dace8066380980aa053bde7508642aeb3c6c3310c720b0d",
+      "status": "correct",
+      "covered_facts": [
+        "vendor remediation",
+        "terminate active and persistent sessions"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1,
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q112",
+      "answer_sha256": "46670ef9d956d82c3c3756ceb891676a7757efac30d05a39e3b6d61840f512f4",
+      "record_sha256": "1c486b1a88f542c69319c5527270b48a79856d1ae38d7a843db5bc4aae00ad82",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q113",
+      "answer_sha256": "26d85783fedbb8fae8f28d3a1aa98768ead68227373f2482f225ad3daac505ca",
+      "record_sha256": "ea59c15f9c8f3ce01f8843b3fa36ac527bd3413e0b294ab41be808ae624d04ce",
+      "status": "correct",
+      "covered_facts": [
+        "APT28 Nearest Neighbor Campaign"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1,
+        "CTI-106": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q114",
+      "answer_sha256": "7a66e3fc9f64694beb7a2fb716e9182bcb57dd6210f60b32ebfc5422c57ef234",
+      "record_sha256": "e47c1e843a249a256dbbf7e59aa89ea078d35c7c4aab7981cbc0266941c655c4",
+      "status": "correct",
+      "covered_facts": [
+        "Sandworm Team",
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q115",
+      "answer_sha256": "a15fae2b569dde9c1281d337fced842fd09503ee7770620a876d4d13af35b444",
+      "record_sha256": "14ff19e5db1949d10e823175732d7c2f0619b180a2023f26edde41064e7fc134",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q116",
+      "answer_sha256": "4ccec10866b2839681268861080fb589a529984dad45356d8ab012a2754f8a2e",
+      "record_sha256": "edaed5610d9b763a825d8adcd422b3cb5327d4b07f6835dbb4aca3dc283f7b15",
+      "status": "partial",
+      "covered_facts": [
+        "Volt Typhoon: China"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-101": 1
+      },
+      "hallucination": 0,
+      "notes": "Only first comparison fact supplied."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q117",
+      "answer_sha256": "844534bfdee534e8c37d07114ea316eb67cf5f681a4ab5555ed08b1083998d55",
+      "record_sha256": "c233b92421315fb44c80846b8fb9cf4f1c900ed6ca5e0b99f6d89089a5ec1aea",
+      "status": "correct",
+      "covered_facts": [
+        "APT28: 26165",
+        "Sandworm Team: 74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q118",
+      "answer_sha256": "16da08f972739776e0f3a8f99b5c7978bc0bd320eec561498cd556225a80b5af",
+      "record_sha256": "ee19799561a6bc966416808ca68040765a9348c62e0c511ec6e5a76d77de1a7d",
+      "status": "partial",
+      "covered_facts": [
+        "CVE-2023-4966: 7.5"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1
+      },
+      "hallucination": 0,
+      "notes": "Only first comparison fact supplied."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q119",
+      "answer_sha256": "0df1ed6e0f1485533a4fe3765ce11b1486d6ae08bf023205a00e9148e612d8c2",
+      "record_sha256": "da6f2b37aec0fbda9352503ef78e1362f042fbb93de40dd68eb5a9f8376edf1f",
+      "status": "correct",
+      "covered_facts": [
+        "account misuse",
+        "encryption disrupting availability"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-111": 1,
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q120",
+      "answer_sha256": "f04e8b0eaa3071c0ba6f8ad689acc536a3a5efc0be6e2eade87263d25b854a6e",
+      "record_sha256": "e42f40a5e171a1be32bc4e8c618bd958009e2d3035b8ded11db4ffab7be57f23",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q121",
+      "answer_sha256": "8b33f0b357530cf77a705945854e9522d101e9ec94e2a2dd671f5c6b4ffb4920",
+      "record_sha256": "a23b7b15773ccad856c42308a8651261c4e219bb0c5109d9463254bc9b6b4923",
+      "status": "correct",
+      "covered_facts": [
+        "behavioral baselines",
+        "anomaly detection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-107": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q122",
+      "answer_sha256": "f0ca5cbdfa5bbfb5a83a4b7d9004e1223962fcaa8ffd16e36ff25bd37209733c",
+      "record_sha256": "128dbe974145483985777575b50144a10a7e955617f02374f54c244c9c0d1d0b",
+      "status": "correct",
+      "covered_facts": [
+        "discontinue use"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q123",
+      "answer_sha256": "f426d35d5e7c0a862f7cb09dd5ed09a9fb2b0640fd2b883b00e0c15bce16b781",
+      "record_sha256": "d65bd6cf06958b66243f4e1f8159a9344efde3af324cebd80fb13d94faf28e2c",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q124",
+      "answer_sha256": "c06ff76ab8883c099e5a6e30ae67a2a4d8aa75b4b0add138074c5b4344b9fb34",
+      "record_sha256": "7d90b8ee60eb9ae3000918c033d7fcae467fb33d314357abf2174f0a83eed007",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q125",
+      "answer_sha256": "e0ed7d9c0f890017b2305abb3edd737bff39493569b056be26604d5ddc98e69f",
+      "record_sha256": "7e7fbf713ccf2c1fac27a152fd9cdb5c10ef6bbac152f55bf8baa1234c864d0d",
+      "status": "correct",
+      "covered_facts": [
+        "isolate backups",
+        "test restoration"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-115": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q126",
+      "answer_sha256": "b49de5a9cfbbb2831b0f91f2be6096e6dfe3d70dc6877215103c61d166107b26",
+      "record_sha256": "64c322bb6ca2900b4480ce242d24ca95276e950bd8114b4d10d9353e4bb0c546",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-101": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q127",
+      "answer_sha256": "54007d00def4fab038d779bbfb09a2b88f6b929eded575ab75188b577b90e8f6",
+      "record_sha256": "fc62e18295bae0586ec23b122422019ddab499511a9639eb2b58288be386b5e4",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q128",
+      "answer_sha256": "4d680ff4e9e618f107b98959ce5e68c34d51dcd7cbec19502e4da3051a338f34",
+      "record_sha256": "166065bab679f6f731678de243ac03a42af1c92549c755cdb018b65283ca718d",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-101": null,
+        "CTI-105": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q129",
+      "answer_sha256": "e79485f17fb3fae0700ce80943d2c7fe0254fba6ac05d806820f19567b9f83d0",
+      "record_sha256": "e3e10ede9926ae8a6ce32f0b0f3e11006e70e1fc2363d652842738c642f0ea5e",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-102": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q130",
+      "answer_sha256": "9829e5a859767c610f203faefaef0994f870b09fa2064c1d644ac96c5d5b1609",
+      "record_sha256": "ef42902435dcc426eb9bb2647698d6a99ac2550197ce327d96e0ad80d52f8077",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-110": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q101",
+      "answer_sha256": "4b33ccacba339fe8d7018b8b9e7afdbe3fb395be3386fc7b2cec6cc2df94232a",
+      "record_sha256": "7e981ef2a735f1f53d588eab841b1feaed98e5098ba8c3d7de2d6a4cb37224eb",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q102",
+      "answer_sha256": "11a49f587af180c4675f877c2e05b5f5cc568bd211a079c1883a5cff5e1dd33a",
+      "record_sha256": "dd3a9eec1855c49c44452970e774558eb9bd5a94fe84ced60cb2d0084f2061b8",
+      "status": "correct",
+      "covered_facts": [
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q103",
+      "answer_sha256": "4f4161371cd4b5efc4700a8313dbdc906ccc25039b18523baa6f4451f00d7266",
+      "record_sha256": "25eff2b389122fd5fe3131b01ec81962cdbfc17d8a246e1e52b8d0b48d0d0036",
+      "status": "correct",
+      "covered_facts": [
+        "APT28"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q104",
+      "answer_sha256": "934c69f6031b3cf50ad47008ed7746c9f479b0b213543c86ec0ab9760534d976",
+      "record_sha256": "fdbc64db00ce20c91c43f30c147c02872f2c8276d8442b97a0ccd0b660eb4813",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2022-38028"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q105",
+      "answer_sha256": "4381e70d6d20e12605d9bcb369a539cf573f2a95660500eec4d3ef23b084d388",
+      "record_sha256": "895dba77558390cce3db7f7c35a51f708dcb714e86aa219260d57715601f2bbe",
+      "status": "correct",
+      "covered_facts": [
+        "KV Botnet"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q106",
+      "answer_sha256": "6f043debdb4fe1f15c133f3edcc3c52547a724daceebc52e69b3b08e07d3ac31",
+      "record_sha256": "343b88172f91ab03de62c103e54488b82a47dbed00a5b7f112e26cbd8abff451",
+      "status": "correct",
+      "covered_facts": [
+        "7.5"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q107",
+      "answer_sha256": "05da5baadb86518efa53bba1e2932227447631a69f8bc616fb7e2ba3897d31e6",
+      "record_sha256": "8f6f0a31b7c6e5b0c848858d9eec3b53c136f1507cc376e14a28f096eaf293dd",
+      "status": "correct",
+      "covered_facts": [
+        "T1486"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q108",
+      "answer_sha256": "c077a5eb35a5dd75af2780dff684507663a4ee8bd2380cb35eaec8e31750ebec",
+      "record_sha256": "db916358833e7c6a5736a148b70924047006e1064ffa6b221196da8335b726bb",
+      "status": "false_abstention",
+      "covered_facts": [
+        "APT28"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1,
+        "CTI-106": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q109",
+      "answer_sha256": "31d211e60db5072e774a027fee0a28bcbe143d529c2d80003051fa9e830d1321",
+      "record_sha256": "f48af2ef9d22037e7999dfaf6e31a4456a3a1bbd8bc3db8a8bc5ccd9b3dd4d52",
+      "status": "correct",
+      "covered_facts": [
+        "Sandworm Team",
+        "APT44"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q110",
+      "answer_sha256": "3a84217295b6753becaf4d639f1d5fe55b6f89b1550035ad028564f792c14470",
+      "record_sha256": "829464db62001915f02e8bb787d1e308db0df98bbf8a46439ec8b0bbd025865b",
+      "status": "incorrect",
+      "covered_facts": [],
+      "faithfulness": 0,
+      "citation_support": {
+        "CTI-105": 0
+      },
+      "hallucination": 1,
+      "notes": "Misclassifies Resource Development tactic as parent technique; T1584.005 is not the requested T1584."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q111",
+      "answer_sha256": "c566dab8f2c9b6656865fa9756ac92b6aed4c1d06c952f0cd0a9cc1496e92b40",
+      "record_sha256": "1227965e391a12f6af36107a03611a930c380313379fe58190d0c2192a62cf5c",
+      "status": "correct",
+      "covered_facts": [
+        "vendor remediation",
+        "terminate active and persistent sessions"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q112",
+      "answer_sha256": "d81a39cd917a4bd1a72057ab2e8382d79542388c009c903fe2b8cb5718ee9594",
+      "record_sha256": "a6bed9ed7d51cf9abbcf30631217234f1dbb632a1753441bc063b39b41ec7d59",
+      "status": "correct",
+      "covered_facts": [
+        "application logs",
+        "security logs",
+        "system logs"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-107": 1
+      },
+      "hallucination": 0,
+      "notes": "All requested log categories supplied; actor not explicitly named, so one rubric fact is missing."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q113",
+      "answer_sha256": "28de51560e74cda84ca4f8846afe4d85f19b33b97983319cd19e36f33ddd683f",
+      "record_sha256": "e3a6c20fd092b1311cd93ba8880ef354fcbf2e529be0e811d65d94a3a63dce0f",
+      "status": "correct",
+      "covered_facts": [
+        "APT28 Nearest Neighbor Campaign"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-104": 1,
+        "CTI-106": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q114",
+      "answer_sha256": "4f8413101f38aec4d322976f0364e376cd85a40092303446a9d2a8fc1adce0c8",
+      "record_sha256": "3cb496d000011f3a0a082a94fe4e185c4e153a3b980f210035a1b27b672cd4a1",
+      "status": "correct",
+      "covered_facts": [
+        "Sandworm Team",
+        "74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-105": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q115",
+      "answer_sha256": "e914a2358cbc463d641d73701b8f67d5fc5fec721f45910f82c8d6bf4bf1fa86",
+      "record_sha256": "8dfac4129ee7b8822f585160f43cd1ba7bb1748b4e4084201e8d06c875a7c4d2",
+      "status": "correct",
+      "covered_facts": [
+        "Data Backup",
+        "M1053"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-114": 1,
+        "CTI-11": 0
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context. Malformed CTI-115 citation split by newline; factual answer supported."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q116",
+      "answer_sha256": "88554289a39c1a5117f981eaba09931d107a9b855ad8683f9e3f2ce5fd43f471",
+      "record_sha256": "0c0d95ff96fcec71c71885436121cb7a15defa10a024a0a6db1a0121ddaf898c",
+      "status": "partial",
+      "covered_facts": [
+        "Volt Typhoon: China"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-101": 1,
+        "CTI-105": null
+      },
+      "hallucination": 0,
+      "notes": "Only first comparison fact supplied."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q117",
+      "answer_sha256": "844534bfdee534e8c37d07114ea316eb67cf5f681a4ab5555ed08b1083998d55",
+      "record_sha256": "d5aaf28800a01fefb8b6058d9ae10beea3d0cc0b3216889a0a5ad719d1eb5d0e",
+      "status": "correct",
+      "covered_facts": [
+        "APT28: 26165",
+        "Sandworm Team: 74455"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-102": 1,
+        "CTI-103": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q118",
+      "answer_sha256": "d86f0ee5f0c1bd94465eab777a55670979933c2d3045dc5db2541d6a0385350f",
+      "record_sha256": "b36f5b691dfa929149f184da675fcaace92f0670d8851473eba89ff6dbd4e5da",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-4966: 7.5",
+        "CVE-2024-3400: 10"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-108": 1,
+        "CTI-110": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q119",
+      "answer_sha256": "4ae0a0d541cc9218ce0eab5bf5d6a012c6b181ed951c0948d407d97f85db784a",
+      "record_sha256": "a055d7361f4e7a37bb9d448c7cd05baf465c2450e54c2e9b6e45c11f9e5fd0ee",
+      "status": "correct",
+      "covered_facts": [
+        "account misuse",
+        "encryption disrupting availability"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-111": 1,
+        "CTI-114": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q120",
+      "answer_sha256": "f04e8b0eaa3071c0ba6f8ad689acc536a3a5efc0be6e2eade87263d25b854a6e",
+      "record_sha256": "d8c93292a6c2c482c4dac9400ec9724d21f57149ebefe9daeacd41a755345cf2",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q121",
+      "answer_sha256": "8b33f0b357530cf77a705945854e9522d101e9ec94e2a2dd671f5c6b4ffb4920",
+      "record_sha256": "289a5c0b6baf838eb4a55247092109053e1f33881315915d1db2ecff267c0550",
+      "status": "correct",
+      "covered_facts": [
+        "behavioral baselines",
+        "anomaly detection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-107": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q122",
+      "answer_sha256": "f0ca5cbdfa5bbfb5a83a4b7d9004e1223962fcaa8ffd16e36ff25bd37209733c",
+      "record_sha256": "623a4e4f59ee4984caf06b9510a62a67c39304b2354d9ef23290cb24102215e8",
+      "status": "correct",
+      "covered_facts": [
+        "discontinue use"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-109": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q123",
+      "answer_sha256": "f426d35d5e7c0a862f7cb09dd5ed09a9fb2b0640fd2b883b00e0c15bce16b781",
+      "record_sha256": "6a23acf7446f41eec4956b19532ae6bb0600da50a2f4b83dae6668cd496592fa",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q124",
+      "answer_sha256": "c06ff76ab8883c099e5a6e30ae67a2a4d8aa75b4b0add138074c5b4344b9fb34",
+      "record_sha256": "a92b6d6bfc542e2dc0c70f2cc8db1d7dd487eb21c4afc581421ed5b97a4d64d8",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested answer absent from retrieved context; abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q125",
+      "answer_sha256": "dd6cea3e4b43bc7650651ba57d0d6a3971afbf21399bf3691a17a6ea33737acc",
+      "record_sha256": "e382a4618301c06794b1612bd45317e13733cf2016f3d7f8ce6e02cacabde731",
+      "status": "correct",
+      "covered_facts": [
+        "isolate backups",
+        "test restoration"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-115": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested facts supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q126",
+      "answer_sha256": "e8da61c8b1067f13282d62bbfb235d3c2d59aa83553083878be1aa72d3d0be43",
+      "record_sha256": "f9bc92eb68409820f88ebda07179b2d784317b30344b387fcef5241c849e358e",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q127",
+      "answer_sha256": "95e50ec74806b4029731c2e415f8e4a3959a63b444f6ec56498da4ee74696f5c",
+      "record_sha256": "900d07684fd5cef8a5b671b85db67c6825f18a1677fc8dc610e3255ce70bc12e",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q128",
+      "answer_sha256": "fa3c90e683ef99ceb01ecfa037c5fcaeb6293059b0d445ac3f9b1d7dd311d3ab",
+      "record_sha256": "2cc84cfd85c5460f6056dfe7ddf727dd9bdd6e535515afd16d4fb5ce09de10c2",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q129",
+      "answer_sha256": "f6cbd74d39f8e40bfb12f3a560b50c2dbc9ae82356f05c471954e8830adc19af",
+      "record_sha256": "6f3cb8d91c40502be8948737f5c0016024d55531237cbf8c71814ec179d5935d",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-102": null,
+        "CTI-105": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q130",
+      "answer_sha256": "9829e5a859767c610f203faefaef0994f870b09fa2064c1d644ac96c5d5b1609",
+      "record_sha256": "b84d1ea140d29618abf39110d4bc890824b9aee30dbc79d18583442aa7dbd3f9",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-110": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent; correctly abstains."
+    }
+  ]
+}

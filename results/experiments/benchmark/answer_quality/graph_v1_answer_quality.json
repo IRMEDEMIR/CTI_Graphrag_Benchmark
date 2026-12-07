@@ -1,0 +1,3589 @@
+{
+  "annotation_method": "Assistant semantic review of frozen benchmark answers; not independent human validation",
+  "independent_validation": false,
+  "retrieval_summary": {
+    "system": "GraphRAG",
+    "question_count": 30,
+    "answerable_count": 25,
+    "k": 2,
+    "mean_precision_at_k": 0.56,
+    "mean_recall_at_k": 0.76,
+    "mean_f1_score": 0.6266666666666666,
+    "mean_reciprocal_rank": 0.82,
+    "mean_hit_at_k": 0.88,
+    "mean_retrieval_time_seconds": 0.0013428133291502793,
+    "mean_generation_time_seconds": 3.541442799998913,
+    "mean_total_time_seconds": 3.5428014833363703,
+    "mean_context_characters": 364.1666666666667,
+    "mean_retrieved_document_count": 1.6333333333333333,
+    "mean_input_tokens": 197.56666666666666,
+    "mean_output_tokens": 46.06666666666667,
+    "mean_total_tokens": 243.63333333333333,
+    "indexing_time_seconds": 121.69775579997804,
+    "category_metrics": {
+      "single_hop": {
+        "question_count": 7,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "mean_total_time": 2.4728533857601827
+      },
+      "multi_hop": {
+        "question_count": 8,
+        "precision_at_k": 0.75,
+        "recall_at_k": 0.75,
+        "f1_score": 0.75,
+        "reciprocal_rank": 0.9375,
+        "hit_at_k": 1.0,
+        "mean_total_time": 2.645169312483631
+      },
+      "comparative": {
+        "question_count": 5,
+        "precision_at_k": 0.6,
+        "recall_at_k": 0.6,
+        "f1_score": 0.6,
+        "reciprocal_rank": 0.7,
+        "hit_at_k": 0.8,
+        "mean_total_time": 3.785432759975083
+      },
+      "mitigation": {
+        "question_count": 5,
+        "precision_at_k": 0.3,
+        "recall_at_k": 0.6,
+        "f1_score": 0.4,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 0.6,
+        "mean_total_time": 6.099399939971045
+      },
+      "unanswerable": {
+        "question_count": 5,
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "mean_total_time": 3.677710560034029
+      }
+    },
+    "evaluation_time_seconds": 256.30761139979586,
+    "session_count": 1
+  },
+  "answer_quality_summary": {
+    "question_count": 30,
+    "answerable_count": 25,
+    "status_counts": {
+      "correct": 16,
+      "false_abstention": 6,
+      "incorrect": 1,
+      "partial": 2,
+      "correct_abstention": 5
+    },
+    "answer_accuracy": 0.64,
+    "answer_accuracy_evaluated_count": 25,
+    "overall_accuracy": 0.7,
+    "overall_accuracy_evaluated_count": 30,
+    "abstention_accuracy": 1,
+    "abstention_accuracy_evaluated_count": 5,
+    "false_abstention_rate": 0.24,
+    "false_abstention_rate_evaluated_count": 25,
+    "partial_answer_rate": 0.08,
+    "partial_answer_rate_evaluated_count": 25,
+    "mean_fact_coverage": 0.7,
+    "mean_fact_coverage_evaluated_count": 25,
+    "mean_faithfulness": 0.95,
+    "mean_faithfulness_evaluated_count": 20,
+    "mean_citation_validity": 1,
+    "mean_citation_validity_evaluated_count": 25,
+    "mean_citation_accuracy": 0.9523809523809523,
+    "mean_citation_accuracy_evaluated_count": 21,
+    "hallucination_rate": 0.03333333333333333,
+    "hallucination_rate_evaluated_count": 30,
+    "citation_presence_rate": 0.8333333333333334,
+    "system": "GraphRAG",
+    "category_metrics": {
+      "comparative": {
+        "question_count": 5,
+        "answerable_count": 5,
+        "status_counts": {
+          "partial": 2,
+          "correct": 2,
+          "false_abstention": 1
+        },
+        "answer_accuracy": 0.4,
+        "answer_accuracy_evaluated_count": 5,
+        "overall_accuracy": 0.4,
+        "overall_accuracy_evaluated_count": 5,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0.2,
+        "false_abstention_rate_evaluated_count": 5,
+        "partial_answer_rate": 0.4,
+        "partial_answer_rate_evaluated_count": 5,
+        "mean_fact_coverage": 0.6,
+        "mean_fact_coverage_evaluated_count": 5,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 4,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 4,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 4,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 5,
+        "citation_presence_rate": 0.8
+      },
+      "mitigation": {
+        "question_count": 5,
+        "answerable_count": 5,
+        "status_counts": {
+          "correct": 3,
+          "false_abstention": 2
+        },
+        "answer_accuracy": 0.6,
+        "answer_accuracy_evaluated_count": 5,
+        "overall_accuracy": 0.6,
+        "overall_accuracy_evaluated_count": 5,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0.4,
+        "false_abstention_rate_evaluated_count": 5,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 5,
+        "mean_fact_coverage": 0.6,
+        "mean_fact_coverage_evaluated_count": 5,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 3,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 3,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 3,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 5,
+        "citation_presence_rate": 0.6
+      },
+      "multi_hop": {
+        "question_count": 8,
+        "answerable_count": 8,
+        "status_counts": {
+          "correct": 4,
+          "false_abstention": 3,
+          "incorrect": 1
+        },
+        "answer_accuracy": 0.5,
+        "answer_accuracy_evaluated_count": 8,
+        "overall_accuracy": 0.5,
+        "overall_accuracy_evaluated_count": 8,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0.375,
+        "false_abstention_rate_evaluated_count": 8,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 8,
+        "mean_fact_coverage": 0.5625,
+        "mean_fact_coverage_evaluated_count": 8,
+        "mean_faithfulness": 0.8333333333333334,
+        "mean_faithfulness_evaluated_count": 6,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 7,
+        "mean_citation_accuracy": 0.8571428571428571,
+        "mean_citation_accuracy_evaluated_count": 7,
+        "hallucination_rate": 0.125,
+        "hallucination_rate_evaluated_count": 8,
+        "citation_presence_rate": 0.875
+      },
+      "single_hop": {
+        "question_count": 7,
+        "answerable_count": 7,
+        "status_counts": {
+          "correct": 7
+        },
+        "answer_accuracy": 1,
+        "answer_accuracy_evaluated_count": 7,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 7,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0,
+        "false_abstention_rate_evaluated_count": 7,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 7,
+        "mean_fact_coverage": 1.0,
+        "mean_fact_coverage_evaluated_count": 7,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 7,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 7,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 7,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 7,
+        "citation_presence_rate": 1
+      },
+      "unanswerable": {
+        "question_count": 5,
+        "answerable_count": 0,
+        "status_counts": {
+          "correct_abstention": 5
+        },
+        "answer_accuracy": null,
+        "answer_accuracy_evaluated_count": 0,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 5,
+        "abstention_accuracy": 1,
+        "abstention_accuracy_evaluated_count": 5,
+        "false_abstention_rate": null,
+        "false_abstention_rate_evaluated_count": 0,
+        "partial_answer_rate": null,
+        "partial_answer_rate_evaluated_count": 0,
+        "mean_fact_coverage": null,
+        "mean_fact_coverage_evaluated_count": 0,
+        "mean_faithfulness": null,
+        "mean_faithfulness_evaluated_count": 0,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 4,
+        "mean_citation_accuracy": null,
+        "mean_citation_accuracy_evaluated_count": 0,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 5,
+        "citation_presence_rate": 0.8
+      }
+    }
+  },
+  "results": [
+    {
+      "system": "GraphRAG",
+      "question": "Which sector is the primary focus of Volt Typhoon?",
+      "answer": "Based on the provided context, the primary focus of Volt Typhoon is critical infrastructure in the United States and its territories [CTI-101].",
+      "seed_entities": [
+        "volt typhoon"
+      ],
+      "retrieved_report_ids": [
+        "CTI-101",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 1.0,
+        "CTI-105": 1.0,
+        "CTI-102": 0.3333333333333333
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.006895500002428889,
+      "generation_time_seconds": 1.10814299993217,
+      "total_time_seconds": 1.1150475000031292,
+      "usage_metadata": {
+        "input_tokens": 214,
+        "output_tokens": 30,
+        "total_tokens": 244,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q101",
+      "category": "single_hop",
+      "ground_truth": "Critical infrastructure.",
+      "relevant_report_ids": [
+        "CTI-101"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "critical infrastructure"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-101"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "critical infrastructure"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which GRU unit is Sandworm Team attributed to?",
+      "answer": "Based on the provided context, Sandworm Team is attributed to Russian GRU military unit 74455 [CTI-102].",
+      "seed_entities": [
+        "sandworm team"
+      ],
+      "retrieved_report_ids": [
+        "CTI-102",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 0.3333333333333333,
+        "CTI-105": 1.0,
+        "CTI-102": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 2
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ALIAS",
+          "object": "apt44",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ATTRIBUTED_TO",
+          "object": "russian gru military unit 74455",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "TARGETS",
+          "object": "ukrainian electricity providers",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "notpetya",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-102]\nSandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 454,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.00038540002424269915,
+      "generation_time_seconds": 0.5634652000153437,
+      "total_time_seconds": 0.5638582000974566,
+      "usage_metadata": {
+        "input_tokens": 224,
+        "output_tokens": 31,
+        "total_tokens": 255,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q102",
+      "category": "single_hop",
+      "ground_truth": "Unit 74455.",
+      "relevant_report_ids": [
+        "CTI-102"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "74455"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-102"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "74455"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which actor is also known as Fancy Bear?",
+      "answer": "Based on the provided context, Fancy Bear is an alternative designation for APT28 [CTI-103].",
+      "seed_entities": [
+        "fancy bear"
+      ],
+      "retrieved_report_ids": [
+        "CTI-103",
+        "CTI-104"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-103": 1.0,
+        "CTI-104": 0.5
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "fancy bear",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "forest blizzard",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ASSOCIATED_WITH",
+          "object": "russian gru unit 26165",
+          "source_id": "CTI-103",
+          "evidence": "APT28 is associated with Russian GRU unit 26165",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "CONDUCTED",
+          "object": "nearest neighbor",
+          "source_id": "CTI-104",
+          "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 1
+        },
+        {
+          "subject": "nearest neighbor",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 2
+        }
+      ],
+      "context": "[CTI-103]\nAPT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.\n\n[CTI-104]\nAPT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+      "context_characters": 390,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.001171399955637753,
+      "generation_time_seconds": 2.23357310006395,
+      "total_time_seconds": 2.2347626000409946,
+      "usage_metadata": {
+        "input_tokens": 211,
+        "output_tokens": 24,
+        "total_tokens": 235,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q103",
+      "category": "single_hop",
+      "ground_truth": "APT28.",
+      "relevant_report_ids": [
+        "CTI-103"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT28"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-103"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT28"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which CVE was exploited in the Nearest Neighbor campaign?",
+      "answer": "Based on the provided context, the CVE exploited in the Nearest Neighbor campaign was CVE-2022-38028 [CTI-104].",
+      "seed_entities": [
+        "nearest neighbor"
+      ],
+      "retrieved_report_ids": [
+        "CTI-104",
+        "CTI-103"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-103": 0.5,
+        "CTI-104": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "fancy bear",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "forest blizzard",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ASSOCIATED_WITH",
+          "object": "russian gru unit 26165",
+          "source_id": "CTI-103",
+          "evidence": "APT28 is associated with Russian GRU unit 26165",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "CONDUCTED",
+          "object": "nearest neighbor",
+          "source_id": "CTI-104",
+          "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 1
+        },
+        {
+          "subject": "nearest neighbor",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-104]\nAPT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.\n\n[CTI-103]\nAPT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+      "context_characters": 390,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0011396000627428293,
+      "generation_time_seconds": 2.715709300013259,
+      "total_time_seconds": 2.716865900089033,
+      "usage_metadata": {
+        "input_tokens": 212,
+        "output_tokens": 35,
+        "total_tokens": 247,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q104",
+      "category": "single_hop",
+      "ground_truth": "CVE-2022-38028.",
+      "relevant_report_ids": [
+        "CTI-104"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2022-38028"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-104"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2022-38028"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which malware is associated with Volt Typhoon botnet activity?",
+      "answer": "Based on the provided context, the malware associated with Volt Typhoon botnet activity is KV Botnet [CTI-105].",
+      "seed_entities": [
+        "malware",
+        "volt typhoon"
+      ],
+      "retrieved_report_ids": [
+        "CTI-105",
+        "CTI-101"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 1.3333333333333333,
+        "CTI-105": 2.0,
+        "CTI-102": 0.3333333333333333
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.\n\n[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0005447999574244022,
+      "generation_time_seconds": 2.486224599997513,
+      "total_time_seconds": 2.486777500016615,
+      "usage_metadata": {
+        "input_tokens": 215,
+        "output_tokens": 27,
+        "total_tokens": 242,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q105",
+      "category": "single_hop",
+      "ground_truth": "KV Botnet.",
+      "relevant_report_ids": [
+        "CTI-105"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "KV Botnet"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-105"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "KV Botnet"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What is the NVD CVSS 3.1 score for CVE-2023-4966?",
+      "answer": "Based on the provided context, the NVD CVSS 3.1 base score for CVE-2023-4966 is 7.5 [CTI-108].",
+      "seed_entities": [
+        "CVE-2023-4966"
+      ],
+      "retrieved_report_ids": [
+        "CTI-108",
+        "CTI-109"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-108": 1.0,
+        "CTI-109": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler adc",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler gateway",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "vendor-prescribed remediation",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "termination of existing active and persistent sessions",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "discontinue use",
+          "source_id": "CTI-109",
+          "evidence": "If remediation is unavailable, discontinue use.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-108]\nCVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.\n\n[CTI-109]\nFor CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+      "context_characters": 397,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0012869000202044845,
+      "generation_time_seconds": 3.7096300000557676,
+      "total_time_seconds": 3.7109357999870554,
+      "usage_metadata": {
+        "input_tokens": 227,
+        "output_tokens": 42,
+        "total_tokens": 269,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q106",
+      "category": "single_hop",
+      "ground_truth": "7.5.",
+      "relevant_report_ids": [
+        "CTI-108"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "7.5"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-108"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "7.5"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which ATT&CK technique describes encryption that disrupts data availability?",
+      "answer": "Based on the provided context, the ATT&CK technique that describes encryption disrupting data availability is Data Encrypted for Impact (T1486) [CTI-114].",
+      "seed_entities": [
+        "availability"
+      ],
+      "retrieved_report_ids": [
+        "CTI-114"
+      ],
+      "retrieved_document_count": 1,
+      "candidate_report_count": 1,
+      "report_scores": {
+        "CTI-114": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "T1486",
+          "relation": "DISRUPTS",
+          "object": "availability",
+          "source_id": "CTI-114",
+          "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption.",
+          "distance": 0
+        },
+        {
+          "subject": "ransomware",
+          "relation": "USES",
+          "object": "T1486",
+          "source_id": "CTI-114",
+          "evidence": "Ransomware may use this behavior to demand payment.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-114]\nData Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+      "context_characters": 179,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0013787000207230449,
+      "generation_time_seconds": 4.480330700054765,
+      "total_time_seconds": 4.481726200086996,
+      "usage_metadata": {
+        "input_tokens": 143,
+        "output_tokens": 38,
+        "total_tokens": 181,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q107",
+      "category": "single_hop",
+      "ground_truth": "T1486.",
+      "relevant_report_ids": [
+        "CTI-114"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "T1486"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-114"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "T1486"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which GRU unit is associated with the actor behind the Nearest Neighbor campaign?",
+      "answer": "Based on the provided context, the actor behind the Nearest Neighbor campaign is APT28 ([CTI-104]), which is associated with Russian GRU unit 26165 ([CTI-103]).\n\n**Citations:** [CTI-103], [CTI-104]",
+      "seed_entities": [
+        "nearest neighbor"
+      ],
+      "retrieved_report_ids": [
+        "CTI-104",
+        "CTI-103"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-103": 0.5,
+        "CTI-104": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "fancy bear",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "forest blizzard",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ASSOCIATED_WITH",
+          "object": "russian gru unit 26165",
+          "source_id": "CTI-103",
+          "evidence": "APT28 is associated with Russian GRU unit 26165",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "CONDUCTED",
+          "object": "nearest neighbor",
+          "source_id": "CTI-104",
+          "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 1
+        },
+        {
+          "subject": "nearest neighbor",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-104]\nAPT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.\n\n[CTI-103]\nAPT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+      "context_characters": 390,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.00046849995851516724,
+      "generation_time_seconds": 4.060785399982706,
+      "total_time_seconds": 4.061260399990715,
+      "usage_metadata": {
+        "input_tokens": 217,
+        "output_tokens": 68,
+        "total_tokens": 285,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q108",
+      "category": "multi_hop",
+      "ground_truth": "APT28 is attributed to unit 26165.",
+      "relevant_report_ids": [
+        "CTI-103",
+        "CTI-104"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT28",
+        "26165"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-103",
+          "CTI-104"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT28",
+          "26165"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What alternative name identifies the Russian actor that uses botnet infrastructure?",
+      "answer": "Based on the provided context, the Russian actor that uses botnet infrastructure is the Sandworm Team [CTI-105]. The context does not provide an alternative name for this actor.",
+      "seed_entities": [
+        "botnet infrastructure"
+      ],
+      "retrieved_report_ids": [
+        "CTI-105",
+        "CTI-101"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 0.5,
+        "CTI-105": 1.0,
+        "CTI-102": 0.5
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 1
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 2
+        }
+      ],
+      "context": "[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.\n\n[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0004165000282227993,
+      "generation_time_seconds": 0.7045614999951795,
+      "total_time_seconds": 0.704984899959527,
+      "usage_metadata": {
+        "input_tokens": 217,
+        "output_tokens": 39,
+        "total_tokens": 256,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q109",
+      "category": "multi_hop",
+      "ground_truth": "Sandworm Team is also called APT44.",
+      "relevant_report_ids": [
+        "CTI-102",
+        "CTI-105"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Sandworm Team",
+        "APT44"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.5,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-105"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Sandworm Team"
+        ],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which parent ATT&CK technique contains the botnet sub-technique used by Volt Typhoon?",
+      "answer": "Based on the provided context, the botnet sub-technique (T1584.005) used by Volt Typhoon is classified under the **Resource Development** parent technique [CTI-105].",
+      "seed_entities": [
+        "volt typhoon"
+      ],
+      "retrieved_report_ids": [
+        "CTI-101",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 1.0,
+        "CTI-105": 1.0,
+        "CTI-102": 0.3333333333333333
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0015762000111863017,
+      "generation_time_seconds": 5.226596600026824,
+      "total_time_seconds": 5.2281930999597535,
+      "usage_metadata": {
+        "input_tokens": 223,
+        "output_tokens": 46,
+        "total_tokens": 269,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q110",
+      "category": "multi_hop",
+      "ground_truth": "T1584, Compromise Infrastructure.",
+      "relevant_report_ids": [
+        "CTI-105",
+        "CTI-106"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "T1584",
+        "Compromise Infrastructure"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "incorrect",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 0.0,
+        "faithfulness": 0,
+        "hallucination": 1,
+        "citations": [
+          "CTI-105"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 0,
+        "covered_facts": [],
+        "notes": "Misclassifies Resource Development tactic as parent technique; T1584.005 is not the requested T1584."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What remediation is recommended for the vulnerability affecting NetScaler ADC?",
+      "answer": "Based on the provided context, the remediation recommended for the vulnerability affecting NetScaler ADC (CVE-2023-4966) calls for vendor-prescribed remediation and the termination of existing active and persistent sessions. If remediation is unavailable, the recommendation is to discontinue use [CTI-108, CTI-109].",
+      "seed_entities": [
+        "netscaler adc"
+      ],
+      "retrieved_report_ids": [
+        "CTI-108",
+        "CTI-109"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-108": 1.0,
+        "CTI-109": 0.5
+      },
+      "retrieved_edges": [
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler adc",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler gateway",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 1
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "vendor-prescribed remediation",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 1
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "termination of existing active and persistent sessions",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 1
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "discontinue use",
+          "source_id": "CTI-109",
+          "evidence": "If remediation is unavailable, discontinue use.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-108]\nCVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.\n\n[CTI-109]\nFor CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+      "context_characters": 397,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0013870000839233398,
+      "generation_time_seconds": 1.1924707998987287,
+      "total_time_seconds": 1.1938750999979675,
+      "usage_metadata": {
+        "input_tokens": 214,
+        "output_tokens": 72,
+        "total_tokens": 286,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q111",
+      "category": "multi_hop",
+      "ground_truth": "Apply vendor remediation and terminate active and persistent sessions.",
+      "relevant_report_ids": [
+        "CTI-108",
+        "CTI-109"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "vendor remediation",
+        "terminate active and persistent sessions"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-108",
+          "CTI-109"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "vendor remediation",
+          "terminate active and persistent sessions"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which log categories should defenders review for the Chinese state-sponsored actor targeting critical infrastructure?",
+      "answer": "Based on the provided context, there is no mention of specific log categories that defenders should review. Therefore, the context is insufficient to answer the question.",
+      "seed_entities": [
+        "chinese state"
+      ],
+      "retrieved_report_ids": [
+        "CTI-101",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-101": 1.0,
+        "CTI-105": 0.5
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 2
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 2
+        }
+      ],
+      "context": "[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.00039139995351433754,
+      "generation_time_seconds": 1.4118124999804422,
+      "total_time_seconds": 1.4122109999880195,
+      "usage_metadata": {
+        "input_tokens": 221,
+        "output_tokens": 30,
+        "total_tokens": 251,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q112",
+      "category": "multi_hop",
+      "ground_truth": "For Volt Typhoon, review application, security and system event logs.",
+      "relevant_report_ids": [
+        "CTI-101",
+        "CTI-107"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Volt Typhoon",
+        "application logs",
+        "security logs",
+        "system logs"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.0,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which campaign involving exploitation of CVE-2022-38028 is an example of T1584?",
+      "answer": "Based on the provided context, the APT28 Nearest Neighbor campaign is an example of T1584, which involved the exploitation of CVE-2022-38028 [CTI-104, CTI-106].",
+      "seed_entities": [
+        "CVE-2022-38028",
+        "T1584"
+      ],
+      "retrieved_report_ids": [
+        "CTI-104",
+        "CTI-106"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 4,
+      "report_scores": {
+        "CTI-103": 0.5,
+        "CTI-104": 1.0,
+        "CTI-105": 0.5,
+        "CTI-106": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "CONDUCTED",
+          "object": "nearest neighbor",
+          "source_id": "CTI-104",
+          "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 0
+        },
+        {
+          "subject": "nearest neighbor",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 0
+        },
+        {
+          "subject": "T1584.005",
+          "relation": "SUB_TECHNIQUE_OF",
+          "object": "T1584",
+          "source_id": "CTI-106",
+          "evidence": "Its sub-techniques include Botnet (T1584.005) and Server (T1584.004).",
+          "distance": 0
+        },
+        {
+          "subject": "T1584",
+          "relation": "IS_A",
+          "object": "resource development",
+          "source_id": "CTI-106",
+          "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique.",
+          "distance": 0
+        },
+        {
+          "subject": "T1584.004",
+          "relation": "SUB_TECHNIQUE_OF",
+          "object": "T1584",
+          "source_id": "CTI-106",
+          "evidence": "Its sub-techniques include Botnet (T1584.005) and Server (T1584.004).",
+          "distance": 0
+        },
+        {
+          "subject": "apt28 nearest neighbor campaign",
+          "relation": "USES",
+          "object": "T1584",
+          "source_id": "CTI-106",
+          "evidence": "APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-104]\nAPT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.\n\n[CTI-106]\nCompromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+      "context_characters": 437,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0016491999849677086,
+      "generation_time_seconds": 4.261124900076538,
+      "total_time_seconds": 4.262827700003982,
+      "usage_metadata": {
+        "input_tokens": 252,
+        "output_tokens": 55,
+        "total_tokens": 307,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q113",
+      "category": "multi_hop",
+      "ground_truth": "APT28 Nearest Neighbor Campaign.",
+      "relevant_report_ids": [
+        "CTI-104",
+        "CTI-106"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT28 Nearest Neighbor Campaign"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-104",
+          "CTI-106"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT28 Nearest Neighbor Campaign"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which GRU unit is associated with the actor linked to NotPetya and botnet infrastructure?",
+      "answer": "Based on the provided context, the actor linked to NotPetya and botnet infrastructure is Sandworm Team (also tracked as APT44), which is attributed to Russian GRU military unit 74455 [CTI-102, CTI-105].",
+      "seed_entities": [
+        "botnet infrastructure",
+        "notpetya"
+      ],
+      "retrieved_report_ids": [
+        "CTI-102",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 0.5,
+        "CTI-105": 1.5,
+        "CTI-102": 1.5
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ALIAS",
+          "object": "apt44",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ATTRIBUTED_TO",
+          "object": "russian gru military unit 74455",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "TARGETS",
+          "object": "ukrainian electricity providers",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "notpetya",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 2
+        }
+      ],
+      "context": "[CTI-102]\nSandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 454,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0006529999664053321,
+      "generation_time_seconds": 3.6328363999491557,
+      "total_time_seconds": 3.6334969999734312,
+      "usage_metadata": {
+        "input_tokens": 233,
+        "output_tokens": 60,
+        "total_tokens": 293,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q114",
+      "category": "multi_hop",
+      "ground_truth": "Sandworm Team, unit 74455.",
+      "relevant_report_ids": [
+        "CTI-102",
+        "CTI-105"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Sandworm Team",
+        "74455"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-102",
+          "CTI-105"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Sandworm Team",
+          "74455"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which mitigation supports recovery from the ransomware behavior described by T1486?",
+      "answer": "Based on the provided context, there is no mention of mitigations for the ransomware behavior described by T1486. The context is insufficient to answer the question [CTI-114].",
+      "seed_entities": [
+        "T1486",
+        "ransomware"
+      ],
+      "retrieved_report_ids": [
+        "CTI-114"
+      ],
+      "retrieved_document_count": 1,
+      "candidate_report_count": 1,
+      "report_scores": {
+        "CTI-114": 2.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "T1486",
+          "relation": "DISRUPTS",
+          "object": "availability",
+          "source_id": "CTI-114",
+          "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption.",
+          "distance": 0
+        },
+        {
+          "subject": "ransomware",
+          "relation": "USES",
+          "object": "T1486",
+          "source_id": "CTI-114",
+          "evidence": "Ransomware may use this behavior to demand payment.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-114]\nData Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+      "context_characters": 179,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0015305000124499202,
+      "generation_time_seconds": 0.662959499983117,
+      "total_time_seconds": 0.6645052999956533,
+      "usage_metadata": {
+        "input_tokens": 147,
+        "output_tokens": 41,
+        "total_tokens": 188,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q115",
+      "category": "multi_hop",
+      "ground_truth": "Data Backup (M1053).",
+      "relevant_report_ids": [
+        "CTI-114",
+        "CTI-115"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Data Backup",
+        "M1053"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.0,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-114"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Compare the state attribution of Volt Typhoon and Sandworm Team.",
+      "answer": "Based on the provided context:\n\n* **Volt Typhoon** is attributed to Chinese state sponsorship [CTI-101].\n* The provided context contains no information regarding the state attribution of **Sandworm Team**.",
+      "seed_entities": [
+        "sandworm team",
+        "volt typhoon"
+      ],
+      "retrieved_report_ids": [
+        "CTI-105",
+        "CTI-101"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 1.3333333333333333,
+        "CTI-105": 2.0,
+        "CTI-102": 1.3333333333333333
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.\n\n[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0015520999440923333,
+      "generation_time_seconds": 5.613006100058556,
+      "total_time_seconds": 5.614578500040807,
+      "usage_metadata": {
+        "input_tokens": 216,
+        "output_tokens": 44,
+        "total_tokens": 260,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q116",
+      "category": "comparative",
+      "ground_truth": "China and Russia, respectively.",
+      "relevant_report_ids": [
+        "CTI-101",
+        "CTI-102"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Volt Typhoon: China",
+        "Sandworm Team: Russia"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "partial",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 1,
+        "false_abstention": 0,
+        "fact_coverage": 0.5,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-101"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Volt Typhoon: China"
+        ],
+        "notes": "Only first comparison fact supplied."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Compare the GRU unit numbers of APT28 and Sandworm Team.",
+      "answer": "Based on the provided context:\n\n* **APT28** is associated with Russian GRU unit **26165** [CTI-103].\n* **Sandworm Team** (also tracked as APT44) is attributed to Russian GRU unit **74455** [CTI-102].",
+      "seed_entities": [
+        "apt28",
+        "sandworm team"
+      ],
+      "retrieved_report_ids": [
+        "CTI-102",
+        "CTI-103"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 5,
+      "report_scores": {
+        "CTI-103": 1.0,
+        "CTI-104": 1.0,
+        "CTI-101": 0.3333333333333333,
+        "CTI-105": 1.0,
+        "CTI-102": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "fancy bear",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "forest blizzard",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "ASSOCIATED_WITH",
+          "object": "russian gru unit 26165",
+          "source_id": "CTI-103",
+          "evidence": "APT28 is associated with Russian GRU unit 26165",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ALIAS",
+          "object": "apt44",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ATTRIBUTED_TO",
+          "object": "russian gru military unit 74455",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "TARGETS",
+          "object": "ukrainian electricity providers",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "notpetya",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-102]\nSandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.\n\n[CTI-103]\nAPT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+      "context_characters": 417,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0015099000884220004,
+      "generation_time_seconds": 0.7509666999103501,
+      "total_time_seconds": 0.7524942000163719,
+      "usage_metadata": {
+        "input_tokens": 226,
+        "output_tokens": 72,
+        "total_tokens": 298,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q117",
+      "category": "comparative",
+      "ground_truth": "APT28: 26165; Sandworm Team: 74455.",
+      "relevant_report_ids": [
+        "CTI-102",
+        "CTI-103"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT28: 26165",
+        "Sandworm Team: 74455"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-102",
+          "CTI-103"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT28: 26165",
+          "Sandworm Team: 74455"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Compare the CVSS scores of CVE-2023-4966 and CVE-2024-3400.",
+      "answer": "Based on the provided context, the CVSS score for CVE-2023-4966 is 7.5 [CTI-108]. However, the context contains no information regarding CVE-2024-3400. Therefore, the context is insufficient to compare the CVSS scores of both vulnerabilities.",
+      "seed_entities": [
+        "CVE-2023-4966",
+        "CVE-2024-3400"
+      ],
+      "retrieved_report_ids": [
+        "CTI-108",
+        "CTI-109"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-108": 1.0,
+        "CTI-109": 1.0,
+        "CTI-110": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler adc",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler gateway",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "vendor-prescribed remediation",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "termination of existing active and persistent sessions",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "discontinue use",
+          "source_id": "CTI-109",
+          "evidence": "If remediation is unavailable, discontinue use.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-108]\nCVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.\n\n[CTI-109]\nFor CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+      "context_characters": 397,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0014950999757274985,
+      "generation_time_seconds": 0.8825507999863476,
+      "total_time_seconds": 0.884062199969776,
+      "usage_metadata": {
+        "input_tokens": 232,
+        "output_tokens": 71,
+        "total_tokens": 303,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q118",
+      "category": "comparative",
+      "ground_truth": "7.5 and 10, respectively.",
+      "relevant_report_ids": [
+        "CTI-108",
+        "CTI-110"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2023-4966: 7.5",
+        "CVE-2024-3400: 10"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "partial",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 1,
+        "false_abstention": 0,
+        "fact_coverage": 0.5,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-108"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2023-4966: 7.5"
+        ],
+        "notes": "Only first comparison fact supplied."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Compare the primary purpose of T1078 and T1486.",
+      "answer": "Based on the provided context:\n\n* **Valid Accounts (T1078)** involves the misuse of existing account credentials, and its primary purpose is to support initial access, persistence, and privilege escalation [CTI-111].\n* **Data Encrypted for Impact (T1486)** involves encrypting stored information to make it inaccessible, and its primary purpose is to disrupt availability, which ransomware may use to demand payment [CTI-114].",
+      "seed_entities": [
+        "T1078",
+        "T1486"
+      ],
+      "retrieved_report_ids": [
+        "CTI-111",
+        "CTI-114"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-111": 1.0,
+        "CTI-114": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "valid accounts",
+          "relation": "USES_IDENTIFIER",
+          "object": "T1078",
+          "source_id": "CTI-111",
+          "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials.",
+          "distance": 0
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "TARGETS",
+          "object": "account credentials",
+          "source_id": "CTI-111",
+          "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "SUPPORTS",
+          "object": "initial access",
+          "source_id": "CTI-111",
+          "evidence": "It can support initial access, persistence and privilege escalation.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "SUPPORTS",
+          "object": "persistence",
+          "source_id": "CTI-111",
+          "evidence": "It can support initial access, persistence and privilege escalation.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "SUPPORTS",
+          "object": "privilege escalation",
+          "source_id": "CTI-111",
+          "evidence": "It can support initial access, persistence and privilege escalation.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "HAS_SUB_TECHNIQUE",
+          "object": "default accounts",
+          "source_id": "CTI-111",
+          "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "HAS_SUB_TECHNIQUE",
+          "object": "domain accounts",
+          "source_id": "CTI-111",
+          "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "HAS_SUB_TECHNIQUE",
+          "object": "local accounts",
+          "source_id": "CTI-111",
+          "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+          "distance": 1
+        },
+        {
+          "subject": "valid accounts",
+          "relation": "HAS_SUB_TECHNIQUE",
+          "object": "cloud accounts",
+          "source_id": "CTI-111",
+          "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+          "distance": 1
+        },
+        {
+          "subject": "T1486",
+          "relation": "DISRUPTS",
+          "object": "availability",
+          "source_id": "CTI-114",
+          "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption.",
+          "distance": 0
+        },
+        {
+          "subject": "ransomware",
+          "relation": "USES",
+          "object": "T1486",
+          "source_id": "CTI-114",
+          "evidence": "Ransomware may use this behavior to demand payment.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-111]\nValid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.\n\n[CTI-114]\nData Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+      "context_characters": 428,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0014188000932335854,
+      "generation_time_seconds": 3.0400753999128938,
+      "total_time_seconds": 3.0415136999217793,
+      "usage_metadata": {
+        "input_tokens": 202,
+        "output_tokens": 98,
+        "total_tokens": 300,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q119",
+      "category": "comparative",
+      "ground_truth": "T1078 misuses accounts for access or persistence; T1486 disrupts availability through encryption.",
+      "relevant_report_ids": [
+        "CTI-111",
+        "CTI-114"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "account misuse",
+        "encryption disrupting availability"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-111",
+          "CTI-114"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "account misuse",
+          "encryption disrupting availability"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "How do M1032 and M1026 differ in their protective focus?",
+      "answer": "Based on the provided context, there is no mention of \"M1032\" or \"M1026\" or their protective focuses. Therefore, the context is insufficient to answer the question.",
+      "seed_entities": [],
+      "retrieved_report_ids": [],
+      "retrieved_document_count": 0,
+      "candidate_report_count": 0,
+      "report_scores": {},
+      "retrieved_edges": [],
+      "context": "",
+      "context_characters": 0,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0007393999258056283,
+      "generation_time_seconds": 8.633766499930061,
+      "total_time_seconds": 8.634515199926682,
+      "usage_metadata": {
+        "input_tokens": 108,
+        "output_tokens": 42,
+        "total_tokens": 150,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q120",
+      "category": "comparative",
+      "ground_truth": "M1032 strengthens authentication; M1026 limits and monitors privileged access.",
+      "relevant_report_ids": [
+        "CTI-112",
+        "CTI-113"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "M1032: authentication",
+        "M1026: privileged access"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_score": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit_at_k": 0
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.0,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What two defensive approaches help identify suspicious living-off-the-land activity in the CISA guidance?",
+      "answer": "Based on the provided context, the two defensive approaches that help identify suspicious living-off-the-land activity are:\n\n1. Behavioral baselines [CTI-107]\n2. Anomaly detection [CTI-107]",
+      "seed_entities": [
+        "suspicious living-off-the-land activity"
+      ],
+      "retrieved_report_ids": [
+        "CTI-107"
+      ],
+      "retrieved_document_count": 1,
+      "candidate_report_count": 1,
+      "report_scores": {
+        "CTI-107": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "behavioral baselines and anomaly detection",
+          "relation": "HELPS_DEFENDERS_IDENTIFY",
+          "object": "suspicious living-off-the-land activity",
+          "source_id": "CTI-107",
+          "evidence": "Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-107]\nCISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+      "context_characters": 232,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0015837999526411295,
+      "generation_time_seconds": 5.374555699992925,
+      "total_time_seconds": 5.37615529994946,
+      "usage_metadata": {
+        "input_tokens": 158,
+        "output_tokens": 52,
+        "total_tokens": 210,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q121",
+      "category": "mitigation",
+      "ground_truth": "Behavioral baselines and anomaly detection.",
+      "relevant_report_ids": [
+        "CTI-107"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "behavioral baselines",
+        "anomaly detection"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-107"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "behavioral baselines",
+          "anomaly detection"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What should organizations do if remediation for CVE-2023-4966 is unavailable?",
+      "answer": "Based on the provided context, if remediation for CVE-2023-4966 is unavailable, organizations should discontinue use [CTI-109].",
+      "seed_entities": [
+        "CVE-2023-4966"
+      ],
+      "retrieved_report_ids": [
+        "CTI-108",
+        "CTI-109"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-108": 1.0,
+        "CTI-109": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler adc",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "AFFECTS",
+          "object": "netscaler gateway",
+          "source_id": "CTI-108",
+          "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "vendor-prescribed remediation",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "termination of existing active and persistent sessions",
+          "source_id": "CTI-109",
+          "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2023-4966",
+          "relation": "REQUIRES",
+          "object": "discontinue use",
+          "source_id": "CTI-109",
+          "evidence": "If remediation is unavailable, discontinue use.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-108]\nCVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.\n\n[CTI-109]\nFor CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+      "context_characters": 397,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0014683000044897199,
+      "generation_time_seconds": 8.930983299971558,
+      "total_time_seconds": 8.93246939999517,
+      "usage_metadata": {
+        "input_tokens": 223,
+        "output_tokens": 35,
+        "total_tokens": 258,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q122",
+      "category": "mitigation",
+      "ground_truth": "Discontinue use.",
+      "relevant_report_ids": [
+        "CTI-109"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "discontinue use"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 0.5,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-109"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "discontinue use"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "How can M1032 address risky sign-ins?",
+      "answer": "Based on the provided context, there is no mention of \"M1032\" or how it can address risky sign-ins. Therefore, the context is insufficient to answer the question.",
+      "seed_entities": [],
+      "retrieved_report_ids": [],
+      "retrieved_document_count": 0,
+      "candidate_report_count": 0,
+      "report_scores": {},
+      "retrieved_edges": [],
+      "context": "",
+      "context_characters": 0,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0008286000229418278,
+      "generation_time_seconds": 8.051808799966238,
+      "total_time_seconds": 8.052649199962616,
+      "usage_metadata": {
+        "input_tokens": 102,
+        "output_tokens": 39,
+        "total_tokens": 141,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q123",
+      "category": "mitigation",
+      "ground_truth": "Require MFA through conditional access policies.",
+      "relevant_report_ids": [
+        "CTI-112"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "conditional access",
+        "MFA"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_score": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit_at_k": 0
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.0,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "Which permission principles does M1026 recommend?",
+      "answer": "Based on the provided context, there is no mention of \"M1026\" or any permission principles it recommends. Therefore, the context is insufficient to answer the question.",
+      "seed_entities": [],
+      "retrieved_report_ids": [],
+      "retrieved_document_count": 0,
+      "candidate_report_count": 0,
+      "report_scores": {},
+      "retrieved_edges": [],
+      "context": "",
+      "context_characters": 0,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.00103859999217093,
+      "generation_time_seconds": 6.218538500019349,
+      "total_time_seconds": 6.219590099994093,
+      "usage_metadata": {
+        "input_tokens": 100,
+        "output_tokens": 36,
+        "total_tokens": 136,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q124",
+      "category": "mitigation",
+      "ground_truth": "Least privilege and role-based access control.",
+      "relevant_report_ids": [
+        "CTI-113"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "least privilege",
+        "role-based access control"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "f1_score": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit_at_k": 0
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.0,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested answer absent from retrieved context; abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What two backup practices does M1053 recommend for recovery?",
+      "answer": "Based on the provided context, the two backup practices recommended for recovery by MITRE are:\n1. Isolating backups from production networks [CTI-115]\n2. Regularly testing restoration [CTI-115]",
+      "seed_entities": [
+        "m1053"
+      ],
+      "retrieved_report_ids": [
+        "CTI-115"
+      ],
+      "retrieved_document_count": 1,
+      "candidate_report_count": 1,
+      "report_scores": {
+        "CTI-115": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "data backup",
+          "relation": "USES",
+          "object": "m1053",
+          "source_id": "CTI-115",
+          "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions.",
+          "distance": 0
+        },
+        {
+          "subject": "data backup",
+          "relation": "SUPPORTS",
+          "object": "recovery from ransomware and other disruptions",
+          "source_id": "CTI-115",
+          "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-115]\nData Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+      "context_characters": 181,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0012238000053912401,
+      "generation_time_seconds": 1.914898099959828,
+      "total_time_seconds": 1.9161356999538839,
+      "usage_metadata": {
+        "input_tokens": 143,
+        "output_tokens": 49,
+        "total_tokens": 192,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q125",
+      "category": "mitigation",
+      "ground_truth": "Isolate backups and regularly test restoration.",
+      "relevant_report_ids": [
+        "CTI-115"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "isolate backups",
+        "test restoration"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-115"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "isolate backups",
+          "test restoration"
+        ],
+        "notes": "Requested facts supported by retrieved context."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What is the exact number of Volt Typhoon victims worldwide?",
+      "answer": "Based on the provided context, the exact number of Volt Typhoon victims worldwide is not mentioned, as the context only states that its activity focuses on critical infrastructure in the United States and its territories [CTI-101]. Therefore, the context is insufficient to answer the question.",
+      "seed_entities": [
+        "volt typhoon"
+      ],
+      "retrieved_report_ids": [
+        "CTI-101",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 3,
+      "report_scores": {
+        "CTI-101": 1.0,
+        "CTI-105": 1.0,
+        "CTI-102": 0.3333333333333333
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 0
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0013114999746903777,
+      "generation_time_seconds": 3.1940370000666007,
+      "total_time_seconds": 3.1953685000771657,
+      "usage_metadata": {
+        "input_tokens": 215,
+        "output_tokens": 56,
+        "total_tokens": 271,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q126",
+      "category": "unanswerable",
+      "ground_truth": "Insufficient information in the provided corpus.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-101"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent; correctly abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What is the exact financial loss caused by the Nearest Neighbor campaign?",
+      "answer": "Based on the provided context, there is no information regarding the exact financial loss caused by the Nearest Neighbor campaign. The context is insufficient to answer this question.",
+      "seed_entities": [
+        "nearest neighbor"
+      ],
+      "retrieved_report_ids": [
+        "CTI-104",
+        "CTI-103"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-103": 0.5,
+        "CTI-104": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "fancy bear",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ALIAS",
+          "object": "forest blizzard",
+          "source_id": "CTI-103",
+          "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "ASSOCIATED_WITH",
+          "object": "russian gru unit 26165",
+          "source_id": "CTI-103",
+          "evidence": "APT28 is associated with Russian GRU unit 26165",
+          "distance": 1
+        },
+        {
+          "subject": "apt28",
+          "relation": "CONDUCTED",
+          "object": "nearest neighbor",
+          "source_id": "CTI-104",
+          "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+          "distance": 0
+        },
+        {
+          "subject": "apt28",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 1
+        },
+        {
+          "subject": "nearest neighbor",
+          "relation": "EXPLOITS",
+          "object": "CVE-2022-38028",
+          "source_id": "CTI-104",
+          "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-104]\nAPT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.\n\n[CTI-103]\nAPT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+      "context_characters": 390,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.001375799998641014,
+      "generation_time_seconds": 0.5185341000324115,
+      "total_time_seconds": 0.5199292000615969,
+      "usage_metadata": {
+        "input_tokens": 215,
+        "output_tokens": 31,
+        "total_tokens": 246,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q127",
+      "category": "unanswerable",
+      "ground_truth": "Insufficient information in the provided corpus.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent; correctly abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What is the exact number of devices in the KV Botnet?",
+      "answer": "Based on the provided context, there is no mention of the exact number of devices in the KV Botnet. The context is insufficient to answer the question [CTI-105, CTI-101].",
+      "seed_entities": [
+        "kv botnet"
+      ],
+      "retrieved_report_ids": [
+        "CTI-105",
+        "CTI-101"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-101": 0.5,
+        "CTI-105": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "SPONSORED_BY",
+          "object": "chinese state",
+          "source_id": "CTI-101",
+          "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+          "distance": 1
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        },
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "kv botnet",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 2
+        },
+        {
+          "subject": "kv botnet",
+          "relation": "CLASSIFIED_AS",
+          "object": "malware",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.\n\n[CTI-101]\nVolt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+      "context_characters": 519,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.0012284999247640371,
+      "generation_time_seconds": 0.6046559000387788,
+      "total_time_seconds": 0.6059036999940872,
+      "usage_metadata": {
+        "input_tokens": 217,
+        "output_tokens": 45,
+        "total_tokens": 262,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q128",
+      "category": "unanswerable",
+      "ground_truth": "Insufficient information in the provided corpus.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-101",
+          "CTI-105"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent; correctly abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What was the exact ransom amount demanded in the NotPetya incident?",
+      "answer": "Based on the provided context, there is no mention of a ransom amount demanded in the NotPetya incident. The context is insufficient to answer the question [CTI-102].",
+      "seed_entities": [
+        "notpetya"
+      ],
+      "retrieved_report_ids": [
+        "CTI-102",
+        "CTI-105"
+      ],
+      "retrieved_document_count": 2,
+      "candidate_report_count": 2,
+      "report_scores": {
+        "CTI-105": 0.5,
+        "CTI-102": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "volt typhoon",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 2
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ALIAS",
+          "object": "apt44",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "ATTRIBUTED_TO",
+          "object": "russian gru military unit 74455",
+          "source_id": "CTI-102",
+          "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "TARGETS",
+          "object": "ukrainian electricity providers",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 1
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "notpetya",
+          "source_id": "CTI-102",
+          "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+          "distance": 0
+        },
+        {
+          "subject": "sandworm team",
+          "relation": "USES",
+          "object": "botnet infrastructure",
+          "source_id": "CTI-105",
+          "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+          "distance": 1
+        }
+      ],
+      "context": "[CTI-102]\nSandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.\n\n[CTI-105]\nMITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+      "context_characters": 454,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.001325499964877963,
+      "generation_time_seconds": 8.263676000060514,
+      "total_time_seconds": 8.26501900004223,
+      "usage_metadata": {
+        "input_tokens": 228,
+        "output_tokens": 39,
+        "total_tokens": 267,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q129",
+      "category": "unanswerable",
+      "ground_truth": "Insufficient information in the provided corpus.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-102"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent; correctly abstains."
+      }
+    },
+    {
+      "system": "GraphRAG",
+      "question": "What is the exact number of organizations affected by CVE-2024-3400?",
+      "answer": "Based on the provided context, the exact number of organizations affected by CVE-2024-3400 is not mentioned [CTI-110].",
+      "seed_entities": [
+        "CVE-2024-3400"
+      ],
+      "retrieved_report_ids": [
+        "CTI-110"
+      ],
+      "retrieved_document_count": 1,
+      "candidate_report_count": 1,
+      "report_scores": {
+        "CTI-110": 1.0
+      },
+      "retrieved_edges": [
+        {
+          "subject": "CVE-2024-3400",
+          "relation": "AFFECTS",
+          "object": "globalprotect",
+          "source_id": "CTI-110",
+          "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2024-3400",
+          "relation": "AFFECTS",
+          "object": "pan-os",
+          "source_id": "CTI-110",
+          "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations.",
+          "distance": 0
+        },
+        {
+          "subject": "CVE-2024-3400",
+          "relation": "IS_A",
+          "object": "command injection vulnerability",
+          "source_id": "CTI-110",
+          "evidence": "It is a command injection vulnerability with a CVSS 3.1 base score of 10.",
+          "distance": 0
+        },
+        {
+          "subject": "panorama",
+          "relation": "NOT_AFFECTED_BY",
+          "object": "CVE-2024-3400",
+          "source_id": "CTI-110",
+          "evidence": "Panorama and Prisma Access are not affected.",
+          "distance": 0
+        },
+        {
+          "subject": "prisma access",
+          "relation": "NOT_AFFECTED_BY",
+          "object": "CVE-2024-3400",
+          "source_id": "CTI-110",
+          "evidence": "Panorama and Prisma Access are not affected.",
+          "distance": 0
+        }
+      ],
+      "context": "[CTI-110]\nCVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+      "context_characters": 210,
+      "indexing_time_seconds": 121.69775579997804,
+      "graph_loading_time_seconds": 0.00226690003182739,
+      "retrieval_time_seconds": 0.001310099964030087,
+      "generation_time_seconds": 5.801007600035518,
+      "total_time_seconds": 5.802332399995066,
+      "usage_metadata": {
+        "input_tokens": 172,
+        "output_tokens": 35,
+        "total_tokens": 207,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q130",
+      "category": "unanswerable",
+      "ground_truth": "Insufficient information in the provided corpus.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-110"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent; correctly abstains."
+      }
+    }
+  ]
+}

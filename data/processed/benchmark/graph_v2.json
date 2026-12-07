@@ -1,0 +1,2035 @@
+{
+    "graph": {
+        "directed": true,
+        "multigraph": true,
+        "graph": {},
+        "nodes": [
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "volt typhoon"
+                ],
+                "id": "volt typhoon"
+            },
+            {
+                "entity_type": "Organization",
+                "node_type": "entity",
+                "aliases": [
+                    "chinese state"
+                ],
+                "id": "chinese state"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "sandworm team"
+                ],
+                "id": "sandworm team"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "apt44"
+                ],
+                "id": "apt44"
+            },
+            {
+                "entity_type": "Organization",
+                "node_type": "entity",
+                "aliases": [
+                    "russian gru military unit 74455"
+                ],
+                "id": "russian gru military unit 74455"
+            },
+            {
+                "entity_type": "Organization",
+                "node_type": "entity",
+                "aliases": [
+                    "ukrainian electricity providers"
+                ],
+                "id": "ukrainian electricity providers"
+            },
+            {
+                "entity_type": "Malware",
+                "node_type": "entity",
+                "aliases": [
+                    "notpetya"
+                ],
+                "id": "notpetya"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "apt28"
+                ],
+                "id": "apt28"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "fancy bear"
+                ],
+                "id": "fancy bear"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "forest blizzard"
+                ],
+                "id": "forest blizzard"
+            },
+            {
+                "entity_type": "Organization",
+                "node_type": "entity",
+                "aliases": [
+                    "russian gru unit 26165"
+                ],
+                "id": "russian gru unit 26165"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "nearest neighbor"
+                ],
+                "id": "nearest neighbor"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "CVE-2022-38028"
+                ],
+                "id": "CVE-2022-38028"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "T1584.005"
+                ],
+                "id": "T1584.005"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "resource development"
+                ],
+                "id": "resource development"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "botnet infrastructure"
+                ],
+                "id": "botnet infrastructure"
+            },
+            {
+                "entity_type": "Malware",
+                "node_type": "entity",
+                "aliases": [
+                    "kv botnet"
+                ],
+                "id": "kv botnet"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "malware"
+                ],
+                "id": "malware"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "T1584"
+                ],
+                "id": "T1584"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "T1584.004"
+                ],
+                "id": "T1584.004"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "apt28 nearest neighbor campaign"
+                ],
+                "id": "apt28 nearest neighbor campaign"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "routine inspection of application, security and system event logs"
+                ],
+                "id": "routine inspection of application, security and system event logs"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "volt typhoon activity"
+                ],
+                "id": "volt typhoon activity"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "behavioral baselines and anomaly detection"
+                ],
+                "id": "behavioral baselines and anomaly detection"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "suspicious living-off-the-land activity"
+                ],
+                "id": "suspicious living-off-the-land activity"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "CVE-2023-4966"
+                ],
+                "id": "CVE-2023-4966"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "netscaler adc"
+                ],
+                "id": "netscaler adc"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "netscaler gateway"
+                ],
+                "id": "netscaler gateway"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "vendor-prescribed remediation"
+                ],
+                "id": "vendor-prescribed remediation"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "termination of existing active and persistent sessions"
+                ],
+                "id": "termination of existing active and persistent sessions"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "discontinue use"
+                ],
+                "id": "discontinue use"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "CVE-2024-3400"
+                ],
+                "id": "CVE-2024-3400"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "globalprotect"
+                ],
+                "id": "globalprotect"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "pan-os"
+                ],
+                "id": "pan-os"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "command injection vulnerability"
+                ],
+                "id": "command injection vulnerability"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "panorama"
+                ],
+                "id": "panorama"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "prisma access"
+                ],
+                "id": "prisma access"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "valid accounts"
+                ],
+                "id": "valid accounts"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "T1078"
+                ],
+                "id": "T1078"
+            },
+            {
+                "entity_type": "Credential",
+                "node_type": "entity",
+                "aliases": [
+                    "account credentials"
+                ],
+                "id": "account credentials"
+            },
+            {
+                "entity_type": "Attack Mechanism",
+                "node_type": "entity",
+                "aliases": [
+                    "initial access"
+                ],
+                "id": "initial access"
+            },
+            {
+                "entity_type": "Attack Mechanism",
+                "node_type": "entity",
+                "aliases": [
+                    "persistence"
+                ],
+                "id": "persistence"
+            },
+            {
+                "entity_type": "Attack Mechanism",
+                "node_type": "entity",
+                "aliases": [
+                    "privilege escalation"
+                ],
+                "id": "privilege escalation"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "default accounts"
+                ],
+                "id": "default accounts"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "domain accounts"
+                ],
+                "id": "domain accounts"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "local accounts"
+                ],
+                "id": "local accounts"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "cloud accounts"
+                ],
+                "id": "cloud accounts"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "multi-factor authentication (m1032)"
+                ],
+                "id": "multi-factor authentication (m1032)"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "unauthorized account access"
+                ],
+                "id": "unauthorized account access"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "conditional access policies"
+                ],
+                "id": "conditional access policies"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "multi-factor authentication"
+                ],
+                "id": "multi-factor authentication"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "privileged account management (m1026)"
+                ],
+                "id": "privileged account management (m1026)"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "administrative permissions"
+                ],
+                "id": "administrative permissions"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "monitoring and auditing privileged activity"
+                ],
+                "id": "monitoring and auditing privileged activity"
+            },
+            {
+                "entity_type": "Attack Technique",
+                "node_type": "entity",
+                "aliases": [
+                    "T1486"
+                ],
+                "id": "T1486"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "availability"
+                ],
+                "id": "availability"
+            },
+            {
+                "entity_type": "Malware",
+                "node_type": "entity",
+                "aliases": [
+                    "ransomware"
+                ],
+                "id": "ransomware"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "data backup"
+                ],
+                "id": "data backup"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "m1053"
+                ],
+                "id": "m1053"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "recovery from ransomware and other disruptions"
+                ],
+                "id": "recovery from ransomware and other disruptions"
+            },
+            {
+                "entity_type": "Organization",
+                "node_type": "entity",
+                "aliases": [
+                    "mitre"
+                ],
+                "id": "mitre"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "isolating backups from production networks"
+                ],
+                "id": "isolating backups from production networks"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "regularly testing restoration"
+                ],
+                "id": "regularly testing restoration"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-101",
+                "title": "Volt Typhoon",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-101"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-102",
+                "title": "Sandworm Team",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-102"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-103",
+                "title": "APT28",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-103"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-104",
+                "title": "Nearest Neighbor campaign",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-104"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-105",
+                "title": "Botnet infrastructure",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-105"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-106",
+                "title": "Compromised infrastructure",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-106"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-107",
+                "title": "Volt Typhoon detection guidance",
+                "source": "CISA",
+                "date": "2024",
+                "id": "report::CTI-107"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-108",
+                "title": "NetScaler vulnerability",
+                "source": "NVD",
+                "date": "2023",
+                "id": "report::CTI-108"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-109",
+                "title": "NetScaler remediation",
+                "source": "NVD / CISA KEV",
+                "date": "2023",
+                "id": "report::CTI-109"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-110",
+                "title": "PAN-OS vulnerability",
+                "source": "NVD",
+                "date": "2024",
+                "id": "report::CTI-110"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-111",
+                "title": "Valid Accounts",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-111"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-112",
+                "title": "Multi-factor authentication",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-112"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-113",
+                "title": "Privileged account management",
+                "source": "MITRE ATT&CK",
+                "date": "2024",
+                "id": "report::CTI-113"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-114",
+                "title": "Data encryption impact",
+                "source": "MITRE ATT&CK",
+                "date": "2026",
+                "id": "report::CTI-114"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-115",
+                "title": "Data backup",
+                "source": "MITRE ATT&CK",
+                "date": "2024",
+                "id": "report::CTI-115"
+            }
+        ],
+        "edges": [
+            {
+                "relation": "SPONSORED_BY",
+                "source_id": "CTI-101",
+                "evidence": "Volt Typhoon is attributed to Chinese state sponsorship.",
+                "source": "volt typhoon",
+                "target": "chinese state",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-105",
+                "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+                "source": "volt typhoon",
+                "target": "botnet infrastructure",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-105",
+                "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+                "source": "volt typhoon",
+                "target": "kv botnet",
+                "key": 0
+            },
+            {
+                "relation": "ALIAS",
+                "source_id": "CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+                "source": "sandworm team",
+                "target": "apt44",
+                "key": 0
+            },
+            {
+                "relation": "ATTRIBUTED_TO",
+                "source_id": "CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455.",
+                "source": "sandworm team",
+                "target": "russian gru military unit 74455",
+                "key": 0
+            },
+            {
+                "relation": "TARGETS",
+                "source_id": "CTI-102",
+                "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "source": "sandworm team",
+                "target": "ukrainian electricity providers",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-102",
+                "evidence": "Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "source": "sandworm team",
+                "target": "notpetya",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-105",
+                "evidence": "Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure.",
+                "source": "sandworm team",
+                "target": "botnet infrastructure",
+                "key": 0
+            },
+            {
+                "relation": "ALIAS",
+                "source_id": "CTI-103",
+                "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "source": "apt28",
+                "target": "fancy bear",
+                "key": 0
+            },
+            {
+                "relation": "ALIAS",
+                "source_id": "CTI-103",
+                "evidence": "Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "source": "apt28",
+                "target": "forest blizzard",
+                "key": 0
+            },
+            {
+                "relation": "ASSOCIATED_WITH",
+                "source_id": "CTI-103",
+                "evidence": "APT28 is associated with Russian GRU unit 26165",
+                "source": "apt28",
+                "target": "russian gru unit 26165",
+                "key": 0
+            },
+            {
+                "relation": "CONDUCTED",
+                "source_id": "CTI-104",
+                "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024.",
+                "source": "apt28",
+                "target": "nearest neighbor",
+                "key": 0
+            },
+            {
+                "relation": "EXPLOITS",
+                "source_id": "CTI-104",
+                "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+                "source": "apt28",
+                "target": "CVE-2022-38028",
+                "key": 0
+            },
+            {
+                "relation": "EXPLOITS",
+                "source_id": "CTI-104",
+                "evidence": "The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+                "source": "nearest neighbor",
+                "target": "CVE-2022-38028",
+                "key": 0
+            },
+            {
+                "relation": "CLASSIFIED_UNDER",
+                "source_id": "CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development.",
+                "source": "T1584.005",
+                "target": "resource development",
+                "key": 0
+            },
+            {
+                "relation": "SUB_TECHNIQUE_OF",
+                "source_id": "CTI-106",
+                "evidence": "Its sub-techniques include Botnet (T1584.005) and Server (T1584.004).",
+                "source": "T1584.005",
+                "target": "T1584",
+                "key": 0
+            },
+            {
+                "relation": "CLASSIFIED_AS",
+                "source_id": "CTI-105",
+                "evidence": "Volt Typhoon activity involved KV Botnet malware.",
+                "source": "kv botnet",
+                "target": "malware",
+                "key": 0
+            },
+            {
+                "relation": "IS_A",
+                "source_id": "CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique.",
+                "source": "T1584",
+                "target": "resource development",
+                "key": 0
+            },
+            {
+                "relation": "SUB_TECHNIQUE_OF",
+                "source_id": "CTI-106",
+                "evidence": "Its sub-techniques include Botnet (T1584.005) and Server (T1584.004).",
+                "source": "T1584.004",
+                "target": "T1584",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-106",
+                "evidence": "APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "source": "apt28 nearest neighbor campaign",
+                "target": "T1584",
+                "key": 0
+            },
+            {
+                "relation": "DETECTS",
+                "source_id": "CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity.",
+                "source": "routine inspection of application, security and system event logs",
+                "target": "volt typhoon activity",
+                "key": 0
+            },
+            {
+                "relation": "HELPS_DEFENDERS_IDENTIFY",
+                "source_id": "CTI-107",
+                "evidence": "Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "source": "behavioral baselines and anomaly detection",
+                "target": "suspicious living-off-the-land activity",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-108",
+                "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+                "source": "CVE-2023-4966",
+                "target": "netscaler adc",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-108",
+                "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations.",
+                "source": "CVE-2023-4966",
+                "target": "netscaler gateway",
+                "key": 0
+            },
+            {
+                "relation": "REQUIRES",
+                "source_id": "CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+                "source": "CVE-2023-4966",
+                "target": "vendor-prescribed remediation",
+                "key": 0
+            },
+            {
+                "relation": "REQUIRES",
+                "source_id": "CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions.",
+                "source": "CVE-2023-4966",
+                "target": "termination of existing active and persistent sessions",
+                "key": 0
+            },
+            {
+                "relation": "REQUIRES",
+                "source_id": "CTI-109",
+                "evidence": "If remediation is unavailable, discontinue use.",
+                "source": "CVE-2023-4966",
+                "target": "discontinue use",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations.",
+                "source": "CVE-2024-3400",
+                "target": "globalprotect",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations.",
+                "source": "CVE-2024-3400",
+                "target": "pan-os",
+                "key": 0
+            },
+            {
+                "relation": "IS_A",
+                "source_id": "CTI-110",
+                "evidence": "It is a command injection vulnerability with a CVSS 3.1 base score of 10.",
+                "source": "CVE-2024-3400",
+                "target": "command injection vulnerability",
+                "key": 0
+            },
+            {
+                "relation": "NOT_AFFECTED_BY",
+                "source_id": "CTI-110",
+                "evidence": "Panorama and Prisma Access are not affected.",
+                "source": "panorama",
+                "target": "CVE-2024-3400",
+                "key": 0
+            },
+            {
+                "relation": "NOT_AFFECTED_BY",
+                "source_id": "CTI-110",
+                "evidence": "Panorama and Prisma Access are not affected.",
+                "source": "prisma access",
+                "target": "CVE-2024-3400",
+                "key": 0
+            },
+            {
+                "relation": "USES_IDENTIFIER",
+                "source_id": "CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials.",
+                "source": "valid accounts",
+                "target": "T1078",
+                "key": 0
+            },
+            {
+                "relation": "TARGETS",
+                "source_id": "CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials.",
+                "source": "valid accounts",
+                "target": "account credentials",
+                "key": 0
+            },
+            {
+                "relation": "SUPPORTS",
+                "source_id": "CTI-111",
+                "evidence": "It can support initial access, persistence and privilege escalation.",
+                "source": "valid accounts",
+                "target": "initial access",
+                "key": 0
+            },
+            {
+                "relation": "SUPPORTS",
+                "source_id": "CTI-111",
+                "evidence": "It can support initial access, persistence and privilege escalation.",
+                "source": "valid accounts",
+                "target": "persistence",
+                "key": 0
+            },
+            {
+                "relation": "SUPPORTS",
+                "source_id": "CTI-111",
+                "evidence": "It can support initial access, persistence and privilege escalation.",
+                "source": "valid accounts",
+                "target": "privilege escalation",
+                "key": 0
+            },
+            {
+                "relation": "HAS_SUB_TECHNIQUE",
+                "source_id": "CTI-111",
+                "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "source": "valid accounts",
+                "target": "default accounts",
+                "key": 0
+            },
+            {
+                "relation": "HAS_SUB_TECHNIQUE",
+                "source_id": "CTI-111",
+                "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "source": "valid accounts",
+                "target": "domain accounts",
+                "key": 0
+            },
+            {
+                "relation": "HAS_SUB_TECHNIQUE",
+                "source_id": "CTI-111",
+                "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "source": "valid accounts",
+                "target": "local accounts",
+                "key": 0
+            },
+            {
+                "relation": "HAS_SUB_TECHNIQUE",
+                "source_id": "CTI-111",
+                "evidence": "Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "source": "valid accounts",
+                "target": "cloud accounts",
+                "key": 0
+            },
+            {
+                "relation": "REDUCES",
+                "source_id": "CTI-112",
+                "evidence": "Multi-factor Authentication (M1032) reduces unauthorized account access by requiring two or more verification factors.",
+                "source": "multi-factor authentication (m1032)",
+                "target": "unauthorized account access",
+                "key": 0
+            },
+            {
+                "relation": "CAN_REQUIRE",
+                "source_id": "CTI-112",
+                "evidence": "Conditional access policies can require MFA for risky sign-ins.",
+                "source": "conditional access policies",
+                "target": "multi-factor authentication",
+                "key": 0
+            },
+            {
+                "relation": "LIMITS",
+                "source_id": "CTI-113",
+                "evidence": "Privileged Account Management (M1026) limits administrative permissions through least privilege and role-based access control.",
+                "source": "privileged account management (m1026)",
+                "target": "administrative permissions",
+                "key": 0
+            },
+            {
+                "relation": "RECOMMENDS",
+                "source_id": "CTI-113",
+                "evidence": "It also recommends monitoring and auditing privileged activity.",
+                "source": "privileged account management (m1026)",
+                "target": "monitoring and auditing privileged activity",
+                "key": 0
+            },
+            {
+                "relation": "DISRUPTS",
+                "source_id": "CTI-114",
+                "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption.",
+                "source": "T1486",
+                "target": "availability",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-114",
+                "evidence": "Ransomware may use this behavior to demand payment.",
+                "source": "ransomware",
+                "target": "T1486",
+                "key": 0
+            },
+            {
+                "relation": "USES",
+                "source_id": "CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions.",
+                "source": "data backup",
+                "target": "m1053",
+                "key": 0
+            },
+            {
+                "relation": "SUPPORTS",
+                "source_id": "CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions.",
+                "source": "data backup",
+                "target": "recovery from ransomware and other disruptions",
+                "key": 0
+            },
+            {
+                "relation": "RECOMMENDS",
+                "source_id": "CTI-115",
+                "evidence": "MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "source": "mitre",
+                "target": "isolating backups from production networks",
+                "key": 0
+            },
+            {
+                "relation": "RECOMMENDS",
+                "source_id": "CTI-115",
+                "evidence": "MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "source": "mitre",
+                "target": "regularly testing restoration",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-101",
+                "source": "report::CTI-101",
+                "evidence": "Volt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+                "matched_aliases": [
+                    "volt typhoon"
+                ],
+                "target": "volt typhoon",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-101",
+                "source": "report::CTI-101",
+                "evidence": "Volt Typhoon is attributed to Chinese state sponsorship. Its activity dates back to at least 2021 and focuses on critical infrastructure in the United States and its territories. Its operations emphasize stealth and have been assessed as preparation for potential disruption of operational technology.",
+                "matched_aliases": [
+                    "chinese state"
+                ],
+                "target": "chinese state",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-102",
+                "source": "report::CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "matched_aliases": [
+                    "sandworm team"
+                ],
+                "target": "sandworm team",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-102",
+                "source": "report::CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "matched_aliases": [
+                    "apt44"
+                ],
+                "target": "apt44",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-102",
+                "source": "report::CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "matched_aliases": [
+                    "russian gru military unit 74455"
+                ],
+                "target": "russian gru military unit 74455",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-102",
+                "source": "report::CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "matched_aliases": [
+                    "ukrainian electricity providers"
+                ],
+                "target": "ukrainian electricity providers",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-102",
+                "source": "report::CTI-102",
+                "evidence": "Sandworm Team, also tracked as APT44, is attributed to Russian GRU military unit 74455. It has operated since at least 2009. Its reported operations include the 2017 NotPetya incident and attacks against Ukrainian electricity providers.",
+                "matched_aliases": [
+                    "notpetya"
+                ],
+                "target": "notpetya",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-103",
+                "source": "report::CTI-103",
+                "evidence": "APT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "matched_aliases": [
+                    "apt28"
+                ],
+                "target": "apt28",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-103",
+                "source": "report::CTI-103",
+                "evidence": "APT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "matched_aliases": [
+                    "fancy bear"
+                ],
+                "target": "fancy bear",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-103",
+                "source": "report::CTI-103",
+                "evidence": "APT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "matched_aliases": [
+                    "forest blizzard"
+                ],
+                "target": "forest blizzard",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-103",
+                "source": "report::CTI-103",
+                "evidence": "APT28 is associated with Russian GRU unit 26165 and has been active since at least 2004. Fancy Bear and Forest Blizzard are alternative designations for APT28.",
+                "matched_aliases": [
+                    "russian gru unit 26165"
+                ],
+                "target": "russian gru unit 26165",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-104",
+                "source": "report::CTI-104",
+                "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+                "matched_aliases": [
+                    "apt28"
+                ],
+                "target": "apt28",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-104",
+                "source": "report::CTI-104",
+                "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+                "matched_aliases": [
+                    "nearest neighbor"
+                ],
+                "target": "nearest neighbor",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-104",
+                "source": "report::CTI-104",
+                "evidence": "APT28 conducted the Nearest Neighbor campaign between February 2022 and November 2024. The campaign targeted people and organizations with Ukraine-related expertise and involved exploitation of CVE-2022-38028.",
+                "matched_aliases": [
+                    "CVE-2022-38028"
+                ],
+                "target": "CVE-2022-38028",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "volt typhoon"
+                ],
+                "target": "volt typhoon",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "sandworm team"
+                ],
+                "target": "sandworm team",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "T1584.005"
+                ],
+                "target": "T1584.005",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "resource development"
+                ],
+                "target": "resource development",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "botnet infrastructure"
+                ],
+                "target": "botnet infrastructure",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "kv botnet"
+                ],
+                "target": "kv botnet",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "malware"
+                ],
+                "target": "malware",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "T1584"
+                ],
+                "target": "T1584",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "volt typhoon activity"
+                ],
+                "target": "volt typhoon activity",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-105",
+                "source": "report::CTI-105",
+                "evidence": "MITRE classifies Botnet (T1584.005) under Resource Development. Volt Typhoon and Sandworm Team are both documented users of botnet infrastructure. Volt Typhoon activity involved KV Botnet malware.",
+                "matched_aliases": [
+                    "mitre"
+                ],
+                "target": "mitre",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "apt28"
+                ],
+                "target": "apt28",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "nearest neighbor"
+                ],
+                "target": "nearest neighbor",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "T1584.005"
+                ],
+                "target": "T1584.005",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "resource development"
+                ],
+                "target": "resource development",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "T1584"
+                ],
+                "target": "T1584",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "T1584.004"
+                ],
+                "target": "T1584.004",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-106",
+                "source": "report::CTI-106",
+                "evidence": "Compromise Infrastructure (T1584) is a Resource Development technique. Its sub-techniques include Botnet (T1584.005) and Server (T1584.004). APT28 Nearest Neighbor Campaign is a documented example of T1584.",
+                "matched_aliases": [
+                    "apt28 nearest neighbor campaign"
+                ],
+                "target": "apt28 nearest neighbor campaign",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-107",
+                "source": "report::CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "matched_aliases": [
+                    "volt typhoon"
+                ],
+                "target": "volt typhoon",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-107",
+                "source": "report::CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "matched_aliases": [
+                    "routine inspection of application, security and system event logs"
+                ],
+                "target": "routine inspection of application, security and system event logs",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-107",
+                "source": "report::CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "matched_aliases": [
+                    "volt typhoon activity"
+                ],
+                "target": "volt typhoon activity",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-107",
+                "source": "report::CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "matched_aliases": [
+                    "behavioral baselines and anomaly detection"
+                ],
+                "target": "behavioral baselines and anomaly detection",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-107",
+                "source": "report::CTI-107",
+                "evidence": "CISA recommends routine inspection of application, security and system event logs to detect Volt Typhoon activity. Behavioral baselines and anomaly detection help defenders identify suspicious living-off-the-land activity.",
+                "matched_aliases": [
+                    "suspicious living-off-the-land activity"
+                ],
+                "target": "suspicious living-off-the-land activity",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-108",
+                "source": "report::CTI-108",
+                "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.",
+                "matched_aliases": [
+                    "CVE-2023-4966"
+                ],
+                "target": "CVE-2023-4966",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-108",
+                "source": "report::CTI-108",
+                "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.",
+                "matched_aliases": [
+                    "netscaler adc"
+                ],
+                "target": "netscaler adc",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-108",
+                "source": "report::CTI-108",
+                "evidence": "CVE-2023-4966 affects NetScaler ADC and NetScaler Gateway in certain gateway or AAA configurations. The vulnerability exposes sensitive information. NVD assigns a CVSS 3.1 base score of 7.5.",
+                "matched_aliases": [
+                    "netscaler gateway"
+                ],
+                "target": "netscaler gateway",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-109",
+                "source": "report::CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+                "matched_aliases": [
+                    "CVE-2023-4966"
+                ],
+                "target": "CVE-2023-4966",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-109",
+                "source": "report::CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+                "matched_aliases": [
+                    "vendor-prescribed remediation"
+                ],
+                "target": "vendor-prescribed remediation",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-109",
+                "source": "report::CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+                "matched_aliases": [
+                    "termination of existing active and persistent sessions"
+                ],
+                "target": "termination of existing active and persistent sessions",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-109",
+                "source": "report::CTI-109",
+                "evidence": "For CVE-2023-4966, the CISA KEV entry calls for vendor-prescribed remediation and termination of existing active and persistent sessions. If remediation is unavailable, discontinue use.",
+                "matched_aliases": [
+                    "discontinue use"
+                ],
+                "target": "discontinue use",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "CVE-2024-3400"
+                ],
+                "target": "CVE-2024-3400",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "globalprotect"
+                ],
+                "target": "globalprotect",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "pan-os"
+                ],
+                "target": "pan-os",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "command injection vulnerability"
+                ],
+                "target": "command injection vulnerability",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "panorama"
+                ],
+                "target": "panorama",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-110",
+                "source": "report::CTI-110",
+                "evidence": "CVE-2024-3400 affects the GlobalProtect feature in certain PAN-OS configurations. It is a command injection vulnerability with a CVSS 3.1 base score of 10. Panorama and Prisma Access are not affected.",
+                "matched_aliases": [
+                    "prisma access"
+                ],
+                "target": "prisma access",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "valid accounts"
+                ],
+                "target": "valid accounts",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "T1078"
+                ],
+                "target": "T1078",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "account credentials"
+                ],
+                "target": "account credentials",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "initial access"
+                ],
+                "target": "initial access",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "persistence"
+                ],
+                "target": "persistence",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "privilege escalation"
+                ],
+                "target": "privilege escalation",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "default accounts"
+                ],
+                "target": "default accounts",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "domain accounts"
+                ],
+                "target": "domain accounts",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "local accounts"
+                ],
+                "target": "local accounts",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-111",
+                "source": "report::CTI-111",
+                "evidence": "Valid Accounts (T1078) involves misuse of existing account credentials. It can support initial access, persistence and privilege escalation. Its sub-techniques include Default Accounts, Domain Accounts, Local Accounts and Cloud Accounts.",
+                "matched_aliases": [
+                    "cloud accounts"
+                ],
+                "target": "cloud accounts",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-112",
+                "source": "report::CTI-112",
+                "evidence": "Multi-factor Authentication (M1032) reduces unauthorized account access by requiring two or more verification factors. Conditional access policies can require MFA for risky sign-ins.",
+                "matched_aliases": [
+                    "multi-factor authentication (m1032)"
+                ],
+                "target": "multi-factor authentication (m1032)",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-112",
+                "source": "report::CTI-112",
+                "evidence": "Multi-factor Authentication (M1032) reduces unauthorized account access by requiring two or more verification factors. Conditional access policies can require MFA for risky sign-ins.",
+                "matched_aliases": [
+                    "unauthorized account access"
+                ],
+                "target": "unauthorized account access",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-112",
+                "source": "report::CTI-112",
+                "evidence": "Multi-factor Authentication (M1032) reduces unauthorized account access by requiring two or more verification factors. Conditional access policies can require MFA for risky sign-ins.",
+                "matched_aliases": [
+                    "conditional access policies"
+                ],
+                "target": "conditional access policies",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-112",
+                "source": "report::CTI-112",
+                "evidence": "Multi-factor Authentication (M1032) reduces unauthorized account access by requiring two or more verification factors. Conditional access policies can require MFA for risky sign-ins.",
+                "matched_aliases": [
+                    "multi-factor authentication"
+                ],
+                "target": "multi-factor authentication",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-113",
+                "source": "report::CTI-113",
+                "evidence": "Privileged Account Management (M1026) limits administrative permissions through least privilege and role-based access control. It also recommends monitoring and auditing privileged activity.",
+                "matched_aliases": [
+                    "privileged account management (m1026)"
+                ],
+                "target": "privileged account management (m1026)",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-113",
+                "source": "report::CTI-113",
+                "evidence": "Privileged Account Management (M1026) limits administrative permissions through least privilege and role-based access control. It also recommends monitoring and auditing privileged activity.",
+                "matched_aliases": [
+                    "administrative permissions"
+                ],
+                "target": "administrative permissions",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-113",
+                "source": "report::CTI-113",
+                "evidence": "Privileged Account Management (M1026) limits administrative permissions through least privilege and role-based access control. It also recommends monitoring and auditing privileged activity.",
+                "matched_aliases": [
+                    "monitoring and auditing privileged activity"
+                ],
+                "target": "monitoring and auditing privileged activity",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-114",
+                "source": "report::CTI-114",
+                "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+                "matched_aliases": [
+                    "T1486"
+                ],
+                "target": "T1486",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-114",
+                "source": "report::CTI-114",
+                "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+                "matched_aliases": [
+                    "availability"
+                ],
+                "target": "availability",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-114",
+                "source": "report::CTI-114",
+                "evidence": "Data Encrypted for Impact (T1486) disrupts availability by making stored information inaccessible through encryption. Ransomware may use this behavior to demand payment.",
+                "matched_aliases": [
+                    "ransomware"
+                ],
+                "target": "ransomware",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "ransomware"
+                ],
+                "target": "ransomware",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "data backup"
+                ],
+                "target": "data backup",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "m1053"
+                ],
+                "target": "m1053",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "recovery from ransomware and other disruptions"
+                ],
+                "target": "recovery from ransomware and other disruptions",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "mitre"
+                ],
+                "target": "mitre",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "isolating backups from production networks"
+                ],
+                "target": "isolating backups from production networks",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-115",
+                "source": "report::CTI-115",
+                "evidence": "Data Backup (M1053) supports recovery from ransomware and other disruptions. MITRE recommends isolating backups from production networks and regularly testing restoration.",
+                "matched_aliases": [
+                    "regularly testing restoration"
+                ],
+                "target": "regularly testing restoration",
+                "key": 0
+            }
+        ]
+    },
+    "metadata": {
+        "version": "V2.1",
+        "construction_method": "Deterministic baseline graph enrichment",
+        "node_count": 78,
+        "edge_count": 127,
+        "entity_node_count": 63,
+        "document_node_count": 15,
+        "semantic_edge_count": 51,
+        "mention_edge_count": 76,
+        "density": 0.021145521145521144,
+        "self_loop_count": 0,
+        "weakly_connected_components": 6,
+        "baseline_build_time_seconds": 121.69775579997804,
+        "enrichment_time_seconds": 0.010199700016528368,
+        "build_time_seconds": 121.70795549999457,
+        "preserved_aliases": [],
+        "rejected_triplets": [],
+        "extraction_errors": [],
+        "coverage": {
+            "total_reports": 15,
+            "represented_reports": 15,
+            "source_coverage": 1.0,
+            "semantic_source_coverage": 1.0,
+            "missing_report_ids": [],
+            "reports_without_semantic_edges": [],
+            "semantic_edges_per_report": {
+                "CTI-101": 1,
+                "CTI-102": 4,
+                "CTI-103": 3,
+                "CTI-104": 3,
+                "CTI-105": 5,
+                "CTI-106": 4,
+                "CTI-107": 2,
+                "CTI-108": 2,
+                "CTI-109": 3,
+                "CTI-110": 5,
+                "CTI-111": 9,
+                "CTI-112": 2,
+                "CTI-113": 2,
+                "CTI-114": 2,
+                "CTI-115": 4
+            },
+            "mention_edges_per_report": {
+                "CTI-101": 2,
+                "CTI-102": 5,
+                "CTI-103": 4,
+                "CTI-104": 3,
+                "CTI-105": 10,
+                "CTI-106": 7,
+                "CTI-107": 5,
+                "CTI-108": 3,
+                "CTI-109": 4,
+                "CTI-110": 6,
+                "CTI-111": 10,
+                "CTI-112": 4,
+                "CTI-113": 3,
+                "CTI-114": 3,
+                "CTI-115": 7
+            },
+            "node_count": 78,
+            "edge_count": 127,
+            "self_loop_count": 0,
+            "weakly_connected_components": 6
+        }
+    }
+}
