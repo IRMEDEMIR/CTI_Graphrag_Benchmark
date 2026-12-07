@@ -1,5 +1,6 @@
 
 import json
+from pathlib import Path
 import re
 
 from time import perf_counter
@@ -23,7 +24,11 @@ ALIAS_RELATIONS = {
 
 class GraphBuilderV2:
 
-    def __init__(self):
+    def __init__(self, baseline_path=None):
+
+        self.baseline_path = Path(baseline_path) if baseline_path is not None else (
+            PROJECT_ROOT / "results" / "experiments" / "baseline_v1" / "graph.json"
+        )
 
         self.graph = nx.MultiDiGraph()
 
@@ -35,13 +40,7 @@ class GraphBuilderV2:
 
     def load_baseline(self):
 
-        input_path = (
-            PROJECT_ROOT
-            / "results"
-            / "experiments"
-            / "baseline_v1"
-            / "graph.json"
-        )
+        input_path = self.baseline_path
 
         if not input_path.exists():
 
@@ -262,7 +261,7 @@ class GraphBuilderV2:
 
         return self.graph
 
-    def save(self, reports):
+    def save(self, reports, output_path=None, *, overwrite=True):
 
         coverage = calculate_graph_coverage(
             self.graph,
@@ -363,11 +362,8 @@ class GraphBuilderV2:
             "metadata": metadata
         }
 
-        output_path = (
-            PROJECT_ROOT
-            / "data"
-            / "processed"
-            / "graph_v2.json"
+        output_path = Path(output_path) if output_path is not None else (
+            PROJECT_ROOT / "data" / "processed" / "graph_v2.json"
         )
 
         output_path.parent.mkdir(
@@ -377,7 +373,7 @@ class GraphBuilderV2:
 
         with open(
             output_path,
-            "w",
+            "w" if overwrite else "x",
             encoding="utf-8"
         ) as file:
 

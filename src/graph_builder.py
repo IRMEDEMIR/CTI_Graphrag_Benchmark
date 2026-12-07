@@ -9,6 +9,7 @@ from langchain_core.prompts import ChatPromptTemplate
 
 from src.llm import get_llm, get_text
 from src.config import PROJECT_ROOT
+from pathlib import Path
 
 
 class Triplet(BaseModel):
@@ -309,13 +310,10 @@ class GraphBuilder:
 
         return self.graph
 
-    def save(self):
+    def save(self, output_path=None, *, overwrite=True):
 
-        output_path = (
-            PROJECT_ROOT
-            / "data"
-            / "processed"
-            / "graph.json"
+        output_path = Path(output_path) if output_path is not None else (
+            PROJECT_ROOT / "data" / "processed" / "graph.json"
         )
 
         output_path.parent.mkdir(
@@ -346,7 +344,7 @@ class GraphBuilder:
 
         with open(
             output_path,
-            "w",
+            "w" if overwrite else "x",
             encoding="utf-8"
         ) as file:
 
