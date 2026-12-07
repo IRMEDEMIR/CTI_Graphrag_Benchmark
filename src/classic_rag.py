@@ -32,7 +32,7 @@ Answer:
 
 class ClassicRAG:
 
-    def __init__(self, reports, k: int = 2):
+    def __init__(self, reports, k: int = 2, *, collection_name="cti_classic_rag"):
         self.k = k
         self.llm = get_llm()
         self.embeddings = get_embeddings()
@@ -48,7 +48,7 @@ class ClassicRAG:
                 doc.metadata["report_id"]
                 for doc in documents
             ],
-            collection_name="cti_classic_rag",
+            collection_name=collection_name,
             collection_metadata={"hnsw:space": "cosine"}
         )
 

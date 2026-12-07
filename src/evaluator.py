@@ -1,5 +1,6 @@
 
 import json
+from pathlib import Path
 from collections import defaultdict
 from time import perf_counter, sleep
 from langchain_google_genai.chat_models import GoogleRateLimitError
@@ -21,9 +22,9 @@ class EvaluationQuestion(BaseModel):
     required_facts: list[str]
 
 
-def load_questions():
+def load_questions(questions_path=None):
 
-    questions_path = (
+    questions_path = Path(questions_path) if questions_path is not None else (
         PROJECT_ROOT
         / "data"
         / "raw"
@@ -86,6 +87,41 @@ class Evaluator:
 
                 sleep(wait_time)
 
+    def evaluate_question(self, rag, question):
+        result = self.answer_with_retry(rag, question.question)
+        if question.answerable:
+
+            retrieval_metrics = evaluate_retrieval(
+                retrieved_ids=result[
+                    "retrieved_report_ids"
+                ],
+                relevant_ids=question.relevant_report_ids,
+                k=self.k
+            )
+
+        else:
+
+            retrieval_metrics = {
+                "precision_at_k": None,
+                "recall_at_k": None,
+                "f1_score": None,
+                "reciprocal_rank": None,
+                "hit_at_k": None
+            }
+
+        result.update({
+            "question_id": question.id,
+            "category": question.category,
+            "ground_truth": question.ground_truth,
+            "relevant_report_ids":
+                question.relevant_report_ids,
+            "answerable": question.answerable,
+            "required_facts": question.required_facts,
+            "retrieval_metrics": retrieval_metrics
+        })
+
+        return result
+
     def evaluate_system(self, rag):
 
         results = []
@@ -107,41 +143,8 @@ class Evaluator:
 
             sleep(5)
 
-            result = self.answer_with_retry(
-                rag,
-                question.question
-            )
-
-            if question.answerable:
-
-                retrieval_metrics = evaluate_retrieval(
-                    retrieved_ids=result[
-                        "retrieved_report_ids"
-                    ],
-                    relevant_ids=question.relevant_report_ids,
-                    k=self.k
-                )
-
-            else:
-
-                retrieval_metrics = {
-                    "precision_at_k": None,
-                    "recall_at_k": None,
-                    "f1_score": None,
-                    "reciprocal_rank": None,
-                    "hit_at_k": None
-                }
-
-            result.update({
-                "question_id": question.id,
-                "category": question.category,
-                "ground_truth": question.ground_truth,
-                "relevant_report_ids":
-                    question.relevant_report_ids,
-                "answerable": question.answerable,
-                "required_facts": question.required_facts,
-                "retrieval_metrics": retrieval_metrics
-            })
+            result = self.evaluate_question(rag, question)
+            retrieval_metrics = result["retrieval_metrics"]
 
             results.append(result)
 
