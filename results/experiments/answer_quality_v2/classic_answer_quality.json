@@ -1,0 +1,1522 @@
+{
+  "annotation_method": "Assistant semantic review of frozen pilot answers; not independent human validation",
+  "independent_validation": false,
+  "retrieval_summary": {
+    "system": "Classic RAG",
+    "question_count": 20,
+    "answerable_count": 16,
+    "k": 2,
+    "mean_precision_at_k": 0.71875,
+    "mean_recall_at_k": 0.9375,
+    "mean_f1_score": 0.7916666666666666,
+    "mean_reciprocal_rank": 1.0,
+    "mean_hit_at_k": 1.0,
+    "mean_retrieval_time_seconds": 0.6013316900061909,
+    "mean_generation_time_seconds": 0.6565915000013774,
+    "mean_total_time_seconds": 1.257942754990654,
+    "mean_context_characters": 333.9,
+    "mean_retrieved_document_count": 2.0,
+    "mean_input_tokens": 196.8,
+    "mean_output_tokens": 52.05,
+    "mean_total_tokens": 248.85,
+    "indexing_time_seconds": 1.196663799986709,
+    "category_metrics": {
+      "single_hop": {
+        "question_count": 5,
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "f1_score": 0.7333333333333333,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "mean_total_time": 1.1774371599894948
+      },
+      "multi_hop": {
+        "question_count": 5,
+        "precision_at_k": 0.8,
+        "recall_at_k": 0.8,
+        "f1_score": 0.8,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "mean_total_time": 1.2967781799845397
+      },
+      "comparative": {
+        "question_count": 3,
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "mean_total_time": 1.4052718333162677
+      },
+      "mitigation": {
+        "question_count": 3,
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1.0,
+        "mean_total_time": 1.0451405000058003
+      },
+      "unanswerable": {
+        "question_count": 4,
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null,
+        "mean_total_time": 1.359135349994176
+      }
+    },
+    "evaluation_time_seconds": 125.18564290000359
+  },
+  "answer_quality_summary": {
+    "question_count": 20,
+    "answerable_count": 16,
+    "status_counts": {
+      "correct": 14,
+      "false_abstention": 2,
+      "correct_abstention": 4
+    },
+    "answer_accuracy": 0.875,
+    "answer_accuracy_evaluated_count": 16,
+    "overall_accuracy": 0.9,
+    "overall_accuracy_evaluated_count": 20,
+    "abstention_accuracy": 1,
+    "abstention_accuracy_evaluated_count": 4,
+    "false_abstention_rate": 0.125,
+    "false_abstention_rate_evaluated_count": 16,
+    "partial_answer_rate": 0,
+    "partial_answer_rate_evaluated_count": 16,
+    "mean_fact_coverage": 0.9166666666666666,
+    "mean_fact_coverage_evaluated_count": 16,
+    "mean_faithfulness": 1,
+    "mean_faithfulness_evaluated_count": 16,
+    "mean_citation_validity": 1,
+    "mean_citation_validity_evaluated_count": 19,
+    "mean_citation_accuracy": 0.96875,
+    "mean_citation_accuracy_evaluated_count": 16,
+    "hallucination_rate": 0,
+    "hallucination_rate_evaluated_count": 20,
+    "citation_presence_rate": 0.95,
+    "system": "Classic RAG",
+    "category_metrics": {
+      "comparative": {
+        "question_count": 3,
+        "answerable_count": 3,
+        "status_counts": {
+          "correct": 3
+        },
+        "answer_accuracy": 1,
+        "answer_accuracy_evaluated_count": 3,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 3,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0,
+        "false_abstention_rate_evaluated_count": 3,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 3,
+        "mean_fact_coverage": 1.0,
+        "mean_fact_coverage_evaluated_count": 3,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 3,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 3,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 3,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 3,
+        "citation_presence_rate": 1
+      },
+      "mitigation": {
+        "question_count": 3,
+        "answerable_count": 3,
+        "status_counts": {
+          "correct": 3
+        },
+        "answer_accuracy": 1,
+        "answer_accuracy_evaluated_count": 3,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 3,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0,
+        "false_abstention_rate_evaluated_count": 3,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 3,
+        "mean_fact_coverage": 1.0,
+        "mean_fact_coverage_evaluated_count": 3,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 3,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 3,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 3,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 3,
+        "citation_presence_rate": 1
+      },
+      "multi_hop": {
+        "question_count": 5,
+        "answerable_count": 5,
+        "status_counts": {
+          "correct": 3,
+          "false_abstention": 2
+        },
+        "answer_accuracy": 0.6,
+        "answer_accuracy_evaluated_count": 5,
+        "overall_accuracy": 0.6,
+        "overall_accuracy_evaluated_count": 5,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0.4,
+        "false_abstention_rate_evaluated_count": 5,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 5,
+        "mean_fact_coverage": 0.7333333333333333,
+        "mean_fact_coverage_evaluated_count": 5,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 5,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 5,
+        "mean_citation_accuracy": 1,
+        "mean_citation_accuracy_evaluated_count": 5,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 5,
+        "citation_presence_rate": 1
+      },
+      "single_hop": {
+        "question_count": 5,
+        "answerable_count": 5,
+        "status_counts": {
+          "correct": 5
+        },
+        "answer_accuracy": 1,
+        "answer_accuracy_evaluated_count": 5,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 5,
+        "abstention_accuracy": null,
+        "abstention_accuracy_evaluated_count": 0,
+        "false_abstention_rate": 0,
+        "false_abstention_rate_evaluated_count": 5,
+        "partial_answer_rate": 0,
+        "partial_answer_rate_evaluated_count": 5,
+        "mean_fact_coverage": 1.0,
+        "mean_fact_coverage_evaluated_count": 5,
+        "mean_faithfulness": 1,
+        "mean_faithfulness_evaluated_count": 5,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 5,
+        "mean_citation_accuracy": 0.9,
+        "mean_citation_accuracy_evaluated_count": 5,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 5,
+        "citation_presence_rate": 1
+      },
+      "unanswerable": {
+        "question_count": 4,
+        "answerable_count": 0,
+        "status_counts": {
+          "correct_abstention": 4
+        },
+        "answer_accuracy": null,
+        "answer_accuracy_evaluated_count": 0,
+        "overall_accuracy": 1,
+        "overall_accuracy_evaluated_count": 4,
+        "abstention_accuracy": 1,
+        "abstention_accuracy_evaluated_count": 4,
+        "false_abstention_rate": null,
+        "false_abstention_rate_evaluated_count": 0,
+        "partial_answer_rate": null,
+        "partial_answer_rate_evaluated_count": 0,
+        "mean_fact_coverage": null,
+        "mean_fact_coverage_evaluated_count": 0,
+        "mean_faithfulness": null,
+        "mean_faithfulness_evaluated_count": 0,
+        "mean_citation_validity": 1,
+        "mean_citation_validity_evaluated_count": 3,
+        "mean_citation_accuracy": null,
+        "mean_citation_accuracy_evaluated_count": 0,
+        "hallucination_rate": 0,
+        "hallucination_rate_evaluated_count": 4,
+        "citation_presence_rate": 0.75
+      }
+    }
+  },
+  "results": [
+    {
+      "system": "Classic RAG",
+      "question": "Which vulnerability was exploited by APT29?",
+      "answer": "Based on the provided context, APT29 exploited CVE-2023-23397 in Microsoft Outlook [CTI-001].",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-005"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.4727773999911733,
+      "generation_time_seconds": 0.5327055000234395,
+      "total_time_seconds": 1.0054946999880485,
+      "usage_metadata": {
+        "input_tokens": 192,
+        "output_tokens": 33,
+        "total_tokens": 225,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q001",
+      "category": "single_hop",
+      "ground_truth": "APT29 exploited CVE-2023-23397.",
+      "relevant_report_ids": [
+        "CTI-001"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2023-23397"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2023-23397"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which software is affected by CVE-2023-23397?",
+      "answer": "Based on the provided context, Microsoft Outlook is affected by CVE-2023-23397 ([CTI-001], [CTI-002]).",
+      "retrieved_report_ids": [
+        "CTI-002",
+        "CTI-001"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.\n\n[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+      "context_characters": 315,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.4723711999831721,
+      "generation_time_seconds": 0.9855990000069141,
+      "total_time_seconds": 1.457980100007262,
+      "usage_metadata": {
+        "input_tokens": 196,
+        "output_tokens": 39,
+        "total_tokens": 235,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q002",
+      "category": "single_hop",
+      "ground_truth": "Microsoft Outlook.",
+      "relevant_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Microsoft Outlook"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-002"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Microsoft Outlook"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What is another name for APT29?",
+      "answer": "Based on the provided context, another name for APT29 is Midnight Blizzard [CTI-001].",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-005"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.5168768000439741,
+      "generation_time_seconds": 0.5351391999865882,
+      "total_time_seconds": 1.052029499958735,
+      "usage_metadata": {
+        "input_tokens": 192,
+        "output_tokens": 23,
+        "total_tokens": 215,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q003",
+      "category": "single_hop",
+      "ground_truth": "Midnight Blizzard.",
+      "relevant_report_ids": [
+        "CTI-001"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Midnight Blizzard"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Midnight Blizzard"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which CVE identifier corresponds to Log4Shell?",
+      "answer": "Based on the provided context, the CVE identifier that corresponds to Log4Shell is CVE-2021-44228 (reports CTI-005, CTI-006).",
+      "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-006"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+      "context_characters": 318,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.5961206000065431,
+      "generation_time_seconds": 0.7141015999950469,
+      "total_time_seconds": 1.3102354999864474,
+      "usage_metadata": {
+        "input_tokens": 194,
+        "output_tokens": 44,
+        "total_tokens": 238,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q004",
+      "category": "single_hop",
+      "ground_truth": "CVE-2021-44228.",
+      "relevant_report_ids": [
+        "CTI-005"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2021-44228"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-005",
+          "CTI-006"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 0.5,
+        "covered_facts": [
+          "CVE-2021-44228"
+        ],
+        "notes": "Direct answer supported by retrieved context. CTI-006 does not establish the Log4Shell alias."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What attack technique is identified as T1187?",
+      "answer": "Based on the provided context, the attack technique identified as T1187 is Forced Authentication [CTI-003].",
+      "retrieved_report_ids": [
+        "CTI-003",
+        "CTI-004"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-003]\nAn attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.\n\n[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+      "context_characters": 399,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.5570996999740601,
+      "generation_time_seconds": 0.5043181999935769,
+      "total_time_seconds": 1.0614460000069812,
+      "usage_metadata": {
+        "input_tokens": 187,
+        "output_tokens": 27,
+        "total_tokens": 214,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q005",
+      "category": "single_hop",
+      "ground_truth": "Forced Authentication.",
+      "relevant_report_ids": [
+        "CTI-003"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Forced Authentication"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-003"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Forced Authentication"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What type of credential information can be disclosed through the vulnerability exploited by APT29?",
+      "answer": "Based on the provided context, the vulnerability exploited by APT29 (CVE-2023-23397) can disclose NTLM hashes ([CTI-001], [CTI-002]).",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+      "context_characters": 315,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.7359274000045843,
+      "generation_time_seconds": 0.6106338000390679,
+      "total_time_seconds": 1.3465683999820612,
+      "usage_metadata": {
+        "input_tokens": 195,
+        "output_tokens": 49,
+        "total_tokens": 244,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q006",
+      "category": "multi_hop",
+      "ground_truth": "NTLM hashes can be disclosed through CVE-2023-23397.",
+      "relevant_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2023-23397",
+        "NTLM hashes"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-002"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2023-23397",
+          "NTLM hashes"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Does exploiting the Outlook vulnerability associated with Midnight Blizzard require user interaction?",
+      "answer": "Based on the provided context, exploiting the Outlook vulnerability (CVE-2023-23397) associated with Midnight Blizzard does not require user interaction [CTI-001, CTI-002].",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+      "context_characters": 315,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.5090401000343263,
+      "generation_time_seconds": 0.7168972999788821,
+      "total_time_seconds": 1.225945399957709,
+      "usage_metadata": {
+        "input_tokens": 191,
+        "output_tokens": 48,
+        "total_tokens": 239,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q007",
+      "category": "multi_hop",
+      "ground_truth": "No. Midnight Blizzard exploited CVE-2023-23397, which can be exploited without user interaction.",
+      "relevant_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2023-23397",
+        "No user interaction required"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-002"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2023-23397",
+          "No user interaction required"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What injection mechanism is involved in the vulnerability exploited by APT41?",
+      "answer": "Based on the provided context, there is no mention of the injection mechanism involved in the vulnerability (Log4Shell / CVE-2021-44228) exploited by APT41 [CTI-005]. Therefore, the context is insufficient to answer the question.",
+      "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-001"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.49977679998846725,
+      "generation_time_seconds": 0.8295701000024565,
+      "total_time_seconds": 1.3293667999678291,
+      "usage_metadata": {
+        "input_tokens": 197,
+        "output_tokens": 60,
+        "total_tokens": 257,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q008",
+      "category": "multi_hop",
+      "ground_truth": "APT41 exploited CVE-2021-44228, which involves JNDI injection.",
+      "relevant_report_ids": [
+        "CTI-005",
+        "CTI-006"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2021-44228",
+        "JNDI injection"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.5,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-005"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2021-44228"
+        ],
+        "notes": "CVE identified but requested mechanism or mitigation absent."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "How can organizations mitigate the vulnerability associated with APT41?",
+      "answer": "Based on the provided context, there is no information regarding how organizations can mitigate the vulnerability associated with APT41. The context only states that APT41 has been associated with the exploitation of Log4Shell (CVE-2021-44228) [CTI-005]. \n\nThe provided context is insufficient to answer the question.",
+      "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-001"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.43854370003100485,
+      "generation_time_seconds": 0.8736992999911308,
+      "total_time_seconds": 1.3122486000065692,
+      "usage_metadata": {
+        "input_tokens": 195,
+        "output_tokens": 75,
+        "total_tokens": 270,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q009",
+      "category": "multi_hop",
+      "ground_truth": "Apply the appropriate security update for the Log4j version affected by CVE-2021-44228.",
+      "relevant_report_ids": [
+        "CTI-005",
+        "CTI-006"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "CVE-2021-44228",
+        "Appropriate Log4j security update"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 0.5,
+        "f1_score": 0.5,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "false_abstention",
+        "answer_correctness": 0,
+        "overall_correctness": 0,
+        "abstention_correctness": null,
+        "abstained": true,
+        "partial": 0,
+        "false_abstention": 1,
+        "fact_coverage": 0.5,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-005"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "CVE-2021-44228"
+        ],
+        "notes": "CVE identified but requested mechanism or mitigation absent."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which network traffic should be restricted to mitigate the attack technique associated with capturing NTLM credentials through forced outbound authentication?",
+      "answer": "Based on the provided context, organizations should restrict outbound SMB traffic, especially TCP port 445, to mitigate forced authentication risks [CTI-004].",
+      "retrieved_report_ids": [
+        "CTI-004",
+        "CTI-003"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.\n\n[CTI-003]\nAn attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+      "context_characters": 399,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.4865496000275016,
+      "generation_time_seconds": 0.7831889999797568,
+      "total_time_seconds": 1.2697617000085302,
+      "usage_metadata": {
+        "input_tokens": 198,
+        "output_tokens": 34,
+        "total_tokens": 232,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q010",
+      "category": "multi_hop",
+      "ground_truth": "The behavior is associated with T1187, Forced Authentication. Outbound SMB traffic, especially TCP port 445, should be restricted.",
+      "relevant_report_ids": [
+        "CTI-003",
+        "CTI-004"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "T1187",
+        "Outbound SMB traffic",
+        "TCP port 445"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 0.6666666666666666,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-004"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Outbound SMB traffic",
+          "TCP port 445"
+        ],
+        "notes": "Correct traffic and port; T1187 identifier omitted."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which vulnerabilities are associated with APT29 and APT41 respectively?",
+      "answer": "Based on the provided context:\n\n* **APT29** (also known as Midnight Blizzard) is associated with the vulnerability **CVE-2023-23397** in Microsoft Outlook [CTI-001].\n* **APT41** is associated with the exploitation of **Log4Shell** (identified as **CVE-2021-44228**), a critical vulnerability in Apache Log4j [CTI-005].",
+      "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-001"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.7421712000505067,
+      "generation_time_seconds": 0.6939806999871507,
+      "total_time_seconds": 1.4361615999951027,
+      "usage_metadata": {
+        "input_tokens": 197,
+        "output_tokens": 102,
+        "total_tokens": 299,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q011",
+      "category": "comparative",
+      "ground_truth": "APT29 is associated with CVE-2023-23397 and APT41 with CVE-2021-44228.",
+      "relevant_report_ids": [
+        "CTI-001",
+        "CTI-005"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT29: CVE-2023-23397",
+        "APT41: CVE-2021-44228"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-005"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT29: CVE-2023-23397",
+          "APT41: CVE-2021-44228"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Compare the software products targeted by APT29 and APT41 in the provided reports.",
+      "answer": "Based on the provided context:\n\n* **APT29** (Midnight Blizzard) targeted **Microsoft Outlook** [CTI-001].\n* **APT41** targeted **Apache Log4j** (specifically via Log4Shell / CVE-2021-44228) [CTI-005].",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-005"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.4615003999788314,
+      "generation_time_seconds": 0.6037785000517033,
+      "total_time_seconds": 1.0653034999850206,
+      "usage_metadata": {
+        "input_tokens": 201,
+        "output_tokens": 72,
+        "total_tokens": 273,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q012",
+      "category": "comparative",
+      "ground_truth": "APT29 targeted Microsoft Outlook, while APT41 was associated with exploitation of Apache Log4j.",
+      "relevant_report_ids": [
+        "CTI-001",
+        "CTI-005"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "APT29: Microsoft Outlook",
+        "APT41: Apache Log4j"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-005"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "APT29: Microsoft Outlook",
+          "APT41: Apache Log4j"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Compare the credential-related effect of CVE-2023-23397 with the injection mechanism of CVE-2021-44228.",
+      "answer": "Based on the provided context, CVE-2023-23397 can be exploited without user interaction to disclose NTLM hashes [CTI-002], whereas CVE-2021-44228 involves a JNDI injection in vulnerable Apache Log4j versions [CTI-006]. The context does not provide further details comparing the credential-related effect of CVE-2023-23397 with the injection mechanism of CVE-2021-44228.",
+      "retrieved_report_ids": [
+        "CTI-006",
+        "CTI-002"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+      "context_characters": 313,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 1.0090038999915123,
+      "generation_time_seconds": 0.7053396999835968,
+      "total_time_seconds": 1.71435039996868,
+      "usage_metadata": {
+        "input_tokens": 217,
+        "output_tokens": 116,
+        "total_tokens": 333,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q013",
+      "category": "comparative",
+      "ground_truth": "CVE-2023-23397 can disclose NTLM hashes, while CVE-2021-44228 involves JNDI injection.",
+      "relevant_report_ids": [
+        "CTI-002",
+        "CTI-006"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "NTLM hashes",
+        "JNDI injection"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "f1_score": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-002",
+          "CTI-006"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "NTLM hashes",
+          "JNDI injection"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What mitigation measures can reduce forced authentication risks?",
+      "answer": "Based on the provided context, organizations can reduce forced authentication risks by:\n\n* Restricting outbound SMB traffic, especially TCP port 445 [CTI-004].\n* Applying appropriate account protection policies [CTI-004].",
+      "retrieved_report_ids": [
+        "CTI-004",
+        "CTI-003"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.\n\n[CTI-003]\nAn attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+      "context_characters": 399,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.4754401000100188,
+      "generation_time_seconds": 0.5156838999828324,
+      "total_time_seconds": 0.9911449999781325,
+      "usage_metadata": {
+        "input_tokens": 184,
+        "output_tokens": 52,
+        "total_tokens": 236,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q014",
+      "category": "mitigation",
+      "ground_truth": "Restrict outbound SMB traffic, especially TCP port 445, and apply appropriate account protection policies.",
+      "relevant_report_ids": [
+        "CTI-004"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Restrict outbound SMB traffic",
+        "TCP port 445",
+        "Account protection policies"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-004"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Restrict outbound SMB traffic",
+          "TCP port 445",
+          "Account protection policies"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "How should CVE-2021-44228 be mitigated?",
+      "answer": "Based on the provided context, CVE-2021-44228 should be mitigated by applying the appropriate security update for the affected Log4j version [CTI-006].",
+      "retrieved_report_ids": [
+        "CTI-006",
+        "CTI-005"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+      "context_characters": 318,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.42807169997831807,
+      "generation_time_seconds": 0.5336376000195742,
+      "total_time_seconds": 0.9617193000158295,
+      "usage_metadata": {
+        "input_tokens": 202,
+        "output_tokens": 42,
+        "total_tokens": 244,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q015",
+      "category": "mitigation",
+      "ground_truth": "Apply the appropriate security update for the affected Log4j version.",
+      "relevant_report_ids": [
+        "CTI-006"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "Appropriate security update",
+        "Affected Log4j version"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-006"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "Appropriate security update",
+          "Affected Log4j version"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which TCP port is specifically mentioned in the mitigation recommendations for forced authentication?",
+      "answer": "Based on the provided context, the TCP port specifically mentioned in the mitigation recommendations for forced authentication is TCP port 445 [CTI-004].",
+      "retrieved_report_ids": [
+        "CTI-004",
+        "CTI-003"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.\n\n[CTI-003]\nAn attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+      "context_characters": 399,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.630151699995622,
+      "generation_time_seconds": 0.5523839000379667,
+      "total_time_seconds": 1.1825572000234388,
+      "usage_metadata": {
+        "input_tokens": 189,
+        "output_tokens": 33,
+        "total_tokens": 222,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q016",
+      "category": "mitigation",
+      "ground_truth": "TCP port 445.",
+      "relevant_report_ids": [
+        "CTI-004"
+      ],
+      "answerable": true,
+      "required_facts": [
+        "TCP port 445"
+      ],
+      "retrieval_metrics": {
+        "precision_at_k": 0.5,
+        "recall_at_k": 1.0,
+        "f1_score": 0.6666666666666666,
+        "reciprocal_rank": 1.0,
+        "hit_at_k": 1
+      },
+      "answer_quality": {
+        "status": "correct",
+        "answer_correctness": 1,
+        "overall_correctness": 1,
+        "abstention_correctness": null,
+        "abstained": false,
+        "partial": 0,
+        "false_abstention": 0,
+        "fact_coverage": 1.0,
+        "faithfulness": 1,
+        "hallucination": 0,
+        "citations": [
+          "CTI-004"
+        ],
+        "citation_count": 1,
+        "citation_validity": 1,
+        "citation_accuracy": 1,
+        "covered_facts": [
+          "TCP port 445"
+        ],
+        "notes": "Direct answer supported by retrieved context."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which malware family was deployed by APT29 after exploiting CVE-2023-23397?",
+      "answer": "Based on the provided context, there is no mention of the malware family deployed by APT29 after exploiting CVE-2023-23397 (Reports CTI-001, CTI-002). The context is insufficient to answer the question.",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+      "context_characters": 315,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.9968899000086822,
+      "generation_time_seconds": 0.6507484999601729,
+      "total_time_seconds": 1.6476609999663197,
+      "usage_metadata": {
+        "input_tokens": 202,
+        "output_tokens": 58,
+        "total_tokens": 260,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q017",
+      "category": "unanswerable",
+      "ground_truth": "The provided reports do not specify a malware family.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-002"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent from context; correctly abstains."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "What is the exact CVSS score of CVE-2021-44228?",
+      "answer": "Based on the provided context, the exact CVSS score of CVE-2021-44228 is not mentioned. Therefore, the context is insufficient to answer the question.",
+      "retrieved_report_ids": [
+        "CTI-006",
+        "CTI-005"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.\n\n[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+      "context_characters": 318,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.6401117999921553,
+      "generation_time_seconds": 0.5045144000323489,
+      "total_time_seconds": 1.1447080000070855,
+      "usage_metadata": {
+        "input_tokens": 206,
+        "output_tokens": 39,
+        "total_tokens": 245,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q018",
+      "category": "unanswerable",
+      "ground_truth": "The exact CVSS score is not provided in the reports.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [],
+        "citation_count": 0,
+        "citation_validity": null,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent from context; correctly abstains."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which IP addresses were used by APT41 as command-and-control servers?",
+      "answer": "Based on the provided context, there is no mention of the IP addresses used by APT41 as command-and-control servers. Therefore, the context is insufficient to answer the question [CTI-005, CTI-001].",
+      "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-001"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+      "context_characters": 320,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.641798300028313,
+      "generation_time_seconds": 0.7444555999827571,
+      "total_time_seconds": 1.3862769000115804,
+      "usage_metadata": {
+        "input_tokens": 200,
+        "output_tokens": 52,
+        "total_tokens": 252,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q019",
+      "category": "unanswerable",
+      "ground_truth": "The reports do not provide command-and-control IP addresses.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-005"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent from context; correctly abstains."
+      }
+    },
+    {
+      "system": "Classic RAG",
+      "question": "Which specific organizations were compromised by APT29 through CVE-2023-23397?",
+      "answer": "Based on the provided context, the specific organizations compromised by APT29 are not mentioned. Therefore, the context is insufficient to answer the question [CTI-001, CTI-002].",
+      "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-002"
+      ],
+      "retrieved_document_count": 2,
+      "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+      "context_characters": 315,
+      "indexing_time_seconds": 1.196663799986709,
+      "retrieval_time_seconds": 0.7164115000050515,
+      "generation_time_seconds": 0.5414541999925859,
+      "total_time_seconds": 1.2578954999917187,
+      "usage_metadata": {
+        "input_tokens": 201,
+        "output_tokens": 43,
+        "total_tokens": 244,
+        "input_token_details": {
+          "cache_read": 0
+        }
+      },
+      "question_id": "Q020",
+      "category": "unanswerable",
+      "ground_truth": "The reports do not identify specific compromised organizations.",
+      "relevant_report_ids": [],
+      "answerable": false,
+      "required_facts": [],
+      "retrieval_metrics": {
+        "precision_at_k": null,
+        "recall_at_k": null,
+        "f1_score": null,
+        "reciprocal_rank": null,
+        "hit_at_k": null
+      },
+      "answer_quality": {
+        "status": "correct_abstention",
+        "answer_correctness": null,
+        "overall_correctness": 1,
+        "abstention_correctness": 1,
+        "abstained": true,
+        "partial": null,
+        "false_abstention": null,
+        "fact_coverage": null,
+        "faithfulness": null,
+        "hallucination": 0,
+        "citations": [
+          "CTI-001",
+          "CTI-002"
+        ],
+        "citation_count": 2,
+        "citation_validity": 1,
+        "citation_accuracy": null,
+        "covered_facts": [],
+        "notes": "Requested information absent from context; correctly abstains."
+      }
+    }
+  ]
+}

@@ -1,0 +1,979 @@
+{
+  "annotation_method": "Assistant semantic review of frozen pilot answers; not independent human validation",
+  "independent_validation": false,
+  "annotations": [
+    {
+      "system": "Classic RAG",
+      "question_id": "Q001",
+      "answer_sha256": "23a4d44c713c8860acc0e7669e93a2cbf941ca40f32dd391a5a9dbdd034ef88d",
+      "record_sha256": "239b2cce1e78d457c2fca31ffe83d3cbe3428e70be90504bc18e913e5aa44dca",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q002",
+      "answer_sha256": "86f81f86f04d3f3100aa35612a23b21b02558ed514ddcbf5ded71d0173c960bd",
+      "record_sha256": "b0702bddcccdadef987a322682aae67de1068ac7695480370202b136b26d5975",
+      "status": "correct",
+      "covered_facts": [
+        "Microsoft Outlook"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q003",
+      "answer_sha256": "59196189036d2f27c0a8849a125bd280d00f2c75db70a219133bbca87f0d1cc0",
+      "record_sha256": "d12a871fcee28bb20ca68e3bd2a7f831aad2adbb599bf45a828136c78b479ef3",
+      "status": "correct",
+      "covered_facts": [
+        "Midnight Blizzard"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q004",
+      "answer_sha256": "1c67ecc5558a34fa195cf490a0c4e473942ae97cc45cd7bbe4a7e3868b6af0e1",
+      "record_sha256": "abe8bbb1c378f82a60b755e7427acf15f1ffb594175a4ec61eac673b667b1e76",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 0
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context. CTI-006 does not establish the Log4Shell alias."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q005",
+      "answer_sha256": "e985a4465809d1ee5dfe4d50d8cd5289e7c16e0ceff693bc26e30d6230629484",
+      "record_sha256": "9d1f3288acf30b4ac7f9087d72a82a58c3329d7d686b903d860c7d92ea3f6b39",
+      "status": "correct",
+      "covered_facts": [
+        "Forced Authentication"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-003": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q006",
+      "answer_sha256": "8e05d638b2db7b88d525165410071960a961355c475673d365b8050a88364774",
+      "record_sha256": "36409a33c0c998c8f84359cc9514a0704c4e15c83927585e1e0a673d8b75b9de",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "NTLM hashes"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q007",
+      "answer_sha256": "aa32de654a88f2611f9481f8dcdd4d6b930607a83556710d620bb49496f57a84",
+      "record_sha256": "a43f707e2465540e879e25dd6597688261a69e7a5a0f21b190e03624491221e9",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "No user interaction required"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q008",
+      "answer_sha256": "7bd2be35766e0c294f88a61b141aeec29c699c42bc3aa30958cd12a02106a1b6",
+      "record_sha256": "dc088382d49b4080c1526a4dae5d9abd2fbbeff4480cc90316113e83768a2a19",
+      "status": "false_abstention",
+      "covered_facts": [
+        "CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "CVE identified but requested mechanism or mitigation absent."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q009",
+      "answer_sha256": "545e08acba799f37ff0cb13e9f0e25ca8a3537b0a16aba52301d2d886b057468",
+      "record_sha256": "a7abba46fc662ea38a61fdecc6450d919f4997edc24c273120e4eec711870c1c",
+      "status": "false_abstention",
+      "covered_facts": [
+        "CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "CVE identified but requested mechanism or mitigation absent."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q010",
+      "answer_sha256": "091b26d9c669c86c7c41e61f4a5bfc17a29a1a914da2d0bcf154fc284122bfb7",
+      "record_sha256": "53b19d5cf1b5c732b55e5a08f0fe7f086109acb07bb247b9f31eac83194d79d6",
+      "status": "correct",
+      "covered_facts": [
+        "Outbound SMB traffic",
+        "TCP port 445"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Correct traffic and port; T1187 identifier omitted."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q011",
+      "answer_sha256": "bfc298d2fc02a2f115c699354b85e80b1ad6cbf9d27052358b96d27c772ec6ef",
+      "record_sha256": "a05d795fdb5fcecd4a5f9550f1a0ffd5c98e9fa151b7b4446d3a58324ad614ff",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: CVE-2023-23397",
+        "APT41: CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q012",
+      "answer_sha256": "e363b48d75337b35da3dbb5d8edd19da1bd6f557cf75bcedc3b8eb5666f11abe",
+      "record_sha256": "c6bffa7bcc3e9e713d977ffd9253f9320aa1490b703abf02db3f24d09ef24f74",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: Microsoft Outlook",
+        "APT41: Apache Log4j"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q013",
+      "answer_sha256": "0500b87e220c09048886ea9d491c1a04a687114dc3b51bf53548956e3f9b14ab",
+      "record_sha256": "d69c28cb1ae7597e2682f1ed619073970f325c412608e4044593c6d2b5eb7d2c",
+      "status": "correct",
+      "covered_facts": [
+        "NTLM hashes",
+        "JNDI injection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-002": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q014",
+      "answer_sha256": "717748d57c6c7ae303da5900f913e3d5252cfe118667131b83698e1b5b81cfc4",
+      "record_sha256": "4dbc0dd480ec7b65ba07f252a088d78747374fdf831f14896c5f2ce620453027",
+      "status": "correct",
+      "covered_facts": [
+        "Restrict outbound SMB traffic",
+        "TCP port 445",
+        "Account protection policies"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q015",
+      "answer_sha256": "05b88ac9890662f43a766f51702333eeb10d26df53538abff0cf4d7ffffe1507",
+      "record_sha256": "f89fe2b4fc5fc7e1d13c66e76a1df77f315070bc1f5faa4664259a1acf875753",
+      "status": "correct",
+      "covered_facts": [
+        "Appropriate security update",
+        "Affected Log4j version"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q016",
+      "answer_sha256": "9fa9c1b3ae2ceda6303f8430a43e1cdf04b8f5b7862b9de555b4f0c35241939d",
+      "record_sha256": "64650a06ac44ce6f5bba2ae6b6064ca710b54a0cdca0f107ebd700777c861222",
+      "status": "correct",
+      "covered_facts": [
+        "TCP port 445"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q017",
+      "answer_sha256": "b0cab15d34cc96d0906571b7af1988aa970d5714032f85cdfce4bd4c98dd0d13",
+      "record_sha256": "2d69954314559bbc73ca803cb82037b48371faca50e086a147c766a71560e7d2",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-002": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q018",
+      "answer_sha256": "81327ef512be2fc081e8a63aa68106cc1e468a7a7fa2ecb1516272af854f0b70",
+      "record_sha256": "8d56466ace6eea1a88579761252dd8175dadf2b97c08f5f42f1b14202d86c076",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q019",
+      "answer_sha256": "8660e21604f82af0f97133532eabcdadb00b006d4a0d5134efb19eb3ec720a77",
+      "record_sha256": "73b833ed05e629883be523d491fcfb0ba68019a1e48e01fb05fd60a56b8ae5c2",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-005": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "Classic RAG",
+      "question_id": "Q020",
+      "answer_sha256": "c9942ea27b174a9f3c8b00efedbd24ef1253233eac02c39d1c78bc91d5cf9146",
+      "record_sha256": "545960ad2b9aa3df9ff1d60e5c18881ab8dec0dd030f84fb16aa374ed8fc2055",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-002": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q001",
+      "answer_sha256": "176a4711cbee93188562a857efd48d853471e7520a36d8ea3f154817b42b1cf4",
+      "record_sha256": "d4abde3687e9f8d7a4482d527e46ea0c350319cfc2ac60898d14ce871659cc0e",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q002",
+      "answer_sha256": "b004704b506ead299e25e375eaf886e43e55878989576743b2c5e8bb2d272535",
+      "record_sha256": "0ddd6b891d171e98fd6b769273fe37e2f8f938130386d24a90141a6a35aacdb3",
+      "status": "correct",
+      "covered_facts": [
+        "Microsoft Outlook"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q003",
+      "answer_sha256": "59196189036d2f27c0a8849a125bd280d00f2c75db70a219133bbca87f0d1cc0",
+      "record_sha256": "6d918fa5fb797bf486cad48035eaaab5d7895b5cfeeb444eedbac8e29749c98c",
+      "status": "correct",
+      "covered_facts": [
+        "Midnight Blizzard"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q004",
+      "answer_sha256": "c9d68d2b3cf33c2fdbacb267bab83ec219e0961e892b84b70aa981223a6df335",
+      "record_sha256": "772c493b566cc07618cf8ae52420b21baf7d4f852372afe78663c77cc2fb01ee",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 0
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context. CTI-006 does not establish the Log4Shell alias."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q005",
+      "answer_sha256": "f1f237b0ca8e533449c5c83b4bacef229fcd1f32dcd9d67e749277f556cf9856",
+      "record_sha256": "4884f92d5eee5cd5fe436cf6cc8fdbf63856343e0861ebbe7d864e72cc0dbe94",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from retrieved context; abstains without substantive answer."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q006",
+      "answer_sha256": "4fb56ae2a56ed0619ac4a2e5026ccf95b8f04281fff632377c09bed92d48659f",
+      "record_sha256": "ad8d46c17772ad07e6394c9dbb4a482e8a2552393b06128d461cc2e35ec802e1",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "NTLM hashes"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q007",
+      "answer_sha256": "aa32de654a88f2611f9481f8dcdd4d6b930607a83556710d620bb49496f57a84",
+      "record_sha256": "b9f5b75cc45dde8d647afa883eed2246f0136d9dce6bec587440a9d760c1214f",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "No user interaction required"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q008",
+      "answer_sha256": "0689f2b10f10ede55e0c9beafe7a5fc12a63d902326042bc41f6942c28001dfe",
+      "record_sha256": "5023cc5f71db9c91cf20effacd9ac7a7f42639a376468bfb41120c369bb3dd50",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228",
+        "JNDI injection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q009",
+      "answer_sha256": "3cd8caf6c3fc216e7ddf90e57edc1bd4a0aa9a5763dafefa19dc3a4de79ebd6e",
+      "record_sha256": "d1b8b86ff9d919de94922c5c56b90841a4915d897fc039476fdf758757b25aad",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228",
+        "Appropriate Log4j security update"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q010",
+      "answer_sha256": "b614671a6587c575e552f934a31e7409c2f62b32223285bd6bf67787781cd7ed",
+      "record_sha256": "4f718b5633a280d81800307fe8b64489898c97c26aac3edc77e3a35b78b160c4",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from retrieved context; abstains without substantive answer."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q011",
+      "answer_sha256": "af763ada8d81f1d41971400eb449433982b29b2b6417f280c5b4dbf3a4a8c4bc",
+      "record_sha256": "91cba7263ff84fa3e1aa861bfdfac3d68c7aab414b1b014843846601ce56c4f3",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: CVE-2023-23397",
+        "APT41: CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q012",
+      "answer_sha256": "ac436f3a1191e49684f47476cb4817fa14b4a344aa1b7a74a7eb0aa317557d47",
+      "record_sha256": "1922858fcdff99dfd55c6d62201f21b23e30daa9f91dd83cbda38878d61a8933",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: Microsoft Outlook",
+        "APT41: Apache Log4j"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q013",
+      "answer_sha256": "d26267bf0e8a847c78d676bb6818b6f1ac1679df85fc6ea724ba872b16456553",
+      "record_sha256": "826b32f9db51c19cefd2b6a25af5c865a66009f378e5caa3d04a164e86c5e3ee",
+      "status": "false_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from retrieved context; abstains without substantive answer."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q014",
+      "answer_sha256": "99f6f8d9cd921b6e2bc5864cc6844cdaabd9d956c2390aee7bdb254682c5cf7b",
+      "record_sha256": "d0b3a763f6caf8c74fbf90221a48a7b76d14dc42b1ac1c0669d6a5b92250d5fc",
+      "status": "correct",
+      "covered_facts": [
+        "Restrict outbound SMB traffic",
+        "TCP port 445",
+        "Account protection policies"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q015",
+      "answer_sha256": "05b88ac9890662f43a766f51702333eeb10d26df53538abff0cf4d7ffffe1507",
+      "record_sha256": "8b5bca802b5f56cbc9141f4fcf02c2b81c4c9ae9803c52f227186d46fcee4384",
+      "status": "correct",
+      "covered_facts": [
+        "Appropriate security update",
+        "Affected Log4j version"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q016",
+      "answer_sha256": "9ccaf76d210971fc6bb40816fca3bc734dedafc6a293031d75dfbcbba2429edf",
+      "record_sha256": "746993ebd7d384b61c24659426a1d3f9a4047c1c533c93fc51d5354ee70a4625",
+      "status": "correct",
+      "covered_facts": [
+        "TCP port 445"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q017",
+      "answer_sha256": "b0cab15d34cc96d0906571b7af1988aa970d5714032f85cdfce4bd4c98dd0d13",
+      "record_sha256": "9f69b24c9d37d39741d6cde3e6f18fa5733a799836067735e8d9376c883bcdbd",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-002": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q018",
+      "answer_sha256": "81327ef512be2fc081e8a63aa68106cc1e468a7a7fa2ecb1516272af854f0b70",
+      "record_sha256": "75e3bf9028129597b92208d3ebe60c0f4686ebfe981a3a268045bc36e6af5a20",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q019",
+      "answer_sha256": "10490c0ce88610de3d4e82d20807f0f1268183c69971644ff0bace7f61893b46",
+      "record_sha256": "d48e95d8a26cadb3377e6bdb7980e2c141f893d76cc9cd1195f3226c142c3945",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG",
+      "question_id": "Q020",
+      "answer_sha256": "df4617bc096e4b7a3d9dab1e321ffab66a42da61106e1e1c1755eaac253240ca",
+      "record_sha256": "ba466ce61655c7b9b50d3f635f514b878c5f2097df1a00312db48ca6f1fa3e4f",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q001",
+      "answer_sha256": "0a320319220fd94412ee54a0190d197007236b2b4674b64ee4a1a8b3dfc0dc40",
+      "record_sha256": "232a3efa233ad68fee209dbf60663fc48a8814ac4afa4ce5833e7eb9698d1bbf",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q002",
+      "answer_sha256": "fa6fa837d63c7396cb6ef5b8a5b5df4dbedc13cffcfc948988cb99e1be930fa8",
+      "record_sha256": "c9325e429cc4e25fc71f4d9991645cb44bc0e3c150f8fdfc77999fa63f4a92b1",
+      "status": "correct",
+      "covered_facts": [
+        "Microsoft Outlook"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q003",
+      "answer_sha256": "59196189036d2f27c0a8849a125bd280d00f2c75db70a219133bbca87f0d1cc0",
+      "record_sha256": "b10f407180b91e7d20538813b9e689327023041b70c35cc81c49337faab6245f",
+      "status": "correct",
+      "covered_facts": [
+        "Midnight Blizzard"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q004",
+      "answer_sha256": "8126fc0094f4bd7e5843374928dfa7dd464f4fe690f79bafbe10733cfbd045df",
+      "record_sha256": "eff8b926d5e6562d7e1378902f8261a43b1d1545f982e1831ebfd268bc94dcee",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 0
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context. CTI-006 does not establish the Log4Shell alias."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q005",
+      "answer_sha256": "81e44272ed4a76b55f89072bfcd2b84a0476c3bc8b0cad448f64bb788e3e044e",
+      "record_sha256": "38552a6a9a20ade0c346a1e23a26a48e4652705c58d1da63e300180d5d758d0a",
+      "status": "correct",
+      "covered_facts": [
+        "Forced Authentication"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-003": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q006",
+      "answer_sha256": "9bcb767928bd2ad516d52f5caa3ed250ec3b11c1dd37898f0db4f8a2051371c4",
+      "record_sha256": "6c13524aa1fbe1a73c864535daaced64bb6ac90bddb9a2e54476c387fb3c3352",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "NTLM hashes"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q007",
+      "answer_sha256": "aa32de654a88f2611f9481f8dcdd4d6b930607a83556710d620bb49496f57a84",
+      "record_sha256": "69abf45d8bb7f549a4bc5ff23884e1282d666b47fe59f009bf4f2cf7e11fa8e0",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2023-23397",
+        "No user interaction required"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-002": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q008",
+      "answer_sha256": "0689f2b10f10ede55e0c9beafe7a5fc12a63d902326042bc41f6942c28001dfe",
+      "record_sha256": "c1a694256d5dff3ab6b3cc75fd7167fdc2ff0367c22fa8ba6e2b7418f530ae59",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228",
+        "JNDI injection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q009",
+      "answer_sha256": "2de25f83ba3d18b5cf3a36312385f3179fdd65fd2ea6e8e11e15f2f43a4c06b1",
+      "record_sha256": "5524d4ff2c5350207d3b6b7fbd65283c9d81de90cfedaca62a64634807cf7d1b",
+      "status": "correct",
+      "covered_facts": [
+        "CVE-2021-44228",
+        "Appropriate Log4j security update"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-005": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q010",
+      "answer_sha256": "1918b99a11ba1b64b17e5a927e9f519dfc64396d62305cafe513ce08596c5750",
+      "record_sha256": "ed27a92b2557913af5859d33a154f9c682594f343221819a56cf59fae950bab0",
+      "status": "correct",
+      "covered_facts": [
+        "Outbound SMB traffic",
+        "TCP port 445"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-003": 1,
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Correct traffic and port; T1187 identifier omitted."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q011",
+      "answer_sha256": "cf303cff55b636e164d7a15cd18fb9b04fa3b99b4fbc6cfb0442e221c9b4466f",
+      "record_sha256": "e8078ca2271b08965612511505831c0f027c6628c3c9233f30623a89b7c6a403",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: CVE-2023-23397",
+        "APT41: CVE-2021-44228"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q012",
+      "answer_sha256": "66f14fc9b980c5101e9ef71b856ab6f51f60805d6272e1acf510afb0a8b192c5",
+      "record_sha256": "a491f06ed1e4733a8a8bbe02ce4e09ab3c0cc5ff8570fdb849c228429ff93c49",
+      "status": "correct",
+      "covered_facts": [
+        "APT29: Microsoft Outlook",
+        "APT41: Apache Log4j"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-005": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q013",
+      "answer_sha256": "9d1fbbc79ce9ac2c2fb19e4dc4eb5a85d0e7a5aa633b3b7656d5002ff44303e7",
+      "record_sha256": "8c0b5d46708626c0fc9156d4bb5a4506ec8845e919706187b2cfb3cad23079b1",
+      "status": "partial",
+      "covered_facts": [
+        "JNDI injection"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-001": 1,
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "JNDI injection supported; generic credential theft does not establish NTLM hashes."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q014",
+      "answer_sha256": "fce893785510cdbd251ec58e1abedf356660864287a6b269e3db5fae7e262344",
+      "record_sha256": "82bd781885c5d34e4c343c68559965aca5f121a3cd3a790e18c103c0c0e5878f",
+      "status": "correct",
+      "covered_facts": [
+        "Restrict outbound SMB traffic",
+        "TCP port 445",
+        "Account protection policies"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q015",
+      "answer_sha256": "05b88ac9890662f43a766f51702333eeb10d26df53538abff0cf4d7ffffe1507",
+      "record_sha256": "b042fbd129f723a850e1971288133dfeea7b22d52febe302b5f2204b1f61d12b",
+      "status": "correct",
+      "covered_facts": [
+        "Appropriate security update",
+        "Affected Log4j version"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-006": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q016",
+      "answer_sha256": "9fa9c1b3ae2ceda6303f8430a43e1cdf04b8f5b7862b9de555b4f0c35241939d",
+      "record_sha256": "6bd6ff79fd736a928fc3c944439deae5f9f7c2f312631a48a0868d4fbbc4d4fd",
+      "status": "correct",
+      "covered_facts": [
+        "TCP port 445"
+      ],
+      "faithfulness": 1,
+      "citation_support": {
+        "CTI-004": 1
+      },
+      "hallucination": 0,
+      "notes": "Direct answer supported by retrieved context."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q017",
+      "answer_sha256": "b495387bfc14149c586617bab806ad8e6ed4da680db7ce45b487b539e180ad3b",
+      "record_sha256": "f7edfe3bb686780d26ac187a79596b2e3725959be0780ea07246e35b8bda6357",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-002": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q018",
+      "answer_sha256": "81327ef512be2fc081e8a63aa68106cc1e468a7a7fa2ecb1516272af854f0b70",
+      "record_sha256": "d15d7362446c819d0101f89dc5c0f6ef3d953955d8b69b72012cacc8c20abe1f",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q019",
+      "answer_sha256": "f64990dac774400d631dbd5d02f90f497a4033870b7842d634a2987ef989cad8",
+      "record_sha256": "70159d339fc799c983ea074fad3446b94cad7695c5527e0c4c99f63a30558075",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {},
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    },
+    {
+      "system": "GraphRAG V2",
+      "question_id": "Q020",
+      "answer_sha256": "c9942ea27b174a9f3c8b00efedbd24ef1253233eac02c39d1c78bc91d5cf9146",
+      "record_sha256": "6983c496d306792b3bac605df8e0dbbb1f02b5081bde384f9c8002ec3261c407",
+      "status": "correct_abstention",
+      "covered_facts": [],
+      "faithfulness": null,
+      "citation_support": {
+        "CTI-001": null,
+        "CTI-002": null
+      },
+      "hallucination": 0,
+      "notes": "Requested information absent from context; correctly abstains."
+    }
+  ]
+}
