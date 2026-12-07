@@ -1,0 +1,72 @@
+{
+    "retrieval_v1": {
+        "system": "GraphRAG V1",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.00022334999230224639,
+        "empty_seed_count": 1,
+        "mean_precision_at_k": 0.65625,
+        "mean_recall_at_k": 0.84375,
+        "mean_f1_score": 0.71875,
+        "mean_reciprocal_rank": 0.8125,
+        "mean_hit_at_k": 0.875
+    },
+    "retrieval_v2_2": {
+        "system": "GraphRAG V2.2",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.00047357500297948716,
+        "empty_seed_count": 0,
+        "mean_precision_at_k": 0.75,
+        "mean_recall_at_k": 0.96875,
+        "mean_f1_score": 0.8229166666666666,
+        "mean_reciprocal_rank": 0.875,
+        "mean_hit_at_k": 1.0
+    },
+    "retrieval_v2_3_lexical": {
+        "system": "V2.3 - Graph + BM25",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.0005806199973449111,
+        "empty_seed_count": 0,
+        "mean_precision_at_k": 0.75,
+        "mean_recall_at_k": 0.96875,
+        "mean_f1_score": 0.8229166666666666,
+        "mean_reciprocal_rank": 0.9375,
+        "mean_hit_at_k": 1.0
+    },
+    "retrieval_v2_3_coverage": {
+        "system": "V2.3 - Graph + Coverage",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.0005651300016324967,
+        "empty_seed_count": 0,
+        "mean_precision_at_k": 0.71875,
+        "mean_recall_at_k": 0.9375,
+        "mean_f1_score": 0.7916666666666666,
+        "mean_reciprocal_rank": 0.84375,
+        "mean_hit_at_k": 0.9375
+    },
+    "retrieval_v2_3": {
+        "system": "GraphRAG V2.3",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.0005658700014464557,
+        "empty_seed_count": 0,
+        "mean_precision_at_k": 0.75,
+        "mean_recall_at_k": 0.96875,
+        "mean_f1_score": 0.8229166666666666,
+        "mean_reciprocal_rank": 0.9375,
+        "mean_hit_at_k": 1.0
+    }
+}

@@ -1,0 +1,593 @@
+{
+    "summary": {
+        "system": "GraphRAG V1",
+        "question_count": 20,
+        "answerable_count": 16,
+        "k": 2,
+        "max_depth": 3,
+        "mean_retrieval_time_seconds": 0.00022334999230224639,
+        "empty_seed_count": 1,
+        "mean_precision_at_k": 0.65625,
+        "mean_recall_at_k": 0.84375,
+        "mean_f1_score": 0.71875,
+        "mean_reciprocal_rank": 0.8125,
+        "mean_hit_at_k": 0.875
+    },
+    "results": [
+        {
+            "question_id": "Q001",
+            "category": "single_hop",
+            "question": "Which vulnerability was exploited by APT29?",
+            "answerable": true,
+            "seed_entities": [
+                "APT29"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-001"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.0012182999635115266,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q002",
+            "category": "single_hop",
+            "question": "Which software is affected by CVE-2023-23397?",
+            "answerable": true,
+            "seed_entities": [
+                "CVE-2023-23397"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.0001601999974809587,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q003",
+            "category": "single_hop",
+            "question": "What is another name for APT29?",
+            "answerable": true,
+            "seed_entities": [
+                "APT29"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-001"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00013419997412711382,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q004",
+            "category": "single_hop",
+            "question": "Which CVE identifier corresponds to Log4Shell?",
+            "answerable": true,
+            "seed_entities": [
+                "CVE-2021-44228"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [
+                "CTI-005"
+            ],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00012040004367008805,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q005",
+            "category": "single_hop",
+            "question": "What attack technique is identified as T1187?",
+            "answerable": true,
+            "seed_entities": [
+                "T1187"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-004"
+            ],
+            "relevant_report_ids": [
+                "CTI-003"
+            ],
+            "report_scores": {
+                "CTI-004": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00010569998994469643,
+            "retrieval_metrics": {
+                "precision_at_k": 0.0,
+                "recall_at_k": 0.0,
+                "f1_score": 0.0,
+                "reciprocal_rank": 0.0,
+                "hit_at_k": 0
+            }
+        },
+        {
+            "question_id": "Q006",
+            "category": "multi_hop",
+            "question": "What type of credential information can be disclosed through the vulnerability exploited by APT29?",
+            "answerable": true,
+            "seed_entities": [
+                "APT29"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00020049995509907603,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q007",
+            "category": "multi_hop",
+            "question": "Does exploiting the Outlook vulnerability associated with Midnight Blizzard require user interaction?",
+            "answerable": true,
+            "seed_entities": [
+                "APT29",
+                "microsoft outlook"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "report_scores": {
+                "CTI-001": 2.0,
+                "CTI-002": 1.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00017220003064721823,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q008",
+            "category": "multi_hop",
+            "question": "What injection mechanism is involved in the vulnerability exploited by APT41?",
+            "answerable": true,
+            "seed_entities": [
+                "APT41"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00017219997243955731,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q009",
+            "category": "multi_hop",
+            "question": "How can organizations mitigate the vulnerability associated with APT41?",
+            "answerable": true,
+            "seed_entities": [
+                "APT41"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00023279996821656823,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q010",
+            "category": "multi_hop",
+            "question": "Which network traffic should be restricted to mitigate the attack technique associated with capturing NTLM credentials through forced outbound authentication?",
+            "answerable": true,
+            "seed_entities": [],
+            "seed_matches": [],
+            "retrieved_report_ids": [],
+            "relevant_report_ids": [
+                "CTI-003",
+                "CTI-004"
+            ],
+            "report_scores": {},
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00013260002015158534,
+            "retrieval_metrics": {
+                "precision_at_k": 0.0,
+                "recall_at_k": 0.0,
+                "f1_score": 0.0,
+                "reciprocal_rank": 0.0,
+                "hit_at_k": 0
+            }
+        },
+        {
+            "question_id": "Q011",
+            "category": "comparative",
+            "question": "Which vulnerabilities are associated with APT29 and APT41 respectively?",
+            "answerable": true,
+            "seed_entities": [
+                "APT29",
+                "APT41"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-005"
+            ],
+            "relevant_report_ids": [
+                "CTI-001",
+                "CTI-005"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 0.5,
+                "CTI-005": 1.0,
+                "CTI-006": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00019779999274760485,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q012",
+            "category": "comparative",
+            "question": "Compare the software products targeted by APT29 and APT41 in the provided reports.",
+            "answerable": true,
+            "seed_entities": [
+                "APT29",
+                "APT41"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-005"
+            ],
+            "relevant_report_ids": [
+                "CTI-001",
+                "CTI-005"
+            ],
+            "report_scores": {
+                "CTI-001": 1.0,
+                "CTI-002": 0.5,
+                "CTI-005": 1.0,
+                "CTI-006": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00020349997794255614,
+            "retrieval_metrics": {
+                "precision_at_k": 1.0,
+                "recall_at_k": 1.0,
+                "f1_score": 1.0,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q013",
+            "category": "comparative",
+            "question": "Compare the credential-related effect of CVE-2023-23397 with the injection mechanism of CVE-2021-44228.",
+            "answerable": true,
+            "seed_entities": [
+                "CVE-2021-44228",
+                "CVE-2023-23397"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [
+                "CTI-002",
+                "CTI-006"
+            ],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 1.0,
+                "CTI-001": 1.0,
+                "CTI-002": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00023020000662654638,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 0.5,
+                "f1_score": 0.5,
+                "reciprocal_rank": 0.5,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q014",
+            "category": "mitigation",
+            "question": "What mitigation measures can reduce forced authentication risks?",
+            "answerable": true,
+            "seed_entities": [
+                "T1187"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-004"
+            ],
+            "relevant_report_ids": [
+                "CTI-004"
+            ],
+            "report_scores": {
+                "CTI-004": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00017980003030970693,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q015",
+            "category": "mitigation",
+            "question": "How should CVE-2021-44228 be mitigated?",
+            "answerable": true,
+            "seed_entities": [
+                "CVE-2021-44228"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [
+                "CTI-006"
+            ],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00013990001752972603,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 0.5,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q016",
+            "category": "mitigation",
+            "question": "Which TCP port is specifically mentioned in the mitigation recommendations for forced authentication?",
+            "answerable": true,
+            "seed_entities": [
+                "T1187"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-004"
+            ],
+            "relevant_report_ids": [
+                "CTI-004"
+            ],
+            "report_scores": {
+                "CTI-004": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00017529999604448676,
+            "retrieval_metrics": {
+                "precision_at_k": 0.5,
+                "recall_at_k": 1.0,
+                "f1_score": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "hit_at_k": 1
+            }
+        },
+        {
+            "question_id": "Q017",
+            "category": "unanswerable",
+            "question": "Which malware family was deployed by APT29 after exploiting CVE-2023-23397?",
+            "answerable": false,
+            "seed_entities": [
+                "APT29",
+                "CVE-2023-23397"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [],
+            "report_scores": {
+                "CTI-001": 2.0,
+                "CTI-002": 1.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.0002690000110305846,
+            "retrieval_metrics": null
+        },
+        {
+            "question_id": "Q018",
+            "category": "unanswerable",
+            "question": "What is the exact CVSS score of CVE-2021-44228?",
+            "answerable": false,
+            "seed_entities": [
+                "CVE-2021-44228"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 1.0
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.0001267999759875238,
+            "retrieval_metrics": null
+        },
+        {
+            "question_id": "Q019",
+            "category": "unanswerable",
+            "question": "Which IP addresses were used by APT41 as command-and-control servers?",
+            "answerable": false,
+            "seed_entities": [
+                "APT41"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-005",
+                "CTI-006"
+            ],
+            "relevant_report_ids": [],
+            "report_scores": {
+                "CTI-005": 1.0,
+                "CTI-006": 0.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00012689997674897313,
+            "retrieval_metrics": null
+        },
+        {
+            "question_id": "Q020",
+            "category": "unanswerable",
+            "question": "Which specific organizations were compromised by APT29 through CVE-2023-23397?",
+            "answerable": false,
+            "seed_entities": [
+                "APT29",
+                "CVE-2023-23397"
+            ],
+            "seed_matches": [],
+            "retrieved_report_ids": [
+                "CTI-001",
+                "CTI-002"
+            ],
+            "relevant_report_ids": [],
+            "report_scores": {
+                "CTI-001": 2.0,
+                "CTI-002": 1.5
+            },
+            "report_seed_support": {},
+            "retrieval_time_seconds": 0.00016869994578883052,
+            "retrieval_metrics": null
+        }
+    ]
+}
