@@ -1,0 +1,32 @@
+{
+    "total_reports": 6,
+    "represented_reports": 5,
+    "source_coverage": 0.8333333333333334,
+    "semantic_source_coverage": 0.8333333333333334,
+    "missing_report_ids": [
+        "CTI-003"
+    ],
+    "reports_without_semantic_edges": [
+        "CTI-003"
+    ],
+    "semantic_edges_per_report": {
+        "CTI-001": 3,
+        "CTI-002": 2,
+        "CTI-003": 0,
+        "CTI-004": 2,
+        "CTI-005": 2,
+        "CTI-006": 3
+    },
+    "mention_edges_per_report": {
+        "CTI-001": 0,
+        "CTI-002": 0,
+        "CTI-003": 0,
+        "CTI-004": 0,
+        "CTI-005": 0,
+        "CTI-006": 0
+    },
+    "node_count": 13,
+    "edge_count": 12,
+    "self_loop_count": 0,
+    "weakly_connected_components": 3
+}

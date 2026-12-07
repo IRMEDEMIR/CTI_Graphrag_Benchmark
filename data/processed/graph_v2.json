@@ -1,0 +1,578 @@
+{
+    "graph": {
+        "directed": true,
+        "multigraph": true,
+        "graph": {},
+        "nodes": [
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "APT29",
+                    "Midnight Blizzard"
+                ],
+                "id": "APT29"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "CVE-2023-23397"
+                ],
+                "id": "CVE-2023-23397"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "microsoft outlook"
+                ],
+                "id": "microsoft outlook"
+            },
+            {
+                "entity_type": "Attack Mechanism",
+                "node_type": "entity",
+                "aliases": [
+                    "credential theft"
+                ],
+                "id": "credential theft"
+            },
+            {
+                "entity_type": "Credential",
+                "node_type": "entity",
+                "aliases": [
+                    "ntlm hashes"
+                ],
+                "id": "ntlm hashes"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "restricting outbound smb traffic, especially tcp port 445"
+                ],
+                "id": "restricting outbound smb traffic, especially tcp port 445"
+            },
+            {
+                "entity_type": "Other",
+                "node_type": "entity",
+                "aliases": [
+                    "Forced Authentication",
+                    "T1187"
+                ],
+                "id": "T1187"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "applying appropriate account protection policies"
+                ],
+                "id": "applying appropriate account protection policies"
+            },
+            {
+                "entity_type": "Threat Actor",
+                "node_type": "entity",
+                "aliases": [
+                    "APT41"
+                ],
+                "id": "APT41"
+            },
+            {
+                "entity_type": "Vulnerability",
+                "node_type": "entity",
+                "aliases": [
+                    "CVE-2021-44228"
+                ],
+                "id": "CVE-2021-44228"
+            },
+            {
+                "entity_type": "Software",
+                "node_type": "entity",
+                "aliases": [
+                    "apache log4j"
+                ],
+                "id": "apache log4j"
+            },
+            {
+                "entity_type": "Attack Mechanism",
+                "node_type": "entity",
+                "aliases": [
+                    "jndi injection"
+                ],
+                "id": "jndi injection"
+            },
+            {
+                "entity_type": "Mitigation",
+                "node_type": "entity",
+                "aliases": [
+                    "applying the appropriate security update for the affected log4j version"
+                ],
+                "id": "applying the appropriate security update for the affected log4j version"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-001",
+                "title": "APT29 and CVE-2023-23397",
+                "source": "APT29 threat intelligence report",
+                "date": "2024",
+                "id": "report::CTI-001"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-002",
+                "title": "CVE-2023-23397 Outlook Vulnerability",
+                "source": "CVE-2023-23397 vulnerability report",
+                "date": "2023",
+                "id": "report::CTI-002"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-003",
+                "title": "NTLM Hash Theft and T1187",
+                "source": "MITRE ATT&CK",
+                "date": "2023",
+                "id": "report::CTI-003"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-004",
+                "title": "Mitigations Against Forced Authentication",
+                "source": "Security mitigation report",
+                "date": "2023",
+                "id": "report::CTI-004"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-005",
+                "title": "APT41 and Log4Shell",
+                "source": "APT41 threat intelligence report",
+                "date": "2021",
+                "id": "report::CTI-005"
+            },
+            {
+                "node_type": "document",
+                "entity_type": "Document",
+                "report_id": "CTI-006",
+                "title": "Log4j JNDI Injection and Mitigation",
+                "source": "Log4j vulnerability report",
+                "date": "2021",
+                "id": "report::CTI-006"
+            }
+        ],
+        "edges": [
+            {
+                "relation": "EXPLOITS",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "source": "APT29",
+                "target": "CVE-2023-23397",
+                "key": 0
+            },
+            {
+                "relation": "TARGETS",
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+                "source": "APT29",
+                "target": "microsoft outlook",
+                "key": 0
+            },
+            {
+                "relation": "ENABLES",
+                "source_id": "CTI-001",
+                "evidence": "The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "source": "CVE-2023-23397",
+                "target": "credential theft",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "source": "CVE-2023-23397",
+                "target": "microsoft outlook",
+                "key": 0
+            },
+            {
+                "relation": "EXPLOIT_RESULTS_IN",
+                "source_id": "CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "source": "CVE-2023-23397",
+                "target": "ntlm hashes",
+                "key": 0
+            },
+            {
+                "relation": "MITIGATES",
+                "source_id": "CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "source": "restricting outbound smb traffic, especially tcp port 445",
+                "target": "T1187",
+                "key": 0
+            },
+            {
+                "relation": "MITIGATES",
+                "source_id": "CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "source": "applying appropriate account protection policies",
+                "target": "T1187",
+                "key": 0
+            },
+            {
+                "relation": "EXPLOITS",
+                "source_id": "CTI-005",
+                "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+                "source": "APT41",
+                "target": "CVE-2021-44228",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-005",
+                "evidence": "a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+                "source": "CVE-2021-44228",
+                "target": "apache log4j",
+                "key": 0
+            },
+            {
+                "relation": "AFFECTS",
+                "source_id": "CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+                "source": "CVE-2021-44228",
+                "target": "apache log4j",
+                "key": 1
+            },
+            {
+                "relation": "INVOLVES",
+                "source_id": "CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+                "source": "CVE-2021-44228",
+                "target": "jndi injection",
+                "key": 0
+            },
+            {
+                "relation": "MITIGATES",
+                "source_id": "CTI-006",
+                "evidence": "Mitigation requires applying the appropriate security update for the affected Log4j version.",
+                "source": "applying the appropriate security update for the affected log4j version",
+                "target": "CVE-2021-44228",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-001",
+                "source": "report::CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "matched_aliases": [
+                    "APT29",
+                    "Midnight Blizzard"
+                ],
+                "target": "APT29",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-001",
+                "source": "report::CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "matched_aliases": [
+                    "CVE-2023-23397"
+                ],
+                "target": "CVE-2023-23397",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-001",
+                "source": "report::CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "matched_aliases": [
+                    "microsoft outlook"
+                ],
+                "target": "microsoft outlook",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-001",
+                "source": "report::CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+                "matched_aliases": [
+                    "credential theft"
+                ],
+                "target": "credential theft",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-002",
+                "source": "report::CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "matched_aliases": [
+                    "CVE-2023-23397"
+                ],
+                "target": "CVE-2023-23397",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-002",
+                "source": "report::CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "matched_aliases": [
+                    "microsoft outlook"
+                ],
+                "target": "microsoft outlook",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-002",
+                "source": "report::CTI-002",
+                "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+                "matched_aliases": [
+                    "ntlm hashes"
+                ],
+                "target": "ntlm hashes",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-003",
+                "source": "report::CTI-003",
+                "evidence": "An attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+                "matched_aliases": [
+                    "Forced Authentication",
+                    "T1187"
+                ],
+                "target": "T1187",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-004",
+                "source": "report::CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "matched_aliases": [
+                    "restricting outbound smb traffic, especially tcp port 445"
+                ],
+                "target": "restricting outbound smb traffic, especially tcp port 445",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-004",
+                "source": "report::CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "matched_aliases": [
+                    "Forced Authentication"
+                ],
+                "target": "T1187",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-004",
+                "source": "report::CTI-004",
+                "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+                "matched_aliases": [
+                    "applying appropriate account protection policies"
+                ],
+                "target": "applying appropriate account protection policies",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-005",
+                "source": "report::CTI-005",
+                "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+                "matched_aliases": [
+                    "APT41"
+                ],
+                "target": "APT41",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-005",
+                "source": "report::CTI-005",
+                "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+                "matched_aliases": [
+                    "CVE-2021-44228"
+                ],
+                "target": "CVE-2021-44228",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-005",
+                "source": "report::CTI-005",
+                "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+                "matched_aliases": [
+                    "apache log4j"
+                ],
+                "target": "apache log4j",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-006",
+                "source": "report::CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+                "matched_aliases": [
+                    "CVE-2021-44228"
+                ],
+                "target": "CVE-2021-44228",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-006",
+                "source": "report::CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+                "matched_aliases": [
+                    "apache log4j"
+                ],
+                "target": "apache log4j",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-006",
+                "source": "report::CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+                "matched_aliases": [
+                    "jndi injection"
+                ],
+                "target": "jndi injection",
+                "key": 0
+            },
+            {
+                "relation": "MENTIONS",
+                "edge_type": "document_entity",
+                "source_id": "CTI-006",
+                "source": "report::CTI-006",
+                "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+                "matched_aliases": [
+                    "applying the appropriate security update for the affected log4j version"
+                ],
+                "target": "applying the appropriate security update for the affected log4j version",
+                "key": 0
+            }
+        ]
+    },
+    "metadata": {
+        "version": "V2.1",
+        "construction_method": "Deterministic baseline graph enrichment",
+        "node_count": 19,
+        "edge_count": 30,
+        "entity_node_count": 13,
+        "document_node_count": 6,
+        "semantic_edge_count": 12,
+        "mention_edge_count": 18,
+        "density": 0.08771929824561403,
+        "self_loop_count": 0,
+        "weakly_connected_components": 3,
+        "baseline_build_time_seconds": 4.9500490999926114,
+        "enrichment_time_seconds": 0.003579899959731847,
+        "build_time_seconds": 4.953628999952343,
+        "preserved_aliases": [
+            {
+                "entity": "APT29",
+                "aliases": [
+                    "APT29",
+                    "Midnight Blizzard"
+                ],
+                "source_id": "CTI-001",
+                "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook."
+            },
+            {
+                "entity": "T1187",
+                "aliases": [
+                    "Forced Authentication",
+                    "T1187"
+                ],
+                "source_id": "CTI-003",
+                "evidence": "This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication."
+            }
+        ],
+        "rejected_triplets": [
+            {
+                "report_id": "CTI-001",
+                "reason": "Self-loop after normalization",
+                "triplet": {
+                    "subject": "APT29",
+                    "subject_type": "Threat Actor",
+                    "predicate": "ALSO_KNOWN_AS",
+                    "object": "Midnight Blizzard",
+                    "object_type": "Threat Actor",
+                    "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook."
+                }
+            },
+            {
+                "report_id": "CTI-003",
+                "reason": "Self-loop after normalization",
+                "triplet": {
+                    "subject": "T1187",
+                    "subject_type": "Attack Technique",
+                    "predicate": "ALIAS",
+                    "object": "Forced Authentication",
+                    "object_type": "Attack Technique",
+                    "evidence": "This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication."
+                }
+            }
+        ],
+        "extraction_errors": [],
+        "coverage": {
+            "total_reports": 6,
+            "represented_reports": 6,
+            "source_coverage": 1.0,
+            "semantic_source_coverage": 0.8333333333333334,
+            "missing_report_ids": [],
+            "reports_without_semantic_edges": [
+                "CTI-003"
+            ],
+            "semantic_edges_per_report": {
+                "CTI-001": 3,
+                "CTI-002": 2,
+                "CTI-003": 0,
+                "CTI-004": 2,
+                "CTI-005": 2,
+                "CTI-006": 3
+            },
+            "mention_edges_per_report": {
+                "CTI-001": 4,
+                "CTI-002": 3,
+                "CTI-003": 1,
+                "CTI-004": 3,
+                "CTI-005": 3,
+                "CTI-006": 4
+            },
+            "node_count": 19,
+            "edge_count": 30,
+            "self_loop_count": 0,
+            "weakly_connected_components": 3
+        }
+    }
+}
