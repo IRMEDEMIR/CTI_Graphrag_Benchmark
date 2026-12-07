@@ -15,7 +15,9 @@ class GraphRAGV2:
         max_depth=3,
         graph_weight=0.70,
         lexical_weight=0.30,
-        coverage_weight=0.0
+        coverage_weight=0.0,
+        *,
+        graph_path=None
     ):
 
         self.k = k
@@ -29,7 +31,8 @@ class GraphRAGV2:
             max_depth=max_depth,
             graph_weight=graph_weight,
             lexical_weight=lexical_weight,
-            coverage_weight=coverage_weight
+            coverage_weight=coverage_weight,
+            graph_path=graph_path
         )
 
         self.graph_weight = graph_weight

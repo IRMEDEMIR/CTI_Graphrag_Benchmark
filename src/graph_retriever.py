@@ -12,7 +12,7 @@ from src.config import PROJECT_ROOT
 
 class GraphRetriever:
 
-    def __init__(self, reports, max_depth=3, k=2):
+    def __init__(self, reports, max_depth=3, k=2, *, graph_path=None):
 
         self.max_depth = max_depth
         self.k = k
@@ -22,12 +22,14 @@ class GraphRetriever:
             for report in reports
         }
 
-        graph_path = (
-            PROJECT_ROOT
-            / "data"
-            / "processed"
-            / "graph.json"
-        )
+        explicit_path = graph_path is not None
+        if graph_path is None:
+            graph_path = (
+                PROJECT_ROOT
+                / "data"
+                / "processed"
+                / "graph.json"
+            )
 
         start = perf_counter()
 
@@ -44,6 +46,14 @@ class GraphRetriever:
         )
 
         self.metadata = data["metadata"]
+
+        if explicit_path:
+            for _, _, attributes in self.graph.edges(data=True):
+                report_id = attributes.get("source_id")
+                evidence = attributes.get("evidence")
+                if (report_id not in self.reports or not evidence
+                        or evidence not in self.reports[report_id].text):
+                    raise ValueError(f"Graph/report mismatch: {report_id}")
 
         self.loading_time = perf_counter() - start
 

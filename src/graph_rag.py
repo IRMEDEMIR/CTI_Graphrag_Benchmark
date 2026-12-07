@@ -8,14 +8,15 @@ from src.classic_rag import ANSWER_PROMPT
 
 class GraphRAG:
 
-    def __init__(self, reports, k=2, max_depth=3):
+    def __init__(self, reports, k=2, max_depth=3, *, graph_path=None):
 
         self.llm = get_llm()
 
         self.retriever = GraphRetriever(
             reports=reports,
             k=k,
-            max_depth=max_depth
+            max_depth=max_depth,
+            graph_path=graph_path
         )
 
         self.indexing_time = self.retriever.metadata.get(

@@ -17,7 +17,9 @@ class GraphRetrieverV2(GraphRetriever):
         self,
         reports,
         max_depth=3,
-        k=2
+        k=2,
+        *,
+        graph_path=None
     ):
 
         if max_depth <= 0 or k <= 0:
@@ -33,12 +35,14 @@ class GraphRetrieverV2(GraphRetriever):
             for report in reports
         }
 
-        graph_path = (
-            PROJECT_ROOT
-            / "data"
-            / "processed"
-            / "graph_v2.json"
-        )
+        explicit_path = graph_path is not None
+        if graph_path is None:
+            graph_path = (
+                PROJECT_ROOT
+                / "data"
+                / "processed"
+                / "graph_v2.json"
+            )
 
         start = perf_counter()
 
@@ -56,6 +60,14 @@ class GraphRetrieverV2(GraphRetriever):
         )
 
         self.metadata = data["metadata"]
+
+        if explicit_path:
+            for _, _, attributes in self.graph.edges(data=True):
+                report_id = attributes.get("source_id")
+                evidence = attributes.get("evidence")
+                if (report_id not in self.reports or not evidence
+                        or evidence not in self.reports[report_id].text):
+                    raise ValueError(f"Graph/report mismatch: {report_id}")
 
         # Entity nodes only.
         self.entity_nodes = {

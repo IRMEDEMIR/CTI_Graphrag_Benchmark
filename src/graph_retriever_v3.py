@@ -15,7 +15,9 @@ class GraphRetrieverV3:
         k=2,
         graph_weight=0.50,
         lexical_weight=0.30,
-        coverage_weight=0.20
+        coverage_weight=0.20,
+        *,
+        graph_path=None
     ):
 
         reports = list(reports)
@@ -48,7 +50,8 @@ class GraphRetrieverV3:
         self.candidate_retriever = GraphRetrieverV2(
             reports=reports,
             max_depth=max_depth,
-            k=len(reports)
+            k=len(reports),
+            graph_path=graph_path
         )
 
         self.graph = (
