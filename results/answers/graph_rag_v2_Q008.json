@@ -1,0 +1,233 @@
+{
+    "system": "GraphRAG V2",
+    "retrieval_version": "V2.3-Graph-BM25",
+    "question": "What injection mechanism is involved in the vulnerability exploited by APT41?",
+    "answer": "Based on the provided context, the vulnerability exploited by APT41 (CVE-2021-44228) involves JNDI injection [CTI-005, CTI-006].",
+    "seed_entities": [
+        "APT41"
+    ],
+    "seed_matches": [
+        {
+            "entity": "APT41",
+            "matched_alias": "APT41",
+            "match_type": "exact",
+            "confidence": 1.0
+        }
+    ],
+    "retrieved_report_ids": [
+        "CTI-005",
+        "CTI-006"
+    ],
+    "retrieved_document_count": 2,
+    "candidate_report_count": 2,
+    "report_scores": {
+        "CTI-005": 1.0,
+        "CTI-006": 0.5
+    },
+    "report_seed_support": {
+        "CTI-005": {
+            "APT41": 1.0
+        },
+        "CTI-006": {
+            "APT41": 0.5
+        }
+    },
+    "lexical_scores": {
+        "CTI-005": 2.5743096790251254,
+        "CTI-006": 1.462992496988912
+    },
+    "final_scores": {
+        "CTI-005": 1.0,
+        "CTI-006": 0.520491434139688
+    },
+    "covered_seeds": [
+        "APT41"
+    ],
+    "seed_coverage": 1.0,
+    "retrieved_edges": [
+        {
+            "subject": "APT41",
+            "relation": "EXPLOITS",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-005",
+            "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+            "distance": 0
+        },
+        {
+            "subject": "applying the appropriate security update for the affected log4j version",
+            "relation": "MITIGATES",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-006",
+            "evidence": "Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 1
+        },
+        {
+            "subject": "CVE-2021-44228",
+            "relation": "AFFECTS",
+            "object": "apache log4j",
+            "source_id": "CTI-005",
+            "evidence": "a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+            "distance": 1
+        },
+        {
+            "subject": "CVE-2021-44228",
+            "relation": "AFFECTS",
+            "object": "apache log4j",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+            "distance": 1
+        },
+        {
+            "subject": "CVE-2021-44228",
+            "relation": "INVOLVES",
+            "object": "jndi injection",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-005",
+            "relation": "MENTIONS",
+            "object": "APT41",
+            "source_id": "CTI-005",
+            "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-005",
+            "relation": "MENTIONS",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-005",
+            "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-005",
+            "relation": "MENTIONS",
+            "object": "apache log4j",
+            "source_id": "CTI-005",
+            "evidence": "APT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.",
+            "distance": 2
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "apache log4j",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 2
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "applying the appropriate security update for the affected log4j version",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 2
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "jndi injection",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 2
+        }
+    ],
+    "ranking_trace": [
+        {
+            "iteration": 1,
+            "selected_report_id": "CTI-005",
+            "selected_score": 1.0,
+            "covered_seeds": [
+                "APT41"
+            ],
+            "candidate_scores": {
+                "CTI-005": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 1.0,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "APT41"
+                    ],
+                    "new_seeds": [
+                        "APT41"
+                    ]
+                },
+                "CTI-006": {
+                    "graph_score": 0.5,
+                    "lexical_score": 0.5683047804656268,
+                    "coverage_score": 0.0,
+                    "combined_score": 0.520491434139688,
+                    "supported_seeds": [],
+                    "new_seeds": []
+                }
+            }
+        },
+        {
+            "iteration": 2,
+            "selected_report_id": "CTI-006",
+            "selected_score": 0.520491434139688,
+            "covered_seeds": [
+                "APT41"
+            ],
+            "candidate_scores": {
+                "CTI-006": {
+                    "graph_score": 0.5,
+                    "lexical_score": 0.5683047804656268,
+                    "coverage_score": 0.0,
+                    "combined_score": 0.520491434139688,
+                    "supported_seeds": [],
+                    "new_seeds": []
+                }
+            }
+        }
+    ],
+    "context": "[CTI-005]\nAPT41 has been associated with exploitation of Log4Shell, a critical vulnerability in Apache Log4j identified as CVE-2021-44228.\n\n[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+    "context_characters": 318,
+    "ranking_config": {
+        "graph_weight": 0.7,
+        "lexical_weight": 0.3,
+        "coverage_weight": 0.0,
+        "k": 2,
+        "max_depth": 3
+    },
+    "indexing_time_seconds": 4.953901999993832,
+    "graph_build_time_seconds": 4.953628999952343,
+    "ranker_indexing_time_seconds": 0.00027300004148855805,
+    "graph_loading_time_seconds": 0.0015967999934218824,
+    "retrieval_time_seconds": 0.0014228999498300254,
+    "candidate_retrieval_time_seconds": 0.0013582000392489135,
+    "ranking_time_seconds": 5.8399979025125504e-05,
+    "context_construction_time_seconds": 4.00003045797348e-06,
+    "generation_time_seconds": 0.6475880999932997,
+    "total_time_seconds": 0.6490859999903478,
+    "usage_metadata": {
+        "input_tokens": 199,
+        "output_tokens": 47,
+        "total_tokens": 246,
+        "input_token_details": {
+            "cache_read": 0
+        }
+    },
+    "question_id": "Q008",
+    "ground_truth": "APT41 exploited CVE-2021-44228, which involves JNDI injection.",
+    "relevant_report_ids": [
+        "CTI-005",
+        "CTI-006"
+    ],
+    "answerable": true,
+    "required_facts": [
+        "CVE-2021-44228",
+        "JNDI injection"
+    ]
+}

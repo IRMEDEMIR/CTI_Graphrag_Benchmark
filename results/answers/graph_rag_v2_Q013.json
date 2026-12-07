@@ -1,0 +1,322 @@
+{
+    "system": "GraphRAG V2",
+    "retrieval_version": "V2.3-Graph-BM25",
+    "question": "Compare the credential-related effect of CVE-2023-23397 with the injection mechanism of CVE-2021-44228.",
+    "answer": "Based on the provided context:\n\n* **CVE-2023-23397** enabled credential theft through specially crafted Outlook items [CTI-001].\n* **CVE-2021-44228** involves JNDI injection in vulnerable Apache Log4j versions [CTI-006]. \n\nThe provided context does not offer further details to allow a direct comparison beyond these stated facts.",
+    "seed_entities": [
+        "CVE-2021-44228",
+        "CVE-2023-23397"
+    ],
+    "seed_matches": [
+        {
+            "entity": "CVE-2021-44228",
+            "matched_alias": "CVE-2021-44228",
+            "match_type": "exact",
+            "confidence": 1.0
+        },
+        {
+            "entity": "CVE-2023-23397",
+            "matched_alias": "CVE-2023-23397",
+            "match_type": "exact",
+            "confidence": 1.0
+        }
+    ],
+    "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-006"
+    ],
+    "retrieved_document_count": 2,
+    "candidate_report_count": 4,
+    "report_scores": {
+        "CTI-005": 1.0,
+        "CTI-006": 1.0,
+        "CTI-001": 1.0,
+        "CTI-002": 1.0
+    },
+    "report_seed_support": {
+        "CTI-005": {
+            "CVE-2021-44228": 1.0
+        },
+        "CTI-006": {
+            "CVE-2021-44228": 1.0
+        },
+        "CTI-001": {
+            "CVE-2023-23397": 1.0
+        },
+        "CTI-002": {
+            "CVE-2023-23397": 1.0
+        }
+    },
+    "lexical_scores": {
+        "CTI-001": 3.8383118809499757,
+        "CTI-002": 2.7972511166383582,
+        "CTI-005": 2.882590981213766,
+        "CTI-006": 3.8383118809499757
+    },
+    "final_scores": {
+        "CTI-001": 1.0,
+        "CTI-006": 1.0
+    },
+    "covered_seeds": [
+        "CVE-2021-44228",
+        "CVE-2023-23397"
+    ],
+    "seed_coverage": 1.0,
+    "retrieved_edges": [
+        {
+            "subject": "CVE-2021-44228",
+            "relation": "AFFECTS",
+            "object": "apache log4j",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+            "distance": 0
+        },
+        {
+            "subject": "CVE-2021-44228",
+            "relation": "INVOLVES",
+            "object": "jndi injection",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions.",
+            "distance": 0
+        },
+        {
+            "subject": "applying the appropriate security update for the affected log4j version",
+            "relation": "MITIGATES",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-006",
+            "evidence": "Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "CVE-2021-44228",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "apache log4j",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "applying the appropriate security update for the affected log4j version",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-006",
+            "relation": "MENTIONS",
+            "object": "jndi injection",
+            "source_id": "CTI-006",
+            "evidence": "CVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+            "distance": 1
+        },
+        {
+            "subject": "APT29",
+            "relation": "EXPLOITS",
+            "object": "CVE-2023-23397",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+            "distance": 0
+        },
+        {
+            "subject": "APT29",
+            "relation": "TARGETS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+            "distance": 1
+        },
+        {
+            "subject": "CVE-2023-23397",
+            "relation": "ENABLES",
+            "object": "credential theft",
+            "source_id": "CTI-001",
+            "evidence": "The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "CVE-2023-23397",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "APT29",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "credential theft",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 1
+        }
+    ],
+    "ranking_trace": [
+        {
+            "iteration": 1,
+            "selected_report_id": "CTI-001",
+            "selected_score": 1.0,
+            "covered_seeds": [
+                "CVE-2023-23397"
+            ],
+            "candidate_scores": {
+                "CTI-001": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 0.5,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": [
+                        "CVE-2023-23397"
+                    ]
+                },
+                "CTI-002": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.7287711898872697,
+                    "coverage_score": 0.5,
+                    "combined_score": 0.9186313569661808,
+                    "supported_seeds": [
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": [
+                        "CVE-2023-23397"
+                    ]
+                },
+                "CTI-005": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.7510048872058644,
+                    "coverage_score": 0.5,
+                    "combined_score": 0.9253014661617593,
+                    "supported_seeds": [
+                        "CVE-2021-44228"
+                    ],
+                    "new_seeds": [
+                        "CVE-2021-44228"
+                    ]
+                },
+                "CTI-006": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 0.5,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "CVE-2021-44228"
+                    ],
+                    "new_seeds": [
+                        "CVE-2021-44228"
+                    ]
+                }
+            }
+        },
+        {
+            "iteration": 2,
+            "selected_report_id": "CTI-006",
+            "selected_score": 1.0,
+            "covered_seeds": [
+                "CVE-2021-44228",
+                "CVE-2023-23397"
+            ],
+            "candidate_scores": {
+                "CTI-002": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.7287711898872697,
+                    "coverage_score": 0.0,
+                    "combined_score": 0.9186313569661808,
+                    "supported_seeds": [
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": []
+                },
+                "CTI-005": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.7510048872058644,
+                    "coverage_score": 0.5,
+                    "combined_score": 0.9253014661617593,
+                    "supported_seeds": [
+                        "CVE-2021-44228"
+                    ],
+                    "new_seeds": [
+                        "CVE-2021-44228"
+                    ]
+                },
+                "CTI-006": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 0.5,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "CVE-2021-44228"
+                    ],
+                    "new_seeds": [
+                        "CVE-2021-44228"
+                    ]
+                }
+            }
+        }
+    ],
+    "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-006]\nCVE-2021-44228 involves JNDI injection in vulnerable Apache Log4j versions. Mitigation requires applying the appropriate security update for the affected Log4j version.",
+    "context_characters": 360,
+    "ranking_config": {
+        "graph_weight": 0.7,
+        "lexical_weight": 0.3,
+        "coverage_weight": 0.0,
+        "k": 2,
+        "max_depth": 3
+    },
+    "indexing_time_seconds": 4.953958699959912,
+    "graph_build_time_seconds": 4.953628999952343,
+    "ranker_indexing_time_seconds": 0.00032970000756904483,
+    "graph_loading_time_seconds": 0.0016840000171214342,
+    "retrieval_time_seconds": 0.0016694000223651528,
+    "candidate_retrieval_time_seconds": 0.001556500035803765,
+    "ranking_time_seconds": 0.00010400003520771861,
+    "context_construction_time_seconds": 4.8999791033566e-06,
+    "generation_time_seconds": 0.753301199991256,
+    "total_time_seconds": 0.755065800040029,
+    "usage_metadata": {
+        "input_tokens": 224,
+        "output_tokens": 94,
+        "total_tokens": 318,
+        "input_token_details": {
+            "cache_read": 0
+        }
+    },
+    "question_id": "Q013",
+    "ground_truth": "CVE-2023-23397 can disclose NTLM hashes, while CVE-2021-44228 involves JNDI injection.",
+    "relevant_report_ids": [
+        "CTI-002",
+        "CTI-006"
+    ],
+    "answerable": true,
+    "required_facts": [
+        "NTLM hashes",
+        "JNDI injection"
+    ]
+}

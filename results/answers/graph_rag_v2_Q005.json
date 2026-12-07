@@ -1,0 +1,189 @@
+{
+    "system": "GraphRAG V2",
+    "retrieval_version": "V2.3-Graph-BM25",
+    "question": "What attack technique is identified as T1187?",
+    "answer": "Based on the provided context, attack technique T1187 is identified as Forced Authentication [CTI-003].",
+    "seed_entities": [
+        "T1187"
+    ],
+    "seed_matches": [
+        {
+            "entity": "T1187",
+            "matched_alias": "T1187",
+            "match_type": "exact",
+            "confidence": 1.0
+        }
+    ],
+    "retrieved_report_ids": [
+        "CTI-003",
+        "CTI-004"
+    ],
+    "retrieved_document_count": 2,
+    "candidate_report_count": 2,
+    "report_scores": {
+        "CTI-004": 1.0,
+        "CTI-003": 1.0
+    },
+    "report_seed_support": {
+        "CTI-004": {
+            "T1187": 1.0
+        },
+        "CTI-003": {
+            "T1187": 1.0
+        }
+    },
+    "lexical_scores": {
+        "CTI-003": 2.7859112442661202,
+        "CTI-004": 0.0
+    },
+    "final_scores": {
+        "CTI-003": 1.0,
+        "CTI-004": 0.7
+    },
+    "covered_seeds": [
+        "T1187"
+    ],
+    "seed_coverage": 1.0,
+    "retrieved_edges": [
+        {
+            "subject": "applying appropriate account protection policies",
+            "relation": "MITIGATES",
+            "object": "T1187",
+            "source_id": "CTI-004",
+            "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+            "distance": 0
+        },
+        {
+            "subject": "restricting outbound smb traffic, especially tcp port 445",
+            "relation": "MITIGATES",
+            "object": "T1187",
+            "source_id": "CTI-004",
+            "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-003",
+            "relation": "MENTIONS",
+            "object": "T1187",
+            "source_id": "CTI-003",
+            "evidence": "An attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-004",
+            "relation": "MENTIONS",
+            "object": "T1187",
+            "source_id": "CTI-004",
+            "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-004",
+            "relation": "MENTIONS",
+            "object": "applying appropriate account protection policies",
+            "source_id": "CTI-004",
+            "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-004",
+            "relation": "MENTIONS",
+            "object": "restricting outbound smb traffic, especially tcp port 445",
+            "source_id": "CTI-004",
+            "evidence": "Organizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+            "distance": 1
+        }
+    ],
+    "ranking_trace": [
+        {
+            "iteration": 1,
+            "selected_report_id": "CTI-003",
+            "selected_score": 1.0,
+            "covered_seeds": [
+                "T1187"
+            ],
+            "candidate_scores": {
+                "CTI-003": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 1.0,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "T1187"
+                    ],
+                    "new_seeds": [
+                        "T1187"
+                    ]
+                },
+                "CTI-004": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.0,
+                    "coverage_score": 1.0,
+                    "combined_score": 0.7,
+                    "supported_seeds": [
+                        "T1187"
+                    ],
+                    "new_seeds": [
+                        "T1187"
+                    ]
+                }
+            }
+        },
+        {
+            "iteration": 2,
+            "selected_report_id": "CTI-004",
+            "selected_score": 0.7,
+            "covered_seeds": [
+                "T1187"
+            ],
+            "candidate_scores": {
+                "CTI-004": {
+                    "graph_score": 1.0,
+                    "lexical_score": 0.0,
+                    "coverage_score": 0.0,
+                    "combined_score": 0.7,
+                    "supported_seeds": [
+                        "T1187"
+                    ],
+                    "new_seeds": []
+                }
+            }
+        }
+    ],
+    "context": "[CTI-003]\nAn attacker can use specially crafted calendar invitations to trigger outbound authentication and capture NTLM credentials. This behavior is associated with MITRE ATT&CK technique T1187, Forced Authentication.\n\n[CTI-004]\nOrganizations can reduce forced authentication risks by restricting outbound SMB traffic, especially TCP port 445, and applying appropriate account protection policies.",
+    "context_characters": 399,
+    "ranking_config": {
+        "graph_weight": 0.7,
+        "lexical_weight": 0.3,
+        "coverage_weight": 0.0,
+        "k": 2,
+        "max_depth": 3
+    },
+    "indexing_time_seconds": 4.953906799972174,
+    "graph_build_time_seconds": 4.953628999952343,
+    "ranker_indexing_time_seconds": 0.0002778000198304653,
+    "graph_loading_time_seconds": 0.001616200024727732,
+    "retrieval_time_seconds": 0.0016730999923311174,
+    "candidate_retrieval_time_seconds": 0.0016104000387713313,
+    "ranking_time_seconds": 5.6399963796138763e-05,
+    "context_construction_time_seconds": 6.199989002197981e-06,
+    "generation_time_seconds": 0.656050999998115,
+    "total_time_seconds": 0.6578231999883428,
+    "usage_metadata": {
+        "input_tokens": 187,
+        "output_tokens": 26,
+        "total_tokens": 213,
+        "input_token_details": {
+            "cache_read": 0
+        }
+    },
+    "question_id": "Q005",
+    "ground_truth": "Forced Authentication.",
+    "relevant_report_ids": [
+        "CTI-003"
+    ],
+    "answerable": true,
+    "required_facts": [
+        "Forced Authentication"
+    ]
+}

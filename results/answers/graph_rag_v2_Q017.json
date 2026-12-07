@@ -1,0 +1,247 @@
+{
+    "system": "GraphRAG V2",
+    "retrieval_version": "V2.3-Graph-BM25",
+    "question": "Which malware family was deployed by APT29 after exploiting CVE-2023-23397?",
+    "answer": "Based on the provided context, there is no mention of the malware family deployed by APT29 after exploiting CVE-2023-23397 (Reports: CTI-001, CTI-002). The context is insufficient to answer this question.",
+    "seed_entities": [
+        "APT29",
+        "CVE-2023-23397"
+    ],
+    "seed_matches": [
+        {
+            "entity": "APT29",
+            "matched_alias": "APT29",
+            "match_type": "exact",
+            "confidence": 1.0
+        },
+        {
+            "entity": "CVE-2023-23397",
+            "matched_alias": "CVE-2023-23397",
+            "match_type": "exact",
+            "confidence": 1.0
+        }
+    ],
+    "retrieved_report_ids": [
+        "CTI-001",
+        "CTI-002"
+    ],
+    "retrieved_document_count": 2,
+    "candidate_report_count": 2,
+    "report_scores": {
+        "CTI-001": 2.0,
+        "CTI-002": 1.5
+    },
+    "report_seed_support": {
+        "CTI-001": {
+            "APT29": 1.0,
+            "CVE-2023-23397": 1.0
+        },
+        "CTI-002": {
+            "APT29": 0.5,
+            "CVE-2023-23397": 1.0
+        }
+    },
+    "lexical_scores": {
+        "CTI-001": 3.8383118809499757,
+        "CTI-002": 2.7972511166383582
+    },
+    "final_scores": {
+        "CTI-001": 1.0,
+        "CTI-002": 0.7436313569661808
+    },
+    "covered_seeds": [
+        "APT29",
+        "CVE-2023-23397"
+    ],
+    "seed_coverage": 1.0,
+    "retrieved_edges": [
+        {
+            "subject": "CVE-2023-23397",
+            "relation": "ENABLES",
+            "object": "credential theft",
+            "source_id": "CTI-001",
+            "evidence": "The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 0
+        },
+        {
+            "subject": "CVE-2023-23397",
+            "relation": "AFFECTS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-002",
+            "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+            "distance": 0
+        },
+        {
+            "subject": "CVE-2023-23397",
+            "relation": "EXPLOIT_RESULTS_IN",
+            "object": "ntlm hashes",
+            "source_id": "CTI-002",
+            "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+            "distance": 0
+        },
+        {
+            "subject": "APT29",
+            "relation": "EXPLOITS",
+            "object": "CVE-2023-23397",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+            "distance": 0
+        },
+        {
+            "subject": "APT29",
+            "relation": "TARGETS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "APT29",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "CVE-2023-23397",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-002",
+            "relation": "MENTIONS",
+            "object": "CVE-2023-23397",
+            "source_id": "CTI-002",
+            "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+            "distance": 0
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-002",
+            "relation": "MENTIONS",
+            "object": "microsoft outlook",
+            "source_id": "CTI-002",
+            "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-001",
+            "relation": "MENTIONS",
+            "object": "credential theft",
+            "source_id": "CTI-001",
+            "evidence": "APT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.",
+            "distance": 1
+        },
+        {
+            "subject": "report::CTI-002",
+            "relation": "MENTIONS",
+            "object": "ntlm hashes",
+            "source_id": "CTI-002",
+            "evidence": "CVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+            "distance": 1
+        }
+    ],
+    "ranking_trace": [
+        {
+            "iteration": 1,
+            "selected_report_id": "CTI-001",
+            "selected_score": 1.0,
+            "covered_seeds": [
+                "APT29",
+                "CVE-2023-23397"
+            ],
+            "candidate_scores": {
+                "CTI-001": {
+                    "graph_score": 1.0,
+                    "lexical_score": 1.0,
+                    "coverage_score": 1.0,
+                    "combined_score": 1.0,
+                    "supported_seeds": [
+                        "APT29",
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": [
+                        "APT29",
+                        "CVE-2023-23397"
+                    ]
+                },
+                "CTI-002": {
+                    "graph_score": 0.75,
+                    "lexical_score": 0.7287711898872697,
+                    "coverage_score": 0.5,
+                    "combined_score": 0.7436313569661808,
+                    "supported_seeds": [
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": [
+                        "CVE-2023-23397"
+                    ]
+                }
+            }
+        },
+        {
+            "iteration": 2,
+            "selected_report_id": "CTI-002",
+            "selected_score": 0.7436313569661808,
+            "covered_seeds": [
+                "APT29",
+                "CVE-2023-23397"
+            ],
+            "candidate_scores": {
+                "CTI-002": {
+                    "graph_score": 0.75,
+                    "lexical_score": 0.7287711898872697,
+                    "coverage_score": 0.0,
+                    "combined_score": 0.7436313569661808,
+                    "supported_seeds": [
+                        "CVE-2023-23397"
+                    ],
+                    "new_seeds": []
+                }
+            }
+        }
+    ],
+    "context": "[CTI-001]\nAPT29, also known as Midnight Blizzard, exploited CVE-2023-23397 in Microsoft Outlook. The vulnerability enabled credential theft through specially crafted Outlook items.\n\n[CTI-002]\nCVE-2023-23397 is a Microsoft Outlook vulnerability that can be exploited without user interaction to disclose NTLM hashes.",
+    "context_characters": 315,
+    "ranking_config": {
+        "graph_weight": 0.7,
+        "lexical_weight": 0.3,
+        "coverage_weight": 0.0,
+        "k": 2,
+        "max_depth": 3
+    },
+    "indexing_time_seconds": 4.9539194999524625,
+    "graph_build_time_seconds": 4.953628999952343,
+    "ranker_indexing_time_seconds": 0.0002905000001192093,
+    "graph_loading_time_seconds": 0.0016077000182121992,
+    "retrieval_time_seconds": 0.0014485000283457339,
+    "candidate_retrieval_time_seconds": 0.0013766000047326088,
+    "ranking_time_seconds": 6.529997335746884e-05,
+    "context_construction_time_seconds": 4.499976057559252e-06,
+    "generation_time_seconds": 0.6037016999907792,
+    "total_time_seconds": 0.6052319000009447,
+    "usage_metadata": {
+        "input_tokens": 202,
+        "output_tokens": 59,
+        "total_tokens": 261,
+        "input_token_details": {
+            "cache_read": 0
+        }
+    },
+    "question_id": "Q017",
+    "ground_truth": "The provided reports do not specify a malware family.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+}
