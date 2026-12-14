@@ -1,0 +1,711 @@
+{
+  "total_reports": 50,
+  "total_words": 8720,
+  "preprocessing_distribution": {
+    "cleaned_original": 29,
+    "llm_summary": 21
+  },
+  "structural_errors": [],
+  "flagged_reports": [],
+  "semantic_validation_completed": false,
+  "reports": [
+    {
+      "id": "CTI-201",
+      "title": "Scattered Spider",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-202",
+      "title": "LAPSUS$",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-203",
+      "title": "Multi-Factor Authentication Request Generation",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-204",
+      "title": "Additional Cloud Roles",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-205",
+      "title": "Cloud Account",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-206",
+      "title": "Lazarus Group",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-207",
+      "title": "Kimsuky",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-208",
+      "title": "Turla",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-209",
+      "title": "Inhibit System Recovery",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-210",
+      "title": "Service Stop",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-211",
+      "title": "Black Basta",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-212",
+      "title": "Compromise Software Supply Chain",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-213",
+      "title": "Code Signing",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-214",
+      "title": "SUNSPOT",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-215",
+      "title": "SUNBURST",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-216",
+      "title": "IronNetInjector",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-217",
+      "title": "Antivirus/Antimalware",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-218",
+      "title": "Audit",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-219",
+      "title": "Application Isolation and Sandboxing",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-220",
+      "title": "Exploit Protection",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-221",
+      "title": "CVE-2023-34362",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-34362",
+        "CWE-89"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-34362",
+        "CWE-89"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-222",
+      "title": "CVE-2023-46805",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-46805",
+        "CWE-287"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-46805",
+        "CWE-287"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-223",
+      "title": "CVE-2024-21887",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2024-21887",
+        "CWE-77"
+      ],
+      "candidate_identifiers": [
+        "CVE-2024-21887",
+        "CWE-77"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-224",
+      "title": "CVE-2023-3519",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-3519",
+        "CWE-94"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-3519",
+        "CWE-94"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-225",
+      "title": "CVE-2023-27997",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-27997",
+        "CWE-122",
+        "CWE-787"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-27997",
+        "CWE-122",
+        "CWE-787"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-226",
+      "title": "CVE-2024-21762",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2024-21762",
+        "CWE-787"
+      ],
+      "candidate_identifiers": [
+        "CVE-2024-21762",
+        "CWE-787"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-227",
+      "title": "CVE-2023-20198",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-20198",
+        "CVE-2023-20273",
+        "CWE-420"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-20198",
+        "CVE-2023-20273",
+        "CWE-420"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-228",
+      "title": "CVE-2023-20273",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-20273",
+        "CWE-78"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-20273",
+        "CWE-78"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-229",
+      "title": "CVE-2024-3403",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2024-3403",
+        "CWE-22"
+      ],
+      "candidate_identifiers": [
+        "CVE-2024-3403",
+        "CWE-22"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-230",
+      "title": "CVE-2024-3094",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2024-3094",
+        "CWE-506"
+      ],
+      "candidate_identifiers": [
+        "CVE-2024-3094",
+        "CWE-506"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-231",
+      "title": "Scattered Spider",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-232",
+      "title": "#StopRansomware: LockBit 3.0",
+      "method": "cleaned_original",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-233",
+      "title": "#StopRansomware: Black Basta",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-234",
+      "title": "#StopRansomware: Play Ransomware",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-235",
+      "title": "#StopRansomware: Akira Ransomware",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2024-40766",
+        "CWE-284"
+      ],
+      "candidate_identifiers": [
+        "CVE-2024-40766",
+        "CWE-284"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-236",
+      "title": "#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-34362"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-34362"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-237",
+      "title": "Threat Actors Exploit Multiple Vulnerabilities in Ivanti Connect Secure and Policy Secure Gateways",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2023-46805",
+        "CVE-2024-21887",
+        "CVE-2024-21888",
+        "CVE-2024-21893",
+        "CVE-2024-22024",
+        "T1505.003"
+      ],
+      "candidate_identifiers": [
+        "CVE-2023-46805",
+        "CVE-2024-21887",
+        "CVE-2024-21888",
+        "CVE-2024-21893",
+        "CVE-2024-22024",
+        "T1505.003"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-238",
+      "title": "North Korea Cyber Group Conducts Global Espionage Campaign to Advance Regime’s Military and Nuclear Programs",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2021-44228"
+      ],
+      "candidate_identifiers": [
+        "CVE-2021-44228"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-239",
+      "title": "North Korean Advanced Persistent Threat Focus: Kimsuky",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-240",
+      "title": "Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-241",
+      "title": "DEV-0537 criminal actor targeting organizations for data exfiltration and destruction",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-242",
+      "title": "Octo Tempest crosses boundaries to facilitate extortion, encryption, and destruction",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-243",
+      "title": "Ransomware as a service: Understanding the cybercrime gig economy and how to protect yourself",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2018-13379",
+        "CVE-2019-0604",
+        "CVE-2019-11510",
+        "CVE-2019-19781",
+        "CVE-2020-10189",
+        "CVE-2020-8243",
+        "CVE-2020-8260",
+        "CVE-2021-20016",
+        "CVE-2021-22893",
+        "CVE-2021-22894",
+        "CVE-2021-22899",
+        "CVE-2021-22900",
+        "CVE-2021-31207",
+        "CVE-2021-40444",
+        "CVE-2021-44228",
+        "CVE-2022-30190"
+      ],
+      "candidate_identifiers": [
+        "CVE-2018-13379",
+        "CVE-2019-0604",
+        "CVE-2019-11510",
+        "CVE-2019-19781",
+        "CVE-2020-10189",
+        "CVE-2020-8243",
+        "CVE-2020-8260",
+        "CVE-2021-20016",
+        "CVE-2021-22893",
+        "CVE-2021-22894",
+        "CVE-2021-22899",
+        "CVE-2021-22900",
+        "CVE-2021-31207",
+        "CVE-2021-40444",
+        "CVE-2021-44228",
+        "CVE-2022-30190"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-244",
+      "title": "Configure Microsoft Entra for Zero Trust: Protect identities and secrets",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-245",
+      "title": "Phishing-resistant MFA (Secure Future Initiative)",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-246",
+      "title": "3CX Software Supply Chain Compromise Initiated by a Prior Software Supply Chain Compromise; Suspected North Korean Actor Responsible",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2013-3900",
+        "CVE-2022-0609"
+      ],
+      "candidate_identifiers": [
+        "CVE-2013-3900",
+        "CVE-2022-0609"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-247",
+      "title": "Highly Evasive Attacker Leverages SolarWinds Supply Chain to Compromise Multiple Global Victims With SUNBURST Backdoor",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-248",
+      "title": "SUNBURST Additional Technical Details",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-249",
+      "title": "Understanding Ransomware Threat Actors: LockBit",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [
+        "CVE-2018-13379",
+        "CVE-2019-0708",
+        "CVE-2020-1472",
+        "CVE-2021-22986",
+        "CVE-2021-44228",
+        "CVE-2023-0669",
+        "CVE-2023-27350"
+      ],
+      "candidate_identifiers": [
+        "CVE-2018-13379",
+        "CVE-2019-0708",
+        "CVE-2020-1472",
+        "CVE-2021-22986",
+        "CVE-2021-44228",
+        "CVE-2023-0669",
+        "CVE-2023-27350"
+      ],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    },
+    {
+      "id": "CTI-250",
+      "title": "Phishing actors exploit complex routing and misconfigurations to spoof domains",
+      "method": "llm_summary",
+      "structural_issues": [],
+      "source_identifiers": [],
+      "candidate_identifiers": [],
+      "unsupported_identifier_candidates": [],
+      "omitted_identifiers": [],
+      "semantic_review_status": "pending"
+    }
+  ]
+}

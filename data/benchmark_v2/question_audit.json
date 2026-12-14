@@ -1,0 +1,888 @@
+{
+  "status": "candidate_pending_semantic_review",
+  "corpus_sha256": "e8085e41f4d4edfca3fc45155faee52fbb334c3fa9d00b66f284fd52b544516c",
+  "independent_validation": false,
+  "reports": [
+    {
+      "id": "Q201",
+      "source_ids": [
+        "CTI-201"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q202",
+      "source_ids": [
+        "CTI-202"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q203",
+      "source_ids": [
+        "CTI-203"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q204",
+      "source_ids": [
+        "CTI-204"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q205",
+      "source_ids": [
+        "CTI-205"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q206",
+      "source_ids": [
+        "CTI-206"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q207",
+      "source_ids": [
+        "CTI-207"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q208",
+      "source_ids": [
+        "CTI-208"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q209",
+      "source_ids": [
+        "CTI-209"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q210",
+      "source_ids": [
+        "CTI-210"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q211",
+      "source_ids": [
+        "CTI-211"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q212",
+      "source_ids": [
+        "CTI-212"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q213",
+      "source_ids": [
+        "CTI-213"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q214",
+      "source_ids": [
+        "CTI-214"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q215",
+      "source_ids": [
+        "CTI-215",
+        "CTI-248"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q216",
+      "source_ids": [
+        "CTI-216"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q217",
+      "source_ids": [
+        "CTI-217"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q218",
+      "source_ids": [
+        "CTI-218"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q219",
+      "source_ids": [
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q220",
+      "source_ids": [
+        "CTI-220"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q221",
+      "source_ids": [
+        "CTI-221",
+        "CTI-236"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q222",
+      "source_ids": [
+        "CTI-222"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q223",
+      "source_ids": [
+        "CTI-223"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q224",
+      "source_ids": [
+        "CTI-224"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q225",
+      "source_ids": [
+        "CTI-225"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q226",
+      "source_ids": [
+        "CTI-208",
+        "CTI-216"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q227",
+      "source_ids": [
+        "CTI-214",
+        "CTI-215"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q228",
+      "source_ids": [
+        "CTI-214",
+        "CTI-240",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q229",
+      "source_ids": [
+        "CTI-212",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q230",
+      "source_ids": [
+        "CTI-213",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q231",
+      "source_ids": [
+        "CTI-203",
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q232",
+      "source_ids": [
+        "CTI-204",
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q233",
+      "source_ids": [
+        "CTI-201",
+        "CTI-205"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q234",
+      "source_ids": [
+        "CTI-242",
+        "CTI-243"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q235",
+      "source_ids": [
+        "CTI-209",
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q236",
+      "source_ids": [
+        "CTI-211",
+        "CTI-217"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q237",
+      "source_ids": [
+        "CTI-203",
+        "CTI-245"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q238",
+      "source_ids": [
+        "CTI-204",
+        "CTI-244"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q239",
+      "source_ids": [
+        "CTI-201",
+        "CTI-242"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q240",
+      "source_ids": [
+        "CTI-243",
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q241",
+      "source_ids": [
+        "CTI-204",
+        "CTI-218"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q242",
+      "source_ids": [
+        "CTI-218",
+        "CTI-243"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q243",
+      "source_ids": [
+        "CTI-219",
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q244",
+      "source_ids": [
+        "CTI-245",
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q245",
+      "source_ids": [
+        "CTI-206",
+        "CTI-207"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q246",
+      "source_ids": [
+        "CTI-212",
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q247",
+      "source_ids": [
+        "CTI-212",
+        "CTI-246"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q248",
+      "source_ids": [
+        "CTI-220",
+        "CTI-243"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q249",
+      "source_ids": [
+        "CTI-217",
+        "CTI-243"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q250",
+      "source_ids": [
+        "CTI-209",
+        "CTI-211"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q251",
+      "source_ids": [
+        "CTI-201",
+        "CTI-202"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q252",
+      "source_ids": [
+        "CTI-201",
+        "CTI-202",
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q253",
+      "source_ids": [
+        "CTI-206",
+        "CTI-208"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q254",
+      "source_ids": [
+        "CTI-206",
+        "CTI-207",
+        "CTI-239"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q255",
+      "source_ids": [
+        "CTI-207",
+        "CTI-208"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q256",
+      "source_ids": [
+        "CTI-203",
+        "CTI-204"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q257",
+      "source_ids": [
+        "CTI-204",
+        "CTI-205"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q258",
+      "source_ids": [
+        "CTI-209",
+        "CTI-210"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q259",
+      "source_ids": [
+        "CTI-214",
+        "CTI-215"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q260",
+      "source_ids": [
+        "CTI-212",
+        "CTI-213"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q261",
+      "source_ids": [
+        "CTI-217"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q262",
+      "source_ids": [
+        "CTI-217",
+        "CTI-218"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q263",
+      "source_ids": [
+        "CTI-217",
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q264",
+      "source_ids": [
+        "CTI-218",
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q265",
+      "source_ids": [
+        "CTI-201",
+        "CTI-207",
+        "CTI-239"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q266",
+      "source_ids": [
+        "CTI-201",
+        "CTI-208"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q267",
+      "source_ids": [
+        "CTI-202",
+        "CTI-241",
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q268",
+      "source_ids": [
+        "CTI-201",
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q269",
+      "source_ids": [
+        "CTI-246",
+        "CTI-247",
+        "CTI-240"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q270",
+      "source_ids": [
+        "CTI-246",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q271",
+      "source_ids": [
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q272",
+      "source_ids": [
+        "CTI-246",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q273",
+      "source_ids": [
+        "CTI-246",
+        "CTI-247"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q274",
+      "source_ids": [
+        "CTI-249",
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q275",
+      "source_ids": [
+        "CTI-245",
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q276",
+      "source_ids": [
+        "CTI-217"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q277",
+      "source_ids": [
+        "CTI-218"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q278",
+      "source_ids": [
+        "CTI-218"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q279",
+      "source_ids": [
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q280",
+      "source_ids": [
+        "CTI-219"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q281",
+      "source_ids": [
+        "CTI-220"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q282",
+      "source_ids": [
+        "CTI-220"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q283",
+      "source_ids": [
+        "CTI-231"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q284",
+      "source_ids": [
+        "CTI-231"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q285",
+      "source_ids": [
+        "CTI-231"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q286",
+      "source_ids": [
+        "CTI-231"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q287",
+      "source_ids": [
+        "CTI-231"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q288",
+      "source_ids": [
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q289",
+      "source_ids": [
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q290",
+      "source_ids": [
+        "CTI-241"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q291",
+      "source_ids": [
+        "CTI-244"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q292",
+      "source_ids": [
+        "CTI-244"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q293",
+      "source_ids": [
+        "CTI-244"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q294",
+      "source_ids": [
+        "CTI-245"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q295",
+      "source_ids": [
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q296",
+      "source_ids": [
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q297",
+      "source_ids": [
+        "CTI-249"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q298",
+      "source_ids": [
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q299",
+      "source_ids": [
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q300",
+      "source_ids": [
+        "CTI-250"
+      ],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q301",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q302",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q303",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q304",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q305",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q306",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q307",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q308",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q309",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q310",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q311",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q312",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q313",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q314",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q315",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q316",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q317",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q318",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q319",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q320",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q321",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q322",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q323",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q324",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    },
+    {
+      "id": "Q325",
+      "source_ids": [],
+      "status": "pending_semantic_review"
+    }
+  ]
+}

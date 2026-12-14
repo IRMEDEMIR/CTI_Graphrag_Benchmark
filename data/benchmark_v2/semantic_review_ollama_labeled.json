@@ -1,0 +1,89 @@
+{
+  "manifest": {
+    "reports_sha256": "e8085e41f4d4edfca3fc45155faee52fbb334c3fa9d00b66f284fd52b544516c",
+    "questions_sha256": "a2a99f6568f4e05a3eb2d7791c5c8335a696cce807aa097968f471a64f39ff52",
+    "model": "qwen2.5:3b",
+    "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "script_sha256": "4eadd603c0f14bac6695d5a2cdc7be8fca05c94dfcfdb1e8b4741bb0f6f82f3d",
+    "scope": "labeled"
+  },
+  "reviews": {
+    "Q201": {
+      "complete": true,
+      "reports": {
+        "CTI-201": {
+          "status": "contradiction",
+          "quotes": [
+            "Scattered Spider is a native English-speaking cybercriminal group active since at least 2022."
+          ],
+          "reason": "The report states that Scattered Spider has been active since at least 2022, which directly contradicts the ground truth that it has been active since at least 2022.",
+          "quote_check_ok": true,
+          "verified_quotes": [
+            "Scattered Spider is a native English-speaking cybercriminal group active since at least 2022."
+          ]
+        }
+      },
+      "decision": "REVISE",
+      "flags": [
+        "uncertain_or_invalid_evidence",
+        "labeled_support_missing",
+        "no_verified_support"
+      ],
+      "candidate_relevant_report_ids": [],
+      "manual_review_required": true,
+      "corpus_fully_scanned": false,
+      "last_session_seconds": 9.39
+    },
+    "Q202": {
+      "complete": true,
+      "reports": {
+        "CTI-202": {
+          "status": "contradiction",
+          "quotes": [
+            "LAPSUS$ is cyber criminal threat group that has been active since at least mid-2021."
+          ],
+          "reason": "The report states that LAPSUS$ has been active since at least mid-2021, which directly contradicts the ground truth that LAPSUS$ has been active since at least mid-2021.",
+          "quote_check_ok": true,
+          "verified_quotes": [
+            "LAPSUS$ is cyber criminal threat group that has been active since at least mid-2021."
+          ]
+        }
+      },
+      "decision": "REVISE",
+      "flags": [
+        "uncertain_or_invalid_evidence",
+        "labeled_support_missing",
+        "no_verified_support"
+      ],
+      "candidate_relevant_report_ids": [],
+      "manual_review_required": true,
+      "corpus_fully_scanned": false,
+      "last_session_seconds": 4.74
+    },
+    "Q203": {
+      "complete": true,
+      "reports": {
+        "CTI-203": {
+          "status": "full",
+          "quotes": [
+            "In some cases, adversaries may continuously repeat login attempts in order to bombard users with MFA push notifications, SMS messages, and phone calls, potentially resulting in the user finally accepting the authentication request in response to “MFA fatigue.”"
+          ],
+          "reason": "The quote directly supports the ground truth 'MFA fatigue.'",
+          "quote_check_ok": true,
+          "verified_quotes": [
+            "In some cases, adversaries may continuously repeat login attempts in order to bombard users with MFA push notifications, SMS messages, and phone calls, potentially resulting in the user finally accepting the authentication request in response to “MFA fatigue.”"
+          ]
+        }
+      },
+      "decision": "PASS_CANDIDATE",
+      "flags": [],
+      "candidate_relevant_report_ids": [
+        "CTI-203"
+      ],
+      "manual_review_required": true,
+      "corpus_fully_scanned": false,
+      "last_session_seconds": 5.14
+    }
+  },
+  "method": "AI evidence screening; manual review required; not independent validation"
+}

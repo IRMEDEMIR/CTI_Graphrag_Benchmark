@@ -1,0 +1,24 @@
+{
+  "total_reports": 50,
+  "unique_sources": 50,
+  "total_words": 60325,
+  "min_words": 18,
+  "max_words": 9152,
+  "mean_words": 1206.5,
+  "median_words": 232.0,
+  "source_distribution": {
+    "MITRE ATT&CK": 20,
+    "NVD": 10,
+    "CISA": 10,
+    "Microsoft": 6,
+    "Google/Mandiant": 3,
+    "CISA/ACSC": 1
+  },
+  "length_distribution": {
+    "under_50": 6,
+    "50_to_150": 10,
+    "151_to_300": 13,
+    "301_to_1000": 7,
+    "over_1000": 14
+  }
+}

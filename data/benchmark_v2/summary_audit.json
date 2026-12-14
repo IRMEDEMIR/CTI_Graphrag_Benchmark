@@ -1,0 +1,402 @@
+[
+  {
+    "id": "CTI-201",
+    "title": "Scattered Spider",
+    "original_words": 119,
+    "final_words": 119,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-202",
+    "title": "LAPSUS$",
+    "original_words": 51,
+    "final_words": 51,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-203",
+    "title": "Multi-Factor Authentication Request Generation",
+    "original_words": 152,
+    "final_words": 152,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-204",
+    "title": "Additional Cloud Roles",
+    "original_words": 192,
+    "final_words": 192,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-205",
+    "title": "Cloud Account",
+    "original_words": 164,
+    "final_words": 164,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-206",
+    "title": "Lazarus Group",
+    "original_words": 134,
+    "final_words": 134,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-207",
+    "title": "Kimsuky",
+    "original_words": 194,
+    "final_words": 194,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-208",
+    "title": "Turla",
+    "original_words": 62,
+    "final_words": 62,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-209",
+    "title": "Inhibit System Recovery",
+    "original_words": 344,
+    "final_words": 191,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-210",
+    "title": "Service Stop",
+    "original_words": 170,
+    "final_words": 170,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-211",
+    "title": "Black Basta",
+    "original_words": 120,
+    "final_words": 120,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-212",
+    "title": "Compromise Software Supply Chain",
+    "original_words": 85,
+    "final_words": 85,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-213",
+    "title": "Code Signing",
+    "original_words": 116,
+    "final_words": 116,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-214",
+    "title": "SUNSPOT",
+    "original_words": 26,
+    "final_words": 26,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-215",
+    "title": "SUNBURST",
+    "original_words": 25,
+    "final_words": 25,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-216",
+    "title": "IronNetInjector",
+    "original_words": 27,
+    "final_words": 27,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-217",
+    "title": "Antivirus/Antimalware",
+    "original_words": 422,
+    "final_words": 221,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-218",
+    "title": "Audit",
+    "original_words": 286,
+    "final_words": 286,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-219",
+    "title": "Application Isolation and Sandboxing",
+    "original_words": 250,
+    "final_words": 250,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-220",
+    "title": "Exploit Protection",
+    "original_words": 247,
+    "final_words": 247,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-221",
+    "title": "CVE-2023-34362",
+    "original_words": 136,
+    "final_words": 136,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-222",
+    "title": "CVE-2023-46805",
+    "original_words": 43,
+    "final_words": 43,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-223",
+    "title": "CVE-2024-21887",
+    "original_words": 49,
+    "final_words": 49,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-224",
+    "title": "CVE-2023-3519",
+    "original_words": 18,
+    "final_words": 18,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-225",
+    "title": "CVE-2023-27997",
+    "original_words": 77,
+    "final_words": 77,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-226",
+    "title": "CVE-2024-21762",
+    "original_words": 92,
+    "final_words": 92,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-227",
+    "title": "CVE-2023-20198",
+    "original_words": 158,
+    "final_words": 158,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-228",
+    "title": "CVE-2023-20273",
+    "original_words": 80,
+    "final_words": 80,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-229",
+    "title": "CVE-2024-3403",
+    "original_words": 105,
+    "final_words": 105,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-230",
+    "title": "CVE-2024-3094",
+    "original_words": 92,
+    "final_words": 92,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-231",
+    "title": "Scattered Spider",
+    "original_words": 1482,
+    "final_words": 269,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-232",
+    "title": "#StopRansomware: LockBit 3.0",
+    "original_words": 209,
+    "final_words": 209,
+    "method": "cleaned_original",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-233",
+    "title": "#StopRansomware: Black Basta",
+    "original_words": 465,
+    "final_words": 237,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-234",
+    "title": "#StopRansomware: Play Ransomware",
+    "original_words": 449,
+    "final_words": 226,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-235",
+    "title": "#StopRansomware: Akira Ransomware",
+    "original_words": 1538,
+    "final_words": 248,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-236",
+    "title": "#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability",
+    "original_words": 1580,
+    "final_words": 258,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-237",
+    "title": "Threat Actors Exploit Multiple Vulnerabilities in Ivanti Connect Secure and Policy Secure Gateways",
+    "original_words": 1922,
+    "final_words": 243,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-238",
+    "title": "North Korea Cyber Group Conducts Global Espionage Campaign to Advance Regime’s Military and Nuclear Programs",
+    "original_words": 873,
+    "final_words": 292,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-239",
+    "title": "North Korean Advanced Persistent Threat Focus: Kimsuky",
+    "original_words": 385,
+    "final_words": 231,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-240",
+    "title": "Advanced Persistent Threat Compromise of Government Agencies, Critical Infrastructure, and Private Sector Organizations",
+    "original_words": 3598,
+    "final_words": 266,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-241",
+    "title": "DEV-0537 criminal actor targeting organizations for data exfiltration and destruction",
+    "original_words": 4416,
+    "final_words": 287,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-242",
+    "title": "Octo Tempest crosses boundaries to facilitate extortion, encryption, and destruction",
+    "original_words": 4081,
+    "final_words": 264,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-243",
+    "title": "Ransomware as a service: Understanding the cybercrime gig economy and how to protect yourself",
+    "original_words": 9101,
+    "final_words": 225,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-244",
+    "title": "Configure Microsoft Entra for Zero Trust: Protect identities and secrets",
+    "original_words": 7585,
+    "final_words": 256,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-245",
+    "title": "Phishing-resistant MFA (Secure Future Initiative)",
+    "original_words": 531,
+    "final_words": 253,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-246",
+    "title": "3CX Software Supply Chain Compromise Initiated by a Prior Software Supply Chain Compromise; Suspected North Korean Actor Responsible",
+    "original_words": 1456,
+    "final_words": 267,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-247",
+    "title": "Highly Evasive Attacker Leverages SolarWinds Supply Chain to Compromise Multiple Global Victims With SUNBURST Backdoor",
+    "original_words": 3281,
+    "final_words": 217,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-248",
+    "title": "SUNBURST Additional Technical Details",
+    "original_words": 3452,
+    "final_words": 280,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-249",
+    "title": "Understanding Ransomware Threat Actors: LockBit",
+    "original_words": 5619,
+    "final_words": 261,
+    "method": "llm_summary",
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-250",
+    "title": "Phishing actors exploit complex routing and misconfigurations to spoof domains",
+    "original_words": 3100,
+    "final_words": 249,
+    "method": "llm_summary",
+    "review_status": "pending"
+  }
+]

@@ -1,0 +1,1653 @@
+[
+  {
+    "id": "Q201",
+    "category": "single_hop",
+    "question": "Since when has Scattered Spider been active?",
+    "ground_truth": "At least 2022.",
+    "relevant_report_ids": [
+      "CTI-201"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "At least 2022"
+    ]
+  },
+  {
+    "id": "Q202",
+    "category": "single_hop",
+    "question": "Since when has LAPSUS$ been active?",
+    "ground_truth": "At least mid-2021.",
+    "relevant_report_ids": [
+      "CTI-202"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "At least mid-2021"
+    ]
+  },
+  {
+    "id": "Q203",
+    "category": "single_hop",
+    "question": "What phenomenon describes repeated MFA notifications wearing down users?",
+    "ground_truth": "MFA fatigue.",
+    "relevant_report_ids": [
+      "CTI-203"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "MFA fatigue"
+    ]
+  },
+  {
+    "id": "Q204",
+    "category": "single_hop",
+    "question": "What is the purpose of adding roles to an adversary-controlled cloud account?",
+    "ground_truth": "Maintaining persistent access.",
+    "relevant_report_ids": [
+      "CTI-204"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Maintaining persistent access"
+    ]
+  },
+  {
+    "id": "Q205",
+    "category": "single_hop",
+    "question": "What information does Cloud Account discovery seek?",
+    "ground_truth": "A listing of cloud accounts.",
+    "relevant_report_ids": [
+      "CTI-205"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "A listing of cloud accounts"
+    ]
+  },
+  {
+    "id": "Q206",
+    "category": "single_hop",
+    "question": "To which intelligence organization is Lazarus Group attributed?",
+    "ground_truth": "Reconnaissance General Bureau (RGB).",
+    "relevant_report_ids": [
+      "CTI-206"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Reconnaissance General Bureau (RGB)"
+    ]
+  },
+  {
+    "id": "Q207",
+    "category": "single_hop",
+    "question": "What policy-related intelligence does Kimsuky collect?",
+    "ground_truth": "Foreign policy. national security. nuclear policy. sanctions.",
+    "relevant_report_ids": [
+      "CTI-207"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Foreign policy",
+      "national security",
+      "nuclear policy",
+      "sanctions"
+    ]
+  },
+  {
+    "id": "Q208",
+    "category": "single_hop",
+    "question": "To which intelligence service has Turla been attributed?",
+    "ground_truth": "Russia's Federal Security Service (FSB).",
+    "relevant_report_ids": [
+      "CTI-208"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Russia's Federal Security Service (FSB)"
+    ]
+  },
+  {
+    "id": "Q209",
+    "category": "single_hop",
+    "question": "What is the objective of inhibiting system recovery?",
+    "ground_truth": "Preventing restoration of corrupted systems.",
+    "relevant_report_ids": [
+      "CTI-209"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Preventing restoration of corrupted systems"
+    ]
+  },
+  {
+    "id": "Q210",
+    "category": "single_hop",
+    "question": "What is the primary effect of Service Stop?",
+    "ground_truth": "Making services unavailable to legitimate users.",
+    "relevant_report_ids": [
+      "CTI-210"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Making services unavailable to legitimate users"
+    ]
+  },
+  {
+    "id": "Q211",
+    "category": "single_hop",
+    "question": "In which language is Black Basta written?",
+    "ground_truth": "C++.",
+    "relevant_report_ids": [
+      "CTI-211"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "C++"
+    ]
+  },
+  {
+    "id": "Q212",
+    "category": "single_hop",
+    "question": "When does software supply chain compromise manipulate software?",
+    "ground_truth": "Before receipt by the final consumer.",
+    "relevant_report_ids": [
+      "CTI-212"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Before receipt by the final consumer"
+    ]
+  },
+  {
+    "id": "Q213",
+    "category": "single_hop",
+    "question": "What assurances does code signing provide?",
+    "ground_truth": "Developer authenticity. binary integrity.",
+    "relevant_report_ids": [
+      "CTI-213"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Developer authenticity",
+      "binary integrity"
+    ]
+  },
+  {
+    "id": "Q214",
+    "category": "single_hop",
+    "question": "Which backdoor did SUNSPOT inject?",
+    "ground_truth": "SUNBURST.",
+    "relevant_report_ids": [
+      "CTI-214"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNBURST"
+    ]
+  },
+  {
+    "id": "Q215",
+    "category": "single_hop",
+    "question": "What type of component is SUNBURST?",
+    "ground_truth": "Trojanized DLL.",
+    "relevant_report_ids": [
+      "CTI-215",
+      "CTI-248"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Trojanized DLL"
+    ]
+  },
+  {
+    "id": "Q216",
+    "category": "single_hop",
+    "question": "Which Python implementation does IronNetInjector use?",
+    "ground_truth": "IronPython.",
+    "relevant_report_ids": [
+      "CTI-216"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "IronPython"
+    ]
+  },
+  {
+    "id": "Q217",
+    "category": "single_hop",
+    "question": "Which antivirus detection method uses predefined hashes?",
+    "ground_truth": "Signature-based detection.",
+    "relevant_report_ids": [
+      "CTI-217"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Signature-based detection"
+    ]
+  },
+  {
+    "id": "Q218",
+    "category": "single_hop",
+    "question": "What is the primary purpose of auditing?",
+    "ground_truth": "Detect anomalies. identify threats or weaknesses.",
+    "relevant_report_ids": [
+      "CTI-218"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Detect anomalies",
+      "identify threats or weaknesses"
+    ]
+  },
+  {
+    "id": "Q219",
+    "category": "single_hop",
+    "question": "What is the goal of application isolation?",
+    "ground_truth": "Contain threats and minimize impact.",
+    "relevant_report_ids": [
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Contain threats and minimize impact"
+    ]
+  },
+  {
+    "id": "Q220",
+    "category": "single_hop",
+    "question": "What does ASLR stand for?",
+    "ground_truth": "Address Space Layout Randomization.",
+    "relevant_report_ids": [
+      "CTI-220"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Address Space Layout Randomization"
+    ]
+  },
+  {
+    "id": "Q221",
+    "category": "single_hop",
+    "question": "What vulnerability type is CVE-2023-34362?",
+    "ground_truth": "SQL injection.",
+    "relevant_report_ids": [
+      "CTI-221",
+      "CTI-236"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SQL injection"
+    ]
+  },
+  {
+    "id": "Q222",
+    "category": "single_hop",
+    "question": "What is the CVSS 3.1 base score of CVE-2023-46805?",
+    "ground_truth": "8.2.",
+    "relevant_report_ids": [
+      "CTI-222"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "8.2"
+    ]
+  },
+  {
+    "id": "Q223",
+    "category": "single_hop",
+    "question": "What is the severity of CVE-2024-21887?",
+    "ground_truth": "Critical.",
+    "relevant_report_ids": [
+      "CTI-223"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Critical"
+    ]
+  },
+  {
+    "id": "Q224",
+    "category": "single_hop",
+    "question": "What CWE identifier is associated with CVE-2023-3519?",
+    "ground_truth": "CWE-94.",
+    "relevant_report_ids": [
+      "CTI-224"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "CWE-94"
+    ]
+  },
+  {
+    "id": "Q225",
+    "category": "single_hop",
+    "question": "What vulnerability type is CVE-2023-27997?",
+    "ground_truth": "Heap-based buffer overflow.",
+    "relevant_report_ids": [
+      "CTI-225"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Heap-based buffer overflow"
+    ]
+  },
+  {
+    "id": "Q226",
+    "category": "multi_hop",
+    "question": "Which intelligence service is associated with the group using IronNetInjector?",
+    "ground_truth": "IronNetInjector is used by Turla. Turla has been attributed to Russia's FSB.",
+    "relevant_report_ids": [
+      "CTI-208",
+      "CTI-216"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "IronNetInjector is used by Turla",
+      "Turla has been attributed to Russia's FSB"
+    ]
+  },
+  {
+    "id": "Q227",
+    "category": "multi_hop",
+    "question": "What type of software component is the backdoor injected by SUNSPOT?",
+    "ground_truth": "SUNSPOT injected SUNBURST. SUNBURST is a trojanized DLL.",
+    "relevant_report_ids": [
+      "CTI-214",
+      "CTI-215"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNSPOT injected SUNBURST",
+      "SUNBURST is a trojanized DLL"
+    ]
+  },
+  {
+    "id": "Q228",
+    "category": "multi_hop",
+    "question": "Which intelligence service is attributed to the group using SUNSPOT in the SolarWinds campaign?",
+    "ground_truth": "SUNSPOT was used by APT29. the SolarWinds campaign is attributed to Russia's SVR.",
+    "relevant_report_ids": [
+      "CTI-214",
+      "CTI-240",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNSPOT was used by APT29",
+      "the SolarWinds campaign is attributed to Russia's SVR"
+    ]
+  },
+  {
+    "id": "Q229",
+    "category": "multi_hop",
+    "question": "Which supply chain technique describes compromised SolarWinds updates?",
+    "ground_truth": "SolarWinds updates were compromised. Compromise Software Supply Chain (T1195.002).",
+    "relevant_report_ids": [
+      "CTI-212",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SolarWinds updates were compromised",
+      "Compromise Software Supply Chain (T1195.002)"
+    ]
+  },
+  {
+    "id": "Q230",
+    "category": "multi_hop",
+    "question": "Why does a valid signature not guarantee safety in the SolarWinds case?",
+    "ground_truth": "SolarWinds updates contained malicious code. adversaries can produce valid signatures.",
+    "relevant_report_ids": [
+      "CTI-213",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SolarWinds updates contained malicious code",
+      "adversaries can produce valid signatures"
+    ]
+  },
+  {
+    "id": "Q231",
+    "category": "multi_hop",
+    "question": "Which phenomenon can result from repeated MFA prompts used by DEV-0537?",
+    "ground_truth": "DEV-0537 used repeated MFA prompts. MFA fatigue.",
+    "relevant_report_ids": [
+      "CTI-203",
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "DEV-0537 used repeated MFA prompts",
+      "MFA fatigue"
+    ]
+  },
+  {
+    "id": "Q232",
+    "category": "multi_hop",
+    "question": "Which persistence technique corresponds to adding global administrator roles?",
+    "ground_truth": "Additional Cloud Roles (T1098.003). persistent cloud access.",
+    "relevant_report_ids": [
+      "CTI-204",
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Additional Cloud Roles (T1098.003)",
+      "persistent cloud access"
+    ]
+  },
+  {
+    "id": "Q233",
+    "category": "multi_hop",
+    "question": "Which discovery technique concerns accounts in cloud environments targeted by Scattered Spider?",
+    "ground_truth": "Scattered Spider targeted cloud environments. Cloud Account discovery (T1087.004).",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-205"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Scattered Spider targeted cloud environments",
+      "Cloud Account discovery (T1087.004)"
+    ]
+  },
+  {
+    "id": "Q234",
+    "category": "multi_hop",
+    "question": "What business model did Octo Tempest join and how does it operate?",
+    "ground_truth": "Octo Tempest joined ALPHV/BlackCat RaaS. operators provide tools and access to affiliates.",
+    "relevant_report_ids": [
+      "CTI-242",
+      "CTI-243"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Octo Tempest joined ALPHV/BlackCat RaaS",
+      "operators provide tools and access to affiliates"
+    ]
+  },
+  {
+    "id": "Q235",
+    "category": "multi_hop",
+    "question": "Which impact technique describes interference with recovery options in ransomware incidents?",
+    "ground_truth": "Inhibit System Recovery (T1490). prevents restoration.",
+    "relevant_report_ids": [
+      "CTI-209",
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Inhibit System Recovery (T1490)",
+      "prevents restoration"
+    ]
+  },
+  {
+    "id": "Q236",
+    "category": "multi_hop",
+    "question": "Which detection approach could identify abnormal ransomware behavior without known signatures?",
+    "ground_truth": "Behavioral detection. identifies suspicious activity.",
+    "relevant_report_ids": [
+      "CTI-211",
+      "CTI-217"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Behavioral detection",
+      "identifies suspicious activity"
+    ]
+  },
+  {
+    "id": "Q237",
+    "category": "multi_hop",
+    "question": "Which authentication approach addresses repeated MFA request fatigue?",
+    "ground_truth": "Phishing-resistant MFA. reduces reliance on push approvals.",
+    "relevant_report_ids": [
+      "CTI-203",
+      "CTI-245"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Phishing-resistant MFA",
+      "reduces reliance on push approvals"
+    ]
+  },
+  {
+    "id": "Q238",
+    "category": "multi_hop",
+    "question": "Which identity management capability can reduce excessive cloud administrator privileges?",
+    "ground_truth": "Privileged Identity Management (PIM). just-in-time privileged access.",
+    "relevant_report_ids": [
+      "CTI-204",
+      "CTI-244"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Privileged Identity Management (PIM)",
+      "just-in-time privileged access"
+    ]
+  },
+  {
+    "id": "Q239",
+    "category": "multi_hop",
+    "question": "Which help-desk impersonating group overlaps with research on Octo Tempest?",
+    "ground_truth": "Scattered Spider. activities overlap with Octo Tempest research.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-242"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Scattered Spider",
+      "activities overlap with Octo Tempest research"
+    ]
+  },
+  {
+    "id": "Q240",
+    "category": "multi_hop",
+    "question": "What model explains variation in LockBit affiliate techniques?",
+    "ground_truth": "Decentralized RaaS affiliate model. affiliates operate independently.",
+    "relevant_report_ids": [
+      "CTI-243",
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Decentralized RaaS affiliate model",
+      "affiliates operate independently"
+    ]
+  },
+  {
+    "id": "Q241",
+    "category": "multi_hop",
+    "question": "Which auditing approach addresses excessive cloud roles?",
+    "ground_truth": "Permission auditing. identifies excessive privileges.",
+    "relevant_report_ids": [
+      "CTI-204",
+      "CTI-218"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Permission auditing",
+      "identifies excessive privileges"
+    ]
+  },
+  {
+    "id": "Q242",
+    "category": "multi_hop",
+    "question": "Which auditing category addresses unpatched software risks in ransomware campaigns?",
+    "ground_truth": "Software auditing. identifies outdated software.",
+    "relevant_report_ids": [
+      "CTI-218",
+      "CTI-243"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Software auditing",
+      "identifies outdated software"
+    ]
+  },
+  {
+    "id": "Q243",
+    "category": "multi_hop",
+    "question": "Which mitigation isolates suspicious email attachments before delivery?",
+    "ground_truth": "Email attachment sandboxing. isolates suspicious content.",
+    "relevant_report_ids": [
+      "CTI-219",
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Email attachment sandboxing",
+      "isolates suspicious content"
+    ]
+  },
+  {
+    "id": "Q244",
+    "category": "multi_hop",
+    "question": "Which authentication methods address phishing-related MFA bypass?",
+    "ground_truth": "Phishing-resistant MFA. FIDO2 or Windows Hello for Business.",
+    "relevant_report_ids": [
+      "CTI-245",
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Phishing-resistant MFA",
+      "FIDO2 or Windows Hello for Business"
+    ]
+  },
+  {
+    "id": "Q245",
+    "category": "multi_hop",
+    "question": "Why can attribution of North Korean cyber operations be difficult?",
+    "ground_truth": "Overlapping operations. shared resources and umbrella attribution.",
+    "relevant_report_ids": [
+      "CTI-206",
+      "CTI-207"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Overlapping operations",
+      "shared resources and umbrella attribution"
+    ]
+  },
+  {
+    "id": "Q246",
+    "category": "multi_hop",
+    "question": "Which control limits the impact of malicious code delivered through compromised software?",
+    "ground_truth": "Application isolation and sandboxing. limits impact.",
+    "relevant_report_ids": [
+      "CTI-212",
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Application isolation and sandboxing",
+      "limits impact"
+    ]
+  },
+  {
+    "id": "Q247",
+    "category": "multi_hop",
+    "question": "Which supply chain technique describes the X_TRADER and 3CX compromise?",
+    "ground_truth": "Compromise Software Supply Chain (T1195.002). compromised software distribution.",
+    "relevant_report_ids": [
+      "CTI-212",
+      "CTI-246"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Compromise Software Supply Chain (T1195.002)",
+      "compromised software distribution"
+    ]
+  },
+  {
+    "id": "Q248",
+    "category": "multi_hop",
+    "question": "How can virtual patching address unpatched software risks in ransomware campaigns?",
+    "ground_truth": "Mitigates exploitation risks until official patches are applied.",
+    "relevant_report_ids": [
+      "CTI-220",
+      "CTI-243"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Mitigates exploitation risks until official patches are applied"
+    ]
+  },
+  {
+    "id": "Q249",
+    "category": "multi_hop",
+    "question": "Which security management capability supports centralized antivirus policy and updates?",
+    "ground_truth": "Centralized endpoint security management. automated updates.",
+    "relevant_report_ids": [
+      "CTI-217",
+      "CTI-243"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Centralized endpoint security management",
+      "automated updates"
+    ]
+  },
+  {
+    "id": "Q250",
+    "category": "multi_hop",
+    "question": "Why does interference with recovery increase ransomware impact?",
+    "ground_truth": "Ransomware encrypts data. inhibiting recovery prevents restoration.",
+    "relevant_report_ids": [
+      "CTI-209",
+      "CTI-211"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Ransomware encrypts data",
+      "inhibiting recovery prevents restoration"
+    ]
+  },
+  {
+    "id": "Q251",
+    "category": "comparative",
+    "question": "Which group has an earlier documented activity date, Scattered Spider or LAPSUS$?",
+    "ground_truth": "LAPSUS$: at least mid-2021. Scattered Spider: at least 2022.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-202"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "LAPSUS$: at least mid-2021",
+      "Scattered Spider: at least 2022"
+    ]
+  },
+  {
+    "id": "Q252",
+    "category": "comparative",
+    "question": "How do Scattered Spider and LAPSUS$ differ in ransomware use?",
+    "ground_truth": "Scattered Spider has used ransomware. LAPSUS$ has conducted destructive attacks without ransomware.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-202",
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Scattered Spider has used ransomware",
+      "LAPSUS$ has conducted destructive attacks without ransomware"
+    ]
+  },
+  {
+    "id": "Q253",
+    "category": "comparative",
+    "question": "How do Lazarus Group and Turla differ in intelligence service attribution?",
+    "ground_truth": "Lazarus: RGB. Turla: FSB.",
+    "relevant_report_ids": [
+      "CTI-206",
+      "CTI-208"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Lazarus: RGB",
+      "Turla: FSB"
+    ]
+  },
+  {
+    "id": "Q254",
+    "category": "comparative",
+    "question": "Which group has an earlier documented activity date, Lazarus or Kimsuky?",
+    "ground_truth": "Lazarus: at least 2009. Kimsuky: at least 2012.",
+    "relevant_report_ids": [
+      "CTI-206",
+      "CTI-207",
+      "CTI-239"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Lazarus: at least 2009",
+      "Kimsuky: at least 2012"
+    ]
+  },
+  {
+    "id": "Q255",
+    "category": "comparative",
+    "question": "How do Kimsuky and Turla differ in collection focus?",
+    "ground_truth": "Kimsuky: Korean Peninsula policy and nuclear issues. Turla: international institutions and industries.",
+    "relevant_report_ids": [
+      "CTI-207",
+      "CTI-208"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Kimsuky: Korean Peninsula policy and nuclear issues",
+      "Turla: international institutions and industries"
+    ]
+  },
+  {
+    "id": "Q256",
+    "category": "comparative",
+    "question": "How do MFA Request Generation and Additional Cloud Roles differ?",
+    "ground_truth": "MFA Request Generation seeks authentication bypass. Additional Cloud Roles supports persistence.",
+    "relevant_report_ids": [
+      "CTI-203",
+      "CTI-204"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "MFA Request Generation seeks authentication bypass",
+      "Additional Cloud Roles supports persistence"
+    ]
+  },
+  {
+    "id": "Q257",
+    "category": "comparative",
+    "question": "How do Additional Cloud Roles and Cloud Account discovery differ?",
+    "ground_truth": "Additional Cloud Roles modifies permissions. Cloud Account discovery identifies accounts.",
+    "relevant_report_ids": [
+      "CTI-204",
+      "CTI-205"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Additional Cloud Roles modifies permissions",
+      "Cloud Account discovery identifies accounts"
+    ]
+  },
+  {
+    "id": "Q258",
+    "category": "comparative",
+    "question": "How do Inhibit System Recovery and Service Stop differ?",
+    "ground_truth": "Inhibit System Recovery prevents restoration. Service Stop makes services unavailable.",
+    "relevant_report_ids": [
+      "CTI-209",
+      "CTI-210"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Inhibit System Recovery prevents restoration",
+      "Service Stop makes services unavailable"
+    ]
+  },
+  {
+    "id": "Q259",
+    "category": "comparative",
+    "question": "How do SUNSPOT and SUNBURST differ?",
+    "ground_truth": "SUNSPOT injects the backdoor. SUNBURST is the backdoor.",
+    "relevant_report_ids": [
+      "CTI-214",
+      "CTI-215"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNSPOT injects the backdoor",
+      "SUNBURST is the backdoor"
+    ]
+  },
+  {
+    "id": "Q260",
+    "category": "comparative",
+    "question": "How do software supply chain compromise and code signing differ?",
+    "ground_truth": "Supply chain compromise manipulates software before delivery. code signing provides authenticity and integrity.",
+    "relevant_report_ids": [
+      "CTI-212",
+      "CTI-213"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Supply chain compromise manipulates software before delivery",
+      "code signing provides authenticity and integrity"
+    ]
+  },
+  {
+    "id": "Q261",
+    "category": "comparative",
+    "question": "How do signature-based and behavioral antivirus detection differ?",
+    "ground_truth": "Signature-based uses known patterns. behavioral identifies suspicious activities.",
+    "relevant_report_ids": [
+      "CTI-217"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Signature-based uses known patterns",
+      "behavioral identifies suspicious activities"
+    ]
+  },
+  {
+    "id": "Q262",
+    "category": "comparative",
+    "question": "How do antivirus and auditing differ?",
+    "ground_truth": "Antivirus detects and prevents malware. auditing identifies weaknesses and anomalies.",
+    "relevant_report_ids": [
+      "CTI-217",
+      "CTI-218"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Antivirus detects and prevents malware",
+      "auditing identifies weaknesses and anomalies"
+    ]
+  },
+  {
+    "id": "Q263",
+    "category": "comparative",
+    "question": "How do sandboxing and antivirus differ?",
+    "ground_truth": "Sandboxing isolates applications. antivirus detects and prevents malware.",
+    "relevant_report_ids": [
+      "CTI-217",
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Sandboxing isolates applications",
+      "antivirus detects and prevents malware"
+    ]
+  },
+  {
+    "id": "Q264",
+    "category": "comparative",
+    "question": "How do auditing and application isolation differ?",
+    "ground_truth": "Auditing identifies weaknesses. isolation contains threats.",
+    "relevant_report_ids": [
+      "CTI-218",
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Auditing identifies weaknesses",
+      "isolation contains threats"
+    ]
+  },
+  {
+    "id": "Q265",
+    "category": "comparative",
+    "question": "How do Scattered Spider and Kimsuky differ in motivation?",
+    "ground_truth": "Scattered Spider: financial gain. Kimsuky: intelligence collection.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-207",
+      "CTI-239"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Scattered Spider: financial gain",
+      "Kimsuky: intelligence collection"
+    ]
+  },
+  {
+    "id": "Q266",
+    "category": "comparative",
+    "question": "How do Scattered Spider and Turla differ in initial access approaches?",
+    "ground_truth": "Scattered Spider: social engineering and help-desk impersonation. Turla: watering-hole and spearphishing campaigns.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-208"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Scattered Spider: social engineering and help-desk impersonation",
+      "Turla: watering-hole and spearphishing campaigns"
+    ]
+  },
+  {
+    "id": "Q267",
+    "category": "comparative",
+    "question": "How do LAPSUS$ and LockBit differ in extortion?",
+    "ground_truth": "LAPSUS$ conducts extortion without ransomware. LockBit uses ransomware and double extortion.",
+    "relevant_report_ids": [
+      "CTI-202",
+      "CTI-241",
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "LAPSUS$ conducts extortion without ransomware",
+      "LockBit uses ransomware and double extortion"
+    ]
+  },
+  {
+    "id": "Q268",
+    "category": "comparative",
+    "question": "How do LockBit and Scattered Spider differ organizationally?",
+    "ground_truth": "LockBit: decentralized affiliates. Scattered Spider: cybercriminal group.",
+    "relevant_report_ids": [
+      "CTI-201",
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "LockBit: decentralized affiliates",
+      "Scattered Spider: cybercriminal group"
+    ]
+  },
+  {
+    "id": "Q269",
+    "category": "comparative",
+    "question": "Which software products were compromised in 3CX versus SolarWinds?",
+    "ground_truth": "3CX Desktop App and X_TRADER. SolarWinds Orion.",
+    "relevant_report_ids": [
+      "CTI-246",
+      "CTI-247",
+      "CTI-240"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "3CX Desktop App and X_TRADER",
+      "SolarWinds Orion"
+    ]
+  },
+  {
+    "id": "Q270",
+    "category": "comparative",
+    "question": "How do reported actor attributions of 3CX and SolarWinds differ?",
+    "ground_truth": "3CX: UNC4736 with moderate-confidence North Korean linkage. SolarWinds: APT29 formerly UNC2452.",
+    "relevant_report_ids": [
+      "CTI-246",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "3CX: UNC4736 with moderate-confidence North Korean linkage",
+      "SolarWinds: APT29 formerly UNC2452"
+    ]
+  },
+  {
+    "id": "Q271",
+    "category": "comparative",
+    "question": "How do SUNBURST and TEARDROP differ?",
+    "ground_truth": "SUNBURST: backdoor. TEARDROP: memory-only dropper.",
+    "relevant_report_ids": [
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNBURST: backdoor",
+      "TEARDROP: memory-only dropper"
+    ]
+  },
+  {
+    "id": "Q272",
+    "category": "comparative",
+    "question": "How do SUNBURST and ICONICSTEALER differ?",
+    "ground_truth": "SUNBURST: backdoor. ICONICSTEALER: browser dataminer.",
+    "relevant_report_ids": [
+      "CTI-246",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "SUNBURST: backdoor",
+      "ICONICSTEALER: browser dataminer"
+    ]
+  },
+  {
+    "id": "Q273",
+    "category": "comparative",
+    "question": "How do the affected software ecosystems in 3CX and SolarWinds differ?",
+    "ground_truth": "3CX: desktop communication software. SolarWinds: Orion business software updates.",
+    "relevant_report_ids": [
+      "CTI-246",
+      "CTI-247"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "3CX: desktop communication software",
+      "SolarWinds: Orion business software updates"
+    ]
+  },
+  {
+    "id": "Q274",
+    "category": "comparative",
+    "question": "How do ransomware double extortion and phishing financial fraud differ?",
+    "ground_truth": "Double extortion: encryption and disclosure threats. phishing fraud: deceptive communications for credentials or financial gain.",
+    "relevant_report_ids": [
+      "CTI-249",
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Double extortion: encryption and disclosure threats",
+      "phishing fraud: deceptive communications for credentials or financial gain"
+    ]
+  },
+  {
+    "id": "Q275",
+    "category": "comparative",
+    "question": "How do phishing-resistant MFA and email spoof protection differ?",
+    "ground_truth": "MFA protects authentication. spoof protection reduces deceptive email delivery.",
+    "relevant_report_ids": [
+      "CTI-245",
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "MFA protects authentication",
+      "spoof protection reduces deceptive email delivery"
+    ]
+  },
+  {
+    "id": "Q276",
+    "category": "mitigation",
+    "question": "How should organizations keep antivirus protection current?",
+    "ground_truth": "Deploy across devices. automated updates.",
+    "relevant_report_ids": [
+      "CTI-217"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Deploy across devices",
+      "automated updates"
+    ]
+  },
+  {
+    "id": "Q277",
+    "category": "mitigation",
+    "question": "How can organizations identify excessive user permissions?",
+    "ground_truth": "Permission audits. access reviews.",
+    "relevant_report_ids": [
+      "CTI-218"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Permission audits",
+      "access reviews"
+    ]
+  },
+  {
+    "id": "Q278",
+    "category": "mitigation",
+    "question": "What measures identify outdated software?",
+    "ground_truth": "Software inventory. vulnerability scanning.",
+    "relevant_report_ids": [
+      "CTI-218"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Software inventory",
+      "vulnerability scanning"
+    ]
+  },
+  {
+    "id": "Q279",
+    "category": "mitigation",
+    "question": "How can malicious email attachments be isolated before delivery?",
+    "ground_truth": "Attachment sandboxing.",
+    "relevant_report_ids": [
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Attachment sandboxing"
+    ]
+  },
+  {
+    "id": "Q280",
+    "category": "mitigation",
+    "question": "How can high-risk applications be isolated from host systems?",
+    "ground_truth": "Application virtualization.",
+    "relevant_report_ids": [
+      "CTI-219"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Application virtualization"
+    ]
+  },
+  {
+    "id": "Q281",
+    "category": "mitigation",
+    "question": "What temporary protection mitigates vulnerabilities before patches?",
+    "ground_truth": "Virtual patching.",
+    "relevant_report_ids": [
+      "CTI-220"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Virtual patching"
+    ]
+  },
+  {
+    "id": "Q282",
+    "category": "mitigation",
+    "question": "Which exploit protection mechanisms are recommended for hardening?",
+    "ground_truth": "DEP. ASLR. CFG.",
+    "relevant_report_ids": [
+      "CTI-220"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "DEP",
+      "ASLR",
+      "CFG"
+    ]
+  },
+  {
+    "id": "Q283",
+    "category": "mitigation",
+    "question": "Which phishing-resistant MFA technologies are recommended against Scattered Spider?",
+    "ground_truth": "FIDO/WebAuthn or PKI-based MFA.",
+    "relevant_report_ids": [
+      "CTI-231"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "FIDO/WebAuthn or PKI-based MFA"
+    ]
+  },
+  {
+    "id": "Q284",
+    "category": "mitigation",
+    "question": "What application control can block unauthorized remote access tools?",
+    "ground_truth": "Application allowlisting.",
+    "relevant_report_ids": [
+      "CTI-231"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Application allowlisting"
+    ]
+  },
+  {
+    "id": "Q285",
+    "category": "mitigation",
+    "question": "What minimum password length is recommended in the Scattered Spider advisory?",
+    "ground_truth": "15 characters.",
+    "relevant_report_ids": [
+      "CTI-231"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "15 characters"
+    ]
+  },
+  {
+    "id": "Q286",
+    "category": "mitigation",
+    "question": "How should backups be maintained against Scattered Spider?",
+    "ground_truth": "Encrypted. immutable. offline. separate storage. regular testing.",
+    "relevant_report_ids": [
+      "CTI-231"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Encrypted",
+      "immutable",
+      "offline",
+      "separate storage",
+      "regular testing"
+    ]
+  },
+  {
+    "id": "Q287",
+    "category": "mitigation",
+    "question": "What network measure restricts lateral movement by Scattered Spider?",
+    "ground_truth": "Network segmentation.",
+    "relevant_report_ids": [
+      "CTI-231"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Network segmentation"
+    ]
+  },
+  {
+    "id": "Q288",
+    "category": "mitigation",
+    "question": "Which authentication methods does Microsoft recommend against DEV-0537?",
+    "ground_truth": "FIDO tokens or Microsoft Authenticator number matching.",
+    "relevant_report_ids": [
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "FIDO tokens or Microsoft Authenticator number matching"
+    ]
+  },
+  {
+    "id": "Q289",
+    "category": "mitigation",
+    "question": "How should emergency break-glass accounts be secured against DEV-0537?",
+    "ground_truth": "Secure them offline.",
+    "relevant_report_ids": [
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Secure them offline"
+    ]
+  },
+  {
+    "id": "Q290",
+    "category": "mitigation",
+    "question": "Which communication practice is recommended during DEV-0537 incident response?",
+    "ground_truth": "Out-of-band operational security protocols.",
+    "relevant_report_ids": [
+      "CTI-241"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Out-of-band operational security protocols"
+    ]
+  },
+  {
+    "id": "Q291",
+    "category": "mitigation",
+    "question": "How can Entra organizations implement just-in-time privileged access?",
+    "ground_truth": "Privileged Identity Management (PIM).",
+    "relevant_report_ids": [
+      "CTI-244"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Privileged Identity Management (PIM)"
+    ]
+  },
+  {
+    "id": "Q292",
+    "category": "mitigation",
+    "question": "What smart lockout threshold and duration are recommended?",
+    "ground_truth": "Threshold 10 or less. duration at least 60 seconds.",
+    "relevant_report_ids": [
+      "CTI-244"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Threshold 10 or less",
+      "duration at least 60 seconds"
+    ]
+  },
+  {
+    "id": "Q293",
+    "category": "mitigation",
+    "question": "Which solution manages local administrator passwords?",
+    "ground_truth": "Windows LAPS.",
+    "relevant_report_ids": [
+      "CTI-244"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Windows LAPS"
+    ]
+  },
+  {
+    "id": "Q294",
+    "category": "mitigation",
+    "question": "Which mechanism supports secure onboarding for phishing-resistant MFA?",
+    "ground_truth": "Temporary Access Pass (TAP).",
+    "relevant_report_ids": [
+      "CTI-245"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Temporary Access Pass (TAP)"
+    ]
+  },
+  {
+    "id": "Q295",
+    "category": "mitigation",
+    "question": "Which backup strategy is recommended against LockBit?",
+    "ground_truth": "3-2-1 backup strategy. offline and encrypted backups.",
+    "relevant_report_ids": [
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "3-2-1 backup strategy",
+      "offline and encrypted backups"
+    ]
+  },
+  {
+    "id": "Q296",
+    "category": "mitigation",
+    "question": "What patching timeframe is recommended for public-facing applications in the LockBit advisory?",
+    "ground_truth": "24 to 48 hours.",
+    "relevant_report_ids": [
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "24 to 48 hours"
+    ]
+  },
+  {
+    "id": "Q297",
+    "category": "mitigation",
+    "question": "How should organizations validate controls against LockBit?",
+    "ground_truth": "Test controls against mapped MITRE ATT&CK techniques.",
+    "relevant_report_ids": [
+      "CTI-249"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Test controls against mapped MITRE ATT&CK techniques"
+    ]
+  },
+  {
+    "id": "Q298",
+    "category": "mitigation",
+    "question": "Which email authentication policies are recommended against the described spoofing campaigns?",
+    "ground_truth": "DMARC reject. SPF hard fail.",
+    "relevant_report_ids": [
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "DMARC reject",
+      "SPF hard fail"
+    ]
+  },
+  {
+    "id": "Q299",
+    "category": "mitigation",
+    "question": "Which Defender for Office 365 features are recommended against the described phishing campaigns?",
+    "ground_truth": "Safe Links. Zero-hour auto purge (ZAP).",
+    "relevant_report_ids": [
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Safe Links",
+      "Zero-hour auto purge (ZAP)"
+    ]
+  },
+  {
+    "id": "Q300",
+    "category": "mitigation",
+    "question": "What remediation steps are recommended for compromised accounts in the described phishing campaigns?",
+    "ground_truth": "Reset credentials. review MFA devices. reverse unauthorized financial changes. remove malicious inbox rules.",
+    "relevant_report_ids": [
+      "CTI-250"
+    ],
+    "answerable": true,
+    "required_facts": [
+      "Reset credentials",
+      "review MFA devices",
+      "reverse unauthorized financial changes",
+      "remove malicious inbox rules"
+    ]
+  },
+  {
+    "id": "Q301",
+    "category": "unanswerable",
+    "question": "What is the exact number of active Scattered Spider members?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q302",
+    "category": "unanswerable",
+    "question": "What was the total revenue generated by LAPSUS$ in 2022?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q303",
+    "category": "unanswerable",
+    "question": "What percentage of MFA fatigue attacks succeeded globally in 2024?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q304",
+    "category": "unanswerable",
+    "question": "How many cloud administrator accounts were compromised worldwide through T1098.003 in 2025?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q305",
+    "category": "unanswerable",
+    "question": "What is the average execution time of Cloud Account discovery across cloud providers?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q306",
+    "category": "unanswerable",
+    "question": "What is the annual operating budget of Lazarus Group?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q307",
+    "category": "unanswerable",
+    "question": "Which specific commercial LLM version did Kimsuky use in 2023?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q308",
+    "category": "unanswerable",
+    "question": "What is the exact number of malware developers employed by Turla?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q309",
+    "category": "unanswerable",
+    "question": "What is the global success rate of Inhibit System Recovery?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q310",
+    "category": "unanswerable",
+    "question": "What is the average financial loss per incident involving Service Stop?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q311",
+    "category": "unanswerable",
+    "question": "How many developers contributed to the original Black Basta source code?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q312",
+    "category": "unanswerable",
+    "question": "What percentage of software supply chain attacks involved open-source dependencies in 2025?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q313",
+    "category": "unanswerable",
+    "question": "What is the annual global cost of replacing compromised code-signing certificates?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q314",
+    "category": "unanswerable",
+    "question": "How many lines of source code does SUNSPOT contain?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q315",
+    "category": "unanswerable",
+    "question": "What was the total development cost of SUNBURST?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q316",
+    "category": "unanswerable",
+    "question": "What was the exact development date of IronNetInjector?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q317",
+    "category": "unanswerable",
+    "question": "Which antivirus vendor achieved the highest malware detection rate in 2025?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q318",
+    "category": "unanswerable",
+    "question": "What is the average annual cost of security auditing in a medium-sized enterprise?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q319",
+    "category": "unanswerable",
+    "question": "What is the average CPU overhead of application sandboxing across enterprise environments?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q320",
+    "category": "unanswerable",
+    "question": "What percentage of zero-day attacks were prevented by exploit protection mechanisms in 2025?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q321",
+    "category": "unanswerable",
+    "question": "How many organizations in Türkiye were affected by CVE-2023-34362?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q322",
+    "category": "unanswerable",
+    "question": "What was the total financial loss caused by CVE-2023-46805 worldwide?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q323",
+    "category": "unanswerable",
+    "question": "How many organizations were compromised through CVE-2024-21887 in Germany?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q324",
+    "category": "unanswerable",
+    "question": "What was the average remediation cost per organization affected by CVE-2023-3519?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  },
+  {
+    "id": "Q325",
+    "category": "unanswerable",
+    "question": "What is the exact number of victims affected by both 3CX and SolarWinds incidents?",
+    "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+    "relevant_report_ids": [],
+    "answerable": false,
+    "required_facts": []
+  }
+]

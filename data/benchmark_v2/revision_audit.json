@@ -1,0 +1,378 @@
+{
+  "independent_human_validation": false,
+  "full_semantic_validation": false,
+  "reports": [
+    {
+      "id": "CTI-201",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 119
+    },
+    {
+      "id": "CTI-202",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 51
+    },
+    {
+      "id": "CTI-203",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 152
+    },
+    {
+      "id": "CTI-204",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 192
+    },
+    {
+      "id": "CTI-205",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 164
+    },
+    {
+      "id": "CTI-206",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 134
+    },
+    {
+      "id": "CTI-207",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 194
+    },
+    {
+      "id": "CTI-208",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 62
+    },
+    {
+      "id": "CTI-209",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "leaving it completely inoperable",
+          "after": "potentially leaving it completely inoperable"
+        }
+      ],
+      "words": 192
+    },
+    {
+      "id": "CTI-210",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 170
+    },
+    {
+      "id": "CTI-211",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 120
+    },
+    {
+      "id": "CTI-212",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 85
+    },
+    {
+      "id": "CTI-213",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 116
+    },
+    {
+      "id": "CTI-214",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 26
+    },
+    {
+      "id": "CTI-215",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 25
+    },
+    {
+      "id": "CTI-216",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 27
+    },
+    {
+      "id": "CTI-217",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 221
+    },
+    {
+      "id": "CTI-218",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 286
+    },
+    {
+      "id": "CTI-219",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 250
+    },
+    {
+      "id": "CTI-220",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 247
+    },
+    {
+      "id": "CTI-221",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 136
+    },
+    {
+      "id": "CTI-222",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 43
+    },
+    {
+      "id": "CTI-223",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 49
+    },
+    {
+      "id": "CTI-224",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 18
+    },
+    {
+      "id": "CTI-225",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 77
+    },
+    {
+      "id": "CTI-226",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 92
+    },
+    {
+      "id": "CTI-227",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 158
+    },
+    {
+      "id": "CTI-228",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 80
+    },
+    {
+      "id": "CTI-229",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 105
+    },
+    {
+      "id": "CTI-230",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 92
+    },
+    {
+      "id": "CTI-231",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 269
+    },
+    {
+      "id": "CTI-232",
+      "status": "unchanged_from_cleaned",
+      "edits": [],
+      "words": 209
+    },
+    {
+      "id": "CTI-233",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "as of May 2024.",
+          "after": "as of May 2024. The advisory reports encryption and data theft affecting at least 12 of 16 critical infrastructure sectors."
+        }
+      ],
+      "words": 253
+    },
+    {
+      "id": "CTI-234",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "approximately 900 affected entities.",
+          "after": "approximately 900 affected entities allegedly exploited by the ransomware actors."
+        },
+        {
+          "before": "MFA) for all services,",
+          "after": "MFA) for all services to the extent possible,"
+        }
+      ],
+      "words": 236
+    },
+    {
+      "id": "CTI-235",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 248
+    },
+    {
+      "id": "CTI-236",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 258
+    },
+    {
+      "id": "CTI-237",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "The exploited vulnerabilities include CVE-2023-46805, CVE-2024-21887, CVE-2024-21893, CVE-2024-22024, and CVE-2024-21888.",
+          "after": "The advisory describes CVE-2023-46805, CVE-2024-21887, CVE-2024-21893, CVE-2024-22024, and CVE-2024-21888."
+        }
+      ],
+      "words": 242
+    },
+    {
+      "id": "CTI-238",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 292
+    },
+    {
+      "id": "CTI-239",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "Operating since approximately 2012, Kimsuky is tasked",
+          "after": "Most likely operating since 2012, Kimsuky is most likely tasked"
+        }
+      ],
+      "words": 234
+    },
+    {
+      "id": "CTI-240",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 266
+    },
+    {
+      "id": "CTI-241",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 287
+    },
+    {
+      "id": "CTI-242",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "Octo Tempest, also known as Scattered Spider, UNC3944, and 0ktapus,",
+          "after": "Octo Tempest, whose activities overlap with research associated with Scattered Spider, UNC3944, and 0ktapus,"
+        }
+      ],
+      "words": 268
+    },
+    {
+      "id": "CTI-243",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 225
+    },
+    {
+      "id": "CTI-244",
+      "status": "full_semantic_review_pending",
+      "edits": [],
+      "words": 256
+    },
+    {
+      "id": "CTI-245",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "the migration of service accounts to workload identities,",
+          "after": "the migration of service accounts to workload identities depending on the scenario and requirements,"
+        }
+      ],
+      "words": 259
+    },
+    {
+      "id": "CTI-246",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "Defensive measures include validating security controls against these specific intrusion vectors, monitoring for unauthorized DLL side-loading, and tracking malicious use of tools like SIGFLIP and DAVESHELL across enterprise software environments.",
+          "after": ""
+        }
+      ],
+      "words": 237
+    },
+    {
+      "id": "CTI-247",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "distributed from March to May 2020",
+          "after": "digitally signed from March to May 2020"
+        },
+        {
+          "before": "Organizations are advised to build new systems rather than upgrading impacted boxes to preserve forensic evidence,",
+          "after": "Organizations should consider preserving impacted devices and building new systems to avoid overwriting forensic evidence,"
+        }
+      ],
+      "words": 217
+    },
+    {
+      "id": "CTI-248",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "permanently disabling active SUNBURST infections.",
+          "after": "which was expected to render SUNBURST infections inactive through the killswitch."
+        }
+      ],
+      "words": 286
+    },
+    {
+      "id": "CTI-249",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": " Attribution carries some uncertainty, as noted by intelligence references to groups with Russian ties.",
+          "after": ""
+        },
+        {
+          "before": "The group employs double extortion",
+          "after": "Since 2021, affiliates have employed double extortion"
+        }
+      ],
+      "words": 249
+    },
+    {
+      "id": "CTI-250",
+      "status": "targeted_revision_not_full_validation",
+      "edits": [
+        {
+          "before": "are protected by native spoofing detections.",
+          "after": "are not vulnerable to the specific spoofed-email attack vector described in the report."
+        }
+      ],
+      "words": 256
+    }
+  ]
+}

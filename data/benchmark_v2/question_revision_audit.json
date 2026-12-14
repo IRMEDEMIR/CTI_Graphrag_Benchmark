@@ -1,0 +1,589 @@
+{
+  "status": "draft_not_frozen",
+  "independent_validation": false,
+  "full_corpus_relevance_validation": false,
+  "original_questions_sha256": "a2a99f6568f4e05a3eb2d7791c5c8335a696cce807aa097968f471a64f39ff52",
+  "reports_sha256": "e8085e41f4d4edfca3fc45155faee52fbb334c3fa9d00b66f284fd52b544516c",
+  "changes": [
+    {
+      "id": "Q207",
+      "reason": "Preserve scope and add directly supporting advisory.",
+      "before": {
+        "id": "Q207",
+        "category": "single_hop",
+        "question": "What policy-related intelligence does Kimsuky collect?",
+        "ground_truth": "Foreign policy. national security. nuclear policy. sanctions.",
+        "relevant_report_ids": [
+          "CTI-207"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Foreign policy",
+          "national security",
+          "nuclear policy",
+          "sanctions"
+        ]
+      },
+      "after": {
+        "id": "Q207",
+        "category": "single_hop",
+        "question": "What policy-related intelligence does Kimsuky collect?",
+        "ground_truth": "Foreign policy and national security issues tied to the Korean Peninsula, nuclear policy, and sanctions.",
+        "relevant_report_ids": [
+          "CTI-207",
+          "CTI-239"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Foreign policy",
+          "National security issues tied to the Korean Peninsula",
+          "Nuclear policy",
+          "Sanctions"
+        ]
+      }
+    },
+    {
+      "id": "Q223",
+      "reason": "Specify scoring version.",
+      "before": {
+        "id": "Q223",
+        "category": "single_hop",
+        "question": "What is the severity of CVE-2024-21887?",
+        "ground_truth": "Critical.",
+        "relevant_report_ids": [
+          "CTI-223"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Critical"
+        ]
+      },
+      "after": {
+        "id": "Q223",
+        "category": "single_hop",
+        "question": "What is the CVSS 3.1 base severity of CVE-2024-21887?",
+        "ground_truth": "Critical.",
+        "relevant_report_ids": [
+          "CTI-223"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Critical"
+        ]
+      }
+    },
+    {
+      "id": "Q228",
+      "reason": "Retain three supporting sources; top-k recall ceiling applies.",
+      "before": {
+        "id": "Q228",
+        "category": "multi_hop",
+        "question": "Which intelligence service is attributed to the group using SUNSPOT in the SolarWinds campaign?",
+        "ground_truth": "SUNSPOT was used by APT29. the SolarWinds campaign is attributed to Russia's SVR.",
+        "relevant_report_ids": [
+          "CTI-214",
+          "CTI-240",
+          "CTI-247"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "SUNSPOT was used by APT29",
+          "the SolarWinds campaign is attributed to Russia's SVR"
+        ]
+      },
+      "after": {
+        "id": "Q228",
+        "category": "multi_hop",
+        "question": "Which intelligence service is attributed to the group using SUNSPOT in the SolarWinds campaign?",
+        "ground_truth": "SUNSPOT was used by APT29. the SolarWinds campaign is attributed to Russia's SVR.",
+        "relevant_report_ids": [
+          "CTI-214",
+          "CTI-240",
+          "CTI-247"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "SUNSPOT was used by APT29",
+          "the SolarWinds campaign is attributed to Russia's SVR"
+        ]
+      }
+    },
+    {
+      "id": "Q232",
+      "reason": "Explicit cross-source mapping, not proof of observed ATT&CK label.",
+      "before": {
+        "id": "Q232",
+        "category": "multi_hop",
+        "question": "Which persistence technique corresponds to adding global administrator roles?",
+        "ground_truth": "Additional Cloud Roles (T1098.003). persistent cloud access.",
+        "relevant_report_ids": [
+          "CTI-204",
+          "CTI-241"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Additional Cloud Roles (T1098.003)",
+          "persistent cloud access"
+        ]
+      },
+      "after": {
+        "id": "Q232",
+        "category": "multi_hop",
+        "question": "What cloud account change did DEV-0537 make, and which ATT&CK persistence technique describes that change?",
+        "ground_truth": "DEV-0537 created global administrator accounts; Additional Cloud Roles (T1098.003) describes adding roles for persistence.",
+        "relevant_report_ids": [
+          "CTI-241",
+          "CTI-204"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "DEV-0537 created global administrator accounts",
+          "Additional Cloud Roles (T1098.003)"
+        ]
+      }
+    },
+    {
+      "id": "Q233",
+      "reason": "Require both facts without claiming observed technique use.",
+      "before": {
+        "id": "Q233",
+        "category": "multi_hop",
+        "question": "Which discovery technique concerns accounts in cloud environments targeted by Scattered Spider?",
+        "ground_truth": "Scattered Spider targeted cloud environments. Cloud Account discovery (T1087.004).",
+        "relevant_report_ids": [
+          "CTI-201",
+          "CTI-205"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Scattered Spider targeted cloud environments",
+          "Cloud Account discovery (T1087.004)"
+        ]
+      },
+      "after": {
+        "id": "Q233",
+        "category": "multi_hop",
+        "question": "Which cloud platforms did Scattered Spider obtain administrator access to, and what is the objective of Cloud Account discovery?",
+        "ground_truth": "Okta, AWS and Office 365; obtaining a listing of cloud accounts.",
+        "relevant_report_ids": [
+          "CTI-201",
+          "CTI-205"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Okta, AWS and Office 365",
+          "Obtaining a listing of cloud accounts"
+        ]
+      }
+    },
+    {
+      "id": "Q235",
+      "reason": "Replace weak single-source question with linked facts.",
+      "before": {
+        "id": "Q235",
+        "category": "multi_hop",
+        "question": "Which impact technique describes interference with recovery options in ransomware incidents?",
+        "ground_truth": "Inhibit System Recovery (T1490). prevents restoration.",
+        "relevant_report_ids": [
+          "CTI-209",
+          "CTI-249"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Inhibit System Recovery (T1490)",
+          "prevents restoration"
+        ]
+      },
+      "after": {
+        "id": "Q235",
+        "category": "multi_hop",
+        "question": "Which ransomware variant is written in C++, and how many organizations had the corresponding advisory reported affected by May 2024?",
+        "ground_truth": "Black Basta; over 500 organizations.",
+        "relevant_report_ids": [
+          "CTI-211",
+          "CTI-233"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Black Basta",
+          "Over 500 organizations by May 2024"
+        ]
+      }
+    },
+    {
+      "id": "Q236",
+      "reason": "Two-source synthesis; category requires further review.",
+      "before": {
+        "id": "Q236",
+        "category": "multi_hop",
+        "question": "Which detection approach could identify abnormal ransomware behavior without known signatures?",
+        "ground_truth": "Behavioral detection. identifies suspicious activity.",
+        "relevant_report_ids": [
+          "CTI-211",
+          "CTI-217"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Behavioral detection",
+          "identifies suspicious activity"
+        ]
+      },
+      "after": {
+        "id": "Q236",
+        "category": "multi_hop",
+        "question": "Which ransomware variant was initially written in C++ and later used the Rust-based Megazord encryptor, and which antivirus detection method uses predefined hashes?",
+        "ground_truth": "Akira; signature-based detection.",
+        "relevant_report_ids": [
+          "CTI-235",
+          "CTI-217"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Akira",
+          "Signature-based detection"
+        ]
+      }
+    },
+    {
+      "id": "Q239",
+      "reason": "Explicit linked synthesis; overlaps with Q234 and needs review.",
+      "before": {
+        "id": "Q239",
+        "category": "multi_hop",
+        "question": "Which help-desk impersonating group overlaps with research on Octo Tempest?",
+        "ground_truth": "Scattered Spider. activities overlap with Octo Tempest research.",
+        "relevant_report_ids": [
+          "CTI-201",
+          "CTI-242"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Scattered Spider",
+          "activities overlap with Octo Tempest research"
+        ]
+      },
+      "after": {
+        "id": "Q239",
+        "category": "multi_hop",
+        "question": "Which threat actor overlaps with Scattered Spider research, and what does the RaaS business model joined by that actor provide to affiliates?",
+        "ground_truth": "Octo Tempest; RaaS operators sell or rent tools and access to affiliates.",
+        "relevant_report_ids": [
+          "CTI-242",
+          "CTI-243"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Octo Tempest",
+          "Operators sell or rent tools and access"
+        ]
+      }
+    },
+    {
+      "id": "Q255",
+      "reason": "Compare targets rather than inferred intelligence objectives.",
+      "before": {
+        "id": "Q255",
+        "category": "comparative",
+        "question": "How do Kimsuky and Turla differ in collection focus?",
+        "ground_truth": "Kimsuky: Korean Peninsula policy and nuclear issues. Turla: international institutions and industries.",
+        "relevant_report_ids": [
+          "CTI-207",
+          "CTI-208"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Kimsuky: Korean Peninsula policy and nuclear issues",
+          "Turla: international institutions and industries"
+        ]
+      },
+      "after": {
+        "id": "Q255",
+        "category": "comparative",
+        "question": "How do the documented target profiles of Kimsuky and Turla differ?",
+        "ground_truth": "Kimsuky initially targeted South Korean government agencies, think tanks and experts; Turla targeted government, embassies, military, education, research and pharmaceutical organizations.",
+        "relevant_report_ids": [
+          "CTI-207",
+          "CTI-208",
+          "CTI-239"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "Kimsuky: South Korean government agencies, think tanks and experts",
+          "Turla: government, embassies, military, education, research and pharmaceutical organizations"
+        ]
+      }
+    },
+    {
+      "id": "Q267",
+      "reason": "Avoid universal claim about LAPSUS$.",
+      "before": {
+        "id": "Q267",
+        "category": "comparative",
+        "question": "How do LAPSUS$ and LockBit differ in extortion?",
+        "ground_truth": "LAPSUS$ conducts extortion without ransomware. LockBit uses ransomware and double extortion.",
+        "relevant_report_ids": [
+          "CTI-202",
+          "CTI-241",
+          "CTI-249"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "LAPSUS$ conducts extortion without ransomware",
+          "LockBit uses ransomware and double extortion"
+        ]
+      },
+      "after": {
+        "id": "Q267",
+        "category": "comparative",
+        "question": "How do the documented extortion activities of LAPSUS$ and LockBit differ?",
+        "ground_truth": "LAPSUS$ has conducted destructive attacks without ransomware; LockBit affiliates have used encryption and threats to publish stolen data.",
+        "relevant_report_ids": [
+          "CTI-202",
+          "CTI-249"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "LAPSUS$: documented destructive attacks without ransomware",
+          "LockBit: encryption and threats to publish stolen data"
+        ]
+      }
+    },
+    {
+      "id": "Q273",
+      "reason": "Alternative comparison; still overlaps Q270, review before freeze.",
+      "before": {
+        "id": "Q273",
+        "category": "comparative",
+        "question": "How do the affected software ecosystems in 3CX and SolarWinds differ?",
+        "ground_truth": "3CX: desktop communication software. SolarWinds: Orion business software updates.",
+        "relevant_report_ids": [
+          "CTI-246",
+          "CTI-247"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "3CX: desktop communication software",
+          "SolarWinds: Orion business software updates"
+        ]
+      },
+      "after": {
+        "id": "Q273",
+        "category": "comparative",
+        "question": "How do the reported attribution confidence and activity cluster names differ between the 3CX incident and the SUNBURST technical analysis?",
+        "ground_truth": "3CX: UNC4736, moderate-confidence linkage to North Korean operators; SUNBURST technical analysis: UNC2452.",
+        "relevant_report_ids": [
+          "CTI-246",
+          "CTI-248"
+        ],
+        "answerable": true,
+        "required_facts": [
+          "UNC4736 with moderate-confidence North Korean linkage",
+          "UNC2452"
+        ]
+      }
+    },
+    {
+      "id": "Q303",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q303",
+        "category": "unanswerable",
+        "question": "What percentage of MFA fatigue attacks succeeded globally in 2024?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q303",
+        "category": "unanswerable",
+        "question": "Which specific MFA provider recorded the highest global rate of successful MFA fatigue attacks in 2024?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q305",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q305",
+        "category": "unanswerable",
+        "question": "What is the average execution time of Cloud Account discovery across cloud providers?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q305",
+        "category": "unanswerable",
+        "question": "Which cloud provider does the corpus identify as having the fastest Cloud Account discovery?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q308",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q308",
+        "category": "unanswerable",
+        "question": "What is the exact number of malware developers employed by Turla?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q308",
+        "category": "unanswerable",
+        "question": "What is the name of the lead developer of IronNetInjector?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q311",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q311",
+        "category": "unanswerable",
+        "question": "How many developers contributed to the original Black Basta source code?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q311",
+        "category": "unanswerable",
+        "question": "Which organization originally developed the Black Basta source code?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q314",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q314",
+        "category": "unanswerable",
+        "question": "How many lines of source code does SUNSPOT contain?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q314",
+        "category": "unanswerable",
+        "question": "Which compiler version was used to build SUNSPOT?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q315",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q315",
+        "category": "unanswerable",
+        "question": "What was the total development cost of SUNBURST?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q315",
+        "category": "unanswerable",
+        "question": "Which individual authored the SUNBURST backdoor?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q318",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q318",
+        "category": "unanswerable",
+        "question": "What is the average annual cost of security auditing in a medium-sized enterprise?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q318",
+        "category": "unanswerable",
+        "question": "Which external auditing firm performed the security audits described in the MITRE auditing entry?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q319",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q319",
+        "category": "unanswerable",
+        "question": "What is the average CPU overhead of application sandboxing across enterprise environments?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q319",
+        "category": "unanswerable",
+        "question": "Which sandboxing product does the corpus identify as having the lowest measured CPU overhead?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    },
+    {
+      "id": "Q324",
+      "reason": "Diversify missing-information questions; corpus absence requires final review.",
+      "before": {
+        "id": "Q324",
+        "category": "unanswerable",
+        "question": "What was the average remediation cost per organization affected by CVE-2023-3519?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      },
+      "after": {
+        "id": "Q324",
+        "category": "unanswerable",
+        "question": "Which organization published a per-victim remediation cost estimate for CVE-2023-3519?",
+        "ground_truth": "The provided context does not contain sufficient information to answer this question.",
+        "relevant_report_ids": [],
+        "answerable": false,
+        "required_facts": []
+      }
+    }
+  ],
+  "pending": [
+    "Multi-hop necessity and duplication",
+    "All alternative relevant documents",
+    "Unanswerable absence across corpus"
+  ]
+}

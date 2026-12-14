@@ -1,0 +1,352 @@
+[
+  {
+    "id": "CTI-201",
+    "raw_words": 164,
+    "clean_words": 119,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-202",
+    "raw_words": 64,
+    "clean_words": 51,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-203",
+    "raw_words": 178,
+    "clean_words": 152,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-204",
+    "raw_words": 230,
+    "clean_words": 192,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-205",
+    "raw_words": 193,
+    "clean_words": 164,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-206",
+    "raw_words": 165,
+    "clean_words": 134,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-207",
+    "raw_words": 234,
+    "clean_words": 194,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-208",
+    "raw_words": 84,
+    "clean_words": 62,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-209",
+    "raw_words": 379,
+    "clean_words": 344,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-210",
+    "raw_words": 199,
+    "clean_words": 170,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-211",
+    "raw_words": 155,
+    "clean_words": 120,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-212",
+    "raw_words": 92,
+    "clean_words": 85,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-213",
+    "raw_words": 129,
+    "clean_words": 116,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-214",
+    "raw_words": 31,
+    "clean_words": 26,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-215",
+    "raw_words": 37,
+    "clean_words": 25,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-216",
+    "raw_words": 33,
+    "clean_words": 27,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-217",
+    "raw_words": 422,
+    "clean_words": 422,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-218",
+    "raw_words": 286,
+    "clean_words": 286,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-219",
+    "raw_words": 250,
+    "clean_words": 250,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-220",
+    "raw_words": 247,
+    "clean_words": 247,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-221",
+    "raw_words": 136,
+    "clean_words": 136,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-222",
+    "raw_words": 43,
+    "clean_words": 43,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-223",
+    "raw_words": 49,
+    "clean_words": 49,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-224",
+    "raw_words": 18,
+    "clean_words": 18,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-225",
+    "raw_words": 77,
+    "clean_words": 77,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-226",
+    "raw_words": 92,
+    "clean_words": 92,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-227",
+    "raw_words": 158,
+    "clean_words": 158,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-228",
+    "raw_words": 80,
+    "clean_words": 80,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-229",
+    "raw_words": 105,
+    "clean_words": 105,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-230",
+    "raw_words": 92,
+    "clean_words": 92,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-231",
+    "raw_words": 1497,
+    "clean_words": 1482,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-232",
+    "raw_words": 216,
+    "clean_words": 209,
+    "needs_summary": false,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-233",
+    "raw_words": 488,
+    "clean_words": 465,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-234",
+    "raw_words": 520,
+    "clean_words": 449,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-235",
+    "raw_words": 1563,
+    "clean_words": 1538,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-236",
+    "raw_words": 1591,
+    "clean_words": 1580,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-237",
+    "raw_words": 1936,
+    "clean_words": 1922,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-238",
+    "raw_words": 891,
+    "clean_words": 873,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-239",
+    "raw_words": 407,
+    "clean_words": 385,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-240",
+    "raw_words": 3598,
+    "clean_words": 3598,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-241",
+    "raw_words": 4416,
+    "clean_words": 4416,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-242",
+    "raw_words": 4150,
+    "clean_words": 4081,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-243",
+    "raw_words": 9152,
+    "clean_words": 9101,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-244",
+    "raw_words": 7631,
+    "clean_words": 7585,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-245",
+    "raw_words": 577,
+    "clean_words": 531,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-246",
+    "raw_words": 1524,
+    "clean_words": 1456,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-247",
+    "raw_words": 3349,
+    "clean_words": 3281,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-248",
+    "raw_words": 3546,
+    "clean_words": 3452,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-249",
+    "raw_words": 5683,
+    "clean_words": 5619,
+    "needs_summary": true,
+    "review_status": "pending"
+  },
+  {
+    "id": "CTI-250",
+    "raw_words": 3168,
+    "clean_words": 3100,
+    "needs_summary": true,
+    "review_status": "pending"
+  }
+]

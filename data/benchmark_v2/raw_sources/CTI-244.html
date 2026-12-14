@@ -1,0 +1,1905 @@
+ <!DOCTYPE html>
+		<html
+			class="layout layout-holy-grail   show-table-of-contents conceptual show-breadcrumb default-focus"
+			lang="en-us"
+			dir="ltr"
+			data-authenticated="false"
+			data-auth-status-determined="false"
+			data-target="docs"
+			x-ms-format-detection="none"
+		>
+			
+		<head>
+			<title>Security guidance - Protect identities and secrets - Microsoft Entra | Microsoft Learn</title>
+			<meta charset="utf-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+			<meta name="color-scheme" content="light dark" />
+
+			<meta name="description" content="Improve your security posture with the Microsoft Entra Zero Trust assessment to protect identities and secrets." />
+			<link rel="canonical" href="https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-identities" /> 
+
+			<!-- Non-customizable open graph and sharing-related metadata -->
+			<meta name="twitter:card" content="summary_large_image" />
+			<meta name="twitter:site" content="@MicrosoftLearn" />
+			<meta property="og:type" content="website" />
+			<meta property="og:image:alt" content="Microsoft Learn" />
+			<meta property="og:image" content="https://learn.microsoft.com/en-us/media/open-graph-image.png" />
+			<!-- Page specific open graph and sharing-related metadata -->
+			<meta property="og:title" content="Security guidance - Protect identities and secrets - Microsoft Entra" />
+			<meta property="og:url" content="https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-identities" />
+			<meta property="og:description" content="Improve your security posture with the Microsoft Entra Zero Trust assessment to protect identities and secrets." />
+			<meta name="platform_id" content="6176d5cc-5892-065c-7540-8a2fb8c0d24a" /> <meta name="scope" content="Microsoft Entra" />
+			<meta name="locale" content="en-us" />
+			 
+			<meta name="uhfHeaderId" content="MSDocsHeader-Entra" />
+
+			<meta name="page_type" content="conceptual" />
+
+			<!--page specific meta tags-->
+			
+
+			<!-- custom meta tags -->
+			
+		<meta name="author" content="Priyankatyagi1705" />
+	
+		<meta name="ms.author" content="ptyagi" />
+	
+		<meta name="breadcrumb_path" content="/entra/breadcrumb/toc.json" />
+	
+		<meta name="feedback_system" content="Standard" />
+	
+		<meta name="feedback_product_url" content="https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4" />
+	
+		<meta name="ms.service" content="entra" />
+	
+		<meta name="ms.subservice" content="fundamentals" />
+	
+		<meta name="manager" content="ptyagi" />
+	
+		<meta name="ms.topic" content="concept-article" />
+	
+		<meta name="ms.date" content="2025-09-11T00:00:00Z" />
+	
+		<meta name="ms.reviewer" content="ramical" />
+	
+		<meta name="document_id" content="d02ac8ed-3634-31e6-a6c9-ab973e7c8a2a" />
+	
+		<meta name="document_version_independent_id" content="d02ac8ed-3634-31e6-a6c9-ab973e7c8a2a" />
+	
+		<meta name="updated_at" content="2026-12-08T08:34:00Z" />
+	
+		<meta name="original_content_git_url" content="https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/zero-trust-protect-identities.md" />
+	
+		<meta name="gitcommit" content="https://github.com/MicrosoftDocs/entra-docs-pr/blob/e9bd24b592eff37dae2a9f78d224d447b965c3f4/docs/fundamentals/zero-trust-protect-identities.md" />
+	
+		<meta name="git_commit_id" content="e9bd24b592eff37dae2a9f78d224d447b965c3f4" />
+	
+		<meta name="site_name" content="Docs" />
+	
+		<meta name="depot_name" content="MSDN.entra-docs" />
+	
+		<meta name="schema" content="Conceptual" />
+	
+		<meta name="toc_rel" content="toc.json" />
+	
+		<meta name="feedback_help_link_type" content="" />
+	
+		<meta name="feedback_help_link_url" content="" />
+	
+		<meta name="word_count" content="7753" />
+	
+		<meta name="asset_id" content="fundamentals/zero-trust-protect-identities" />
+	
+		<meta name="moniker_range_name" content="" />
+	
+		<meta name="item_type" content="Content" />
+	
+		<meta name="source_path" content="docs/fundamentals/zero-trust-protect-identities.md" />
+	
+		<meta name="previous_tlsh_hash" content="64C50333A70D4556FE826A176927F64615F0D4CA7FF0FBC01026BA9750591E63AB9C98FEE753E39537338BC782ABDF5652D1B73ED02C27D20904D879C2AC22066AC83B79C2" />
+	
+		<meta name="github_feedback_content_git_url" content="https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/zero-trust-protect-identities.md" />
+	
+		<meta name="markdown_url" content="https://learn.microsoft.com/en-us/entra/fundamentals/zero-trust-protect-identities?accept=text/markdown" />
+	 
+		<meta name="cmProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d" data-source="generated" />
+	
+		<meta name="spProducts" content="https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778" data-source="generated" />
+	
+
+			<!-- Apply persisted/system theme before first paint to prevent wrong-theme flash when scripts are deferred. -->
+			<script id="theme-preference">
+				(function () {
+			try {
+				var stored = localStorage.getItem('theme');
+				var theme = /^(light|dark|high-contrast)$/.test(stored)
+					? stored
+					: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+				document.documentElement.classList.add('theme-' + theme);
+			} catch (e) {}
+		})();;
+			</script>
+
+			<script id="atlas-layout-preferences">
+				(function () {
+			try {
+				var state = JSON.parse(localStorage.getItem('atlas-layout-preferences') || '{}');
+				var view = state["docs-layout-persistence"] || {};
+				var excludesKey = "";
+				var blocked = {};
+				if (excludesKey) {
+					var exclusions = JSON.parse(localStorage.getItem('atlas-layout-exclusions') || '{}');
+					if (Object.prototype.hasOwnProperty.call(exclusions, excludesKey)) {
+						var scoped = exclusions[excludesKey];
+						if (scoped) {
+							if (typeof scoped === 'object') blocked = scoped;
+						}
+					}
+				}
+				var html = document.documentElement;
+				for (var c in view) {
+					if (Object.prototype.hasOwnProperty.call(blocked, c)) continue;
+					if (view[c]) html.classList.add(c);
+					else html.classList.remove(c);
+				}
+			} catch (e) {}
+		})();;
+			</script>
+
+			<!-- assets and js globals -->
+			
+			<link rel="stylesheet" href="/static/assets/0.4.03630.8423-0b9fd19b/styles/site.css" />
+			
+			<script src="https://wcpstatic.microsoft.com/mscc/lib/v2/wcp-consent.js"></script>
+			<!-- Keep this URL in sync with oneDSScriptSelector in instrumentation/one-ds.ts. -->
+			<script async src="https://js.monitor.azure.com/scripts/c/ms.jsll-4.min.js"></script>
+
+			<!-- msdocs global object -->
+			<script id="msdocs-script">
+		var msDocs = {
+  "environment": {
+    "accessLevel": "online",
+    "azurePortalHostname": "portal.azure.com",
+    "reviewFeatures": false,
+    "supportLevel": "production",
+    "systemContent": true,
+    "siteName": "learn",
+    "legacyHosting": false
+  },
+  "data": {
+    "contentLocale": "en-us",
+    "contentDir": "ltr",
+    "userLocale": "en-us",
+    "userDir": "ltr",
+    "pageTemplate": "Conceptual",
+    "layoutStateStorageKey": "docs-layout-persistence",
+    "brand": "entra",
+    "context": {},
+    "standardFeedback": true,
+    "showFeedbackReport": false,
+    "feedbackHelpLinkType": "",
+    "feedbackHelpLinkUrl": "",
+    "feedbackSystem": "Standard",
+    "feedbackGitHubRepo": "MicrosoftDocs/entra-docs",
+    "feedbackProductUrl": "https://feedback.azure.com/d365community/forum/79b1327d-d925-ec11-b6e6-000d3a4f06a4",
+    "extendBreadcrumb": false,
+    "isEditDisplayable": true,
+    "isPrivateUnauthorized": false,
+    "hideViewSource": false,
+    "isPermissioned": false,
+    "hasRecommendations": true
+  },
+  "functions": {}
+};;
+	</script>
+
+			<!-- base scripts, msdocs global should be before this -->
+			<script
+				src="/static/assets/0.4.03630.8423-0b9fd19b/scripts/en-us/index-docs.js"
+				async
+			></script>
+			
+
+			<!-- json-ld -->
+			
+		<script >bazadebezolkohpepadr="1942236799"</script><script type="text/javascript" src="https://learn.microsoft.com/akam/13/73c42ef5"  defer></script></head>
+	
+			<body
+				id="body"
+				data-bi-name="body"
+				class="layout-body "
+				lang="en-us"
+				dir="ltr"
+			>
+				<header class="layout-body-header background-color-body-medium">
+		<div class="header-holder has-default-focus">
+			
+		<a
+			href="#main"
+			
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			
+		>
+			Skip to main content
+		</a>
+	
+		<a
+			href="#"
+			data-skip-to-ask-learn
+			style="z-index: 1070"
+			class="outline-color-text visually-hidden-until-focused position-fixed inner-focus focus-visible top-0 left-0 right-0 padding-xs text-align-center background-color-body"
+			hidden
+		>
+			Skip to Ask Learn chat experience
+		</a>
+	
+
+			<div hidden id="cookie-consent-holder" data-test-id="cookie-consent-container"></div>
+			<!-- Unsupported browser warning -->
+			<div
+				id="unsupported-browser"
+				style="background-color: white; color: black; padding: 16px; border-bottom: 1px solid grey;"
+				hidden
+			>
+				<div style="max-width: 800px; margin: 0 auto;">
+					<p style="font-size: 24px">This browser is no longer supported.</p>
+					<p style="font-size: 16px; margin-top: 16px;">
+						Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support.
+					</p>
+					<div style="margin-top: 12px;">
+						<a
+							href="https://go.microsoft.com/fwlink/p/?LinkID=2092881 "
+							style="background-color: #0078d4; border: 1px solid #0078d4; color: white; padding: 6px 12px; border-radius: 2px; display: inline-block;"
+						>
+							Download Microsoft Edge
+						</a>
+						<a
+							href="https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge"
+							style="background-color: white; padding: 6px 12px; border: 1px solid #505050; color: #171717; border-radius: 2px; display: inline-block;"
+						>
+							More info about Internet Explorer and Microsoft Edge
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- site header -->
+			<div
+				id="ms--site-header"
+				data-test-id="site-header-wrapper"
+				itemscope="itemscope"
+				itemtype="http://schema.org/Organization"
+			>
+				<div
+					id="ms--mobile-nav"
+					class="site-header display-none-tablet padding-inline-none gap-none"
+					data-bi-name="mobile-header"
+					data-test-id="mobile-header"
+				></div>
+				<div
+					id="ms--primary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L1-header"
+					data-test-id="primary-header"
+				></div>
+				<div
+					id="ms--secondary-nav"
+					class="site-header display-none display-flex-tablet"
+					data-bi-name="L2-header"
+					data-test-id="secondary-header"
+					
+				></div>
+			</div>
+			
+		<!-- banner -->
+		<div data-banner>
+			<div id="disclaimer-holder"></div>
+			
+		</div>
+		<!-- banner end -->
+	
+		</div>
+	</header>
+				 <section
+					id="layout-body-menu"
+					class="layout-body-menu border-right display-flex background-color-body-medium"
+					data-bi-name="menu"
+			  >
+					
+		<div
+			id="left-container"
+			class="left-container display-none padding-none display-block-tablet width-full display-none-until-layout-restored"
+			data-toc-container="true"
+		>
+			<div
+				id="ms--toc-content"
+				class="padding-left-sm padding-right-none padding-bottom-sm height-full"
+			>
+				<nav
+					id="affixed-left-container"
+					class="margin-top-xxs-tablet position-sticky display-flex flex-direction-column width-full"
+					aria-label="Primary"
+					data-bi-name="left-toc"
+					role="navigation"
+				>
+					<div
+						id="ms--collapsible-toc-header"
+						class="display-flex flex-direction-row-reverse justify-content-center align-items-center margin-bottom-xxs margin-right-xxs"
+					>
+						<button
+							type="button"
+							class="button button-clear button-sm inner-focus"
+							data-collapsible-toc-toggle
+							aria-expanded="true"
+							hidden
+							aria-controls="ms--toc-content"
+							aria-label="Table of contents"
+						>
+							<span class="icon icon-mirrored-rtl" aria-hidden="true">
+								<span
+									class="docon docon-panel-left-contract display-none-layout-menu-collapsed"
+								></span>
+								<span
+									class="docon docon-panel-left-expand display-none display-inline-layout-menu-collapsed"
+								></span>
+							</span>
+						</button>
+						<div
+							id="ms--collapsible-toc-moniker-slot"
+							class="flex-grow-1 display-none-layout-menu-collapsed"
+						></div>
+					</div>
+				</nav>
+			</div>
+		</div>
+	
+			  </section>
+
+				<main
+					id="main"
+					role="main"
+					class="layout-body-main "
+					data-bi-name="content"
+					lang="en-us"
+					dir="ltr"
+				>
+					
+			<div
+		id="ms--content-header"
+		class="content-header default-focus border-bottom-none"
+		data-bi-name="content-header"
+	>
+		<div class="content-header-controls margin-xxs margin-inline-sm-tablet">
+			<button
+				type="button"
+				class="contents-button button button-sm margin-right-xxs"
+				data-bi-name="contents-expand"
+				aria-haspopup="true"
+				data-contents-button
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-menu"></span></span>
+				<span class="contents-expand-title"> Table of contents </span>
+			</button>
+			<button
+				type="button"
+				class="ap-collapse-behavior ap-expanded button button-sm"
+				data-bi-name="ap-collapse"
+				aria-controls="action-panel"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-exit-mode"></span></span>
+				<span>Exit editor mode</span>
+			</button>
+		</div>
+	</div> 
+		<div
+			id="action-panel"
+			role="region"
+			aria-label="Action Panel"
+			class="action-panel"
+			tabindex="-1"
+		></div>
+	
+			<div
+				data-main-column
+				class="reading-width margin-inline-auto layout-padding padding-top-none padding-top-sm-tablet padding-bottom-sm"
+			>
+				<div>
+					
+		<div id="article-header" class="background-color-body margin-bottom-xs display-none-print">
+			<div class="display-flex align-items-center justify-content-space-between">
+				
+		<details
+			id="article-header-breadcrumbs-overflow-popover"
+			class="popover popover-left"
+			data-for="article-header-breadcrumbs"
+		>
+			<summary
+				class="button button-clear button-primary button-sm inner-focus"
+				aria-label="All breadcrumbs"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-more"></span>
+				</span>
+			</summary>
+			<div id="article-header-breadcrumbs-overflow" class="popover-content"></div>
+		</details>
+
+		<bread-crumbs
+			id="article-header-breadcrumbs"
+			role="group"
+			aria-label="Breadcrumbs"
+			data-test-id="article-header-breadcrumbs"
+			class="overflow-hidden flex-grow-1 margin-right-sm margin-right-md-tablet margin-right-lg-desktop margin-left-negative-xxs padding-left-xxs"
+		></bread-crumbs>
+	 
+		<div
+			id="article-header-page-actions"
+			class="opacity-none margin-left-auto display-flex flex-wrap-no-wrap align-items-stretch"
+		>
+			
+		<button
+			class="button button-sm border-none inner-focus display-none-tablet flex-shrink-0 "
+			data-bi-name="ask-learn-assistant-entry"
+			data-test-id="ask-learn-assistant-modal-entry-mobile"
+			data-ask-learn-modal-entry
+			
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-none display-inline-flex-tablet display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-modal-entry-tablet"
+			data-ask-learn-modal-entry
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn "
+			data-bi-name="ask-learn-assistant-entry"
+			
+			data-test-id="ask-learn-assistant-flyout-entry"
+			data-ask-learn-flyout-entry
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	 
+
+			<details class="popover popover-right" id="article-header-page-actions-overflow">
+				<summary
+					class="justify-content-flex-start button button-clear button-sm button-primary inner-focus"
+					aria-label="More actions"
+					aria-expanded="false"
+					title="More actions"
+				>
+					<span class="icon" aria-hidden="true">
+						<span class="docon docon-more-vertical"></span>
+					</span>
+				</summary>
+				<div class="popover-content">
+					
+		<button
+			type="button"
+			id="ms--focus-mode-button"
+			data-focus-mode
+			data-bi-name="focus-mode-entry"
+			data-page-action-item="overflow-all"
+			data-popover-close
+			class="button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus display-none display-inline-flex-tablet"
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-glasses"></span>
+			</span>
+			<span>Reading mode</span>
+		</button>
+	 
+		<button
+			data-page-action-item="overflow-mobile"
+			type="button"
+			class="display-block-layout-menu-collapsed button-block button-sm inner-focus button button-clear display-none-tablet justify-content-flex-start text-align-left"
+			data-bi-name="contents-expand"
+			data-contents-button
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true"
+				><span class="docon docon-editor-list-bullet"></span
+			></span>
+			<span class="contents-expand-title">Table of contents</span>
+		</button>
+	 
+		<a
+			id="lang-link-overflow"
+			class="button-sm inner-focus button button-clear button-block justify-content-flex-start text-align-left"
+			data-bi-name="language-toggle"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-read-in-link
+			href="#"
+			hidden
+		>
+			<span class="icon" aria-hidden="true" data-read-in-link-icon>
+				<span class="docon docon-locale-globe"></span>
+			</span>
+			<span data-read-in-link-text>Read in English</span>
+		</a>
+	
+					
+		<button
+			type="button"
+			class="collection button button-clear button-sm button-block justify-content-flex-start text-align-left inner-focus"
+			data-list-type="collection"
+			data-bi-name="collection"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="collection-status">Add</span>
+		</button>
+	 
+		<button
+			type="button"
+			class="collection button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+			data-list-type="plan"
+			data-bi-name="plan"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			data-popover-close
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-circle-addition"></span>
+			</span>
+			<span class="plan-status">Add to Plans</span>
+		</button>
+	 
+					
+		<a
+			data-contenteditbtn
+			class="button button-clear button-block button-sm inner-focus justify-content-flex-start text-align-left text-decoration-none"
+			data-bi-name="edit"
+			data-page-action-item="overflow-all"
+			data-check-hidden="true"
+			
+			href="https://github.com/MicrosoftDocs/entra-docs/blob/main/docs/fundamentals/zero-trust-protect-identities.md"
+			data-original_content_git_url="https://github.com/MicrosoftDocs/entra-docs-pr/blob/live/docs/fundamentals/zero-trust-protect-identities.md"
+			data-original_content_git_url_template="{repo}/blob/{branch}/docs/fundamentals/zero-trust-protect-identities.md"
+			data-pr_repo=""
+			data-pr_branch=""
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-edit-outline"></span>
+			</span>
+			<span>Edit</span>
+		</a>
+	  
+		<hr class="margin-block-xxs" />
+		
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="copy-markdown"
+					data-page-action-item="overflow-all"
+					data-copy-markdown
+					data-copy-state="idle"
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span data-show-when="idle" class="docon docon-code-lang"></span>
+						<span data-show-when="loading" class="loader" hidden></span>
+						<span data-show-when="success" class="docon docon-check-mark" hidden></span>
+					</span>
+					<span>Copy Markdown</span>
+				</button>
+		   
+				<button
+					class="button button-block button-clear button-sm justify-content-flex-start text-align-left inner-focus"
+					type="button"
+					data-bi-name="print"
+					data-page-action-item="overflow-all"
+					data-popover-close
+					data-print-page
+					data-check-hidden="true"
+				>
+					<span class="icon color-primary" aria-hidden="true">
+						<span class="docon docon-print"></span>
+					</span>
+					<span>Print</span>
+				</button>
+		  
+	
+				</div>
+			</details>
+		</div>
+	
+			</div>
+		</div>
+	  
+		<!-- privateUnauthorizedTemplate is hidden by default -->
+		<div unauthorized-private-section data-bi-name="permission-content-unauthorized-private" hidden>
+			<hr class="hr margin-top-xs margin-bottom-sm" />
+			<div class="notification notification-info">
+				<div class="notification-content">
+					<p class="margin-top-none notification-title">
+						<span class="icon" aria-hidden="true"
+							><span class="docon docon-exclamation-circle-solid"></span
+						></span>
+						<span>Note</span>
+					</p>
+					<p class="margin-top-none authentication-determined not-authenticated">
+						Access to this page requires authorization. You can try <a class="docs-sign-in" href="#" data-bi-name="permission-content-sign-in">signing in</a> or <a  class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+					<p class="margin-top-none authentication-determined authenticated">
+						Access to this page requires authorization. You can try <a class="docs-change-directory" data-bi-name="permisson-content-change-directory">changing directories</a>.
+					</p>
+				</div>
+			</div>
+		</div>
+	
+					<div class="content"><h1 id="configure-microsoft-entra-for-zero-trust-protect-identities-and-secrets">Configure Microsoft Entra for Zero Trust: Protect identities and secrets</h1></div>
+					
+		<div
+			id="article-metadata"
+			data-bi-name="article-metadata"
+			data-test-id="article-metadata"
+			class="page-metadata-container display-flex gap-xxs justify-content-space-between align-items-center flex-wrap-wrap"
+		>
+			 
+				<div
+					id="user-feedback"
+					class="margin-block-xxs display-none display-none-print"
+					hidden
+					data-hide-on-archived
+				>
+					
+		<button
+			id="user-feedback-button"
+			data-test-id="conceptual-feedback-button"
+			class="button button-sm button-clear button-primary display-none"
+			type="button"
+			data-bi-name="user-feedback-button"
+			data-user-feedback-button
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-like"></span>
+			</span>
+			<span>Feedback</span>
+		</button>
+	
+				</div>
+		  
+		</div>
+	 
+		<div data-id="ai-summary" class="display-none-print">
+			<div id="ms--ai-summary-cta" class="margin-top-xs display-flex align-items-center">
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-sparkle-fill gradient-text-vivid"></span>
+				</span>
+				<button
+					id="ms--ai-summary"
+					type="button"
+					class="tag tag-sm tag-suggestion margin-left-xxs"
+					data-test-id="ai-summary-cta"
+					data-bi-name="ai-summary-cta"
+					data-an="ai-summary"
+				>
+					<span class="ai-summary-cta-text">
+						Summarize this article for me
+					</span>
+				</button>
+			</div>
+			<!-- Slot where the client will render the summary card after the user clicks the CTA -->
+			<div id="ms--ai-summary-header" class="margin-top-xs"></div>
+		</div>
+	 
+		<nav
+			id="center-doc-outline"
+			class="doc-outline display-none-desktop display-none-print margin-bottom-sm"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h2 id="ms--in-this-article" class="title is-6 margin-block-xs">
+				In this article
+			</h2>
+		</nav>
+	 <div class="content"><p>User and application authentication and authorization are the entry point into your identity and secrets infrastructure. Protecting all identities and secrets is a foundational step in your Zero Trust journey and a pillar of the <a href="https://www.microsoft.com/trust-center/security/secure-future-initiative?msockid=2bad2df65a416adb0e5838355b3e6b95#SFI-pillars" data-linktype="external">Secure Future Initiative</a>.</p>
+<p>The recommendations and Zero Trust checks that are part of this pillar help reduce the risk of unauthorized access. Protecting identities and secrets represents the core of Zero Trust within Microsoft Entra. Themes include proper use of secrets and certificates, appropriate limits on privileged accounts, and modern passwordless authentication methods.</p>
+<h2 id="zero-trust-security-recommendations">Zero Trust security recommendations</h2>
+<h3 id="applications-dont-have-client-secrets-configured">Applications don't have client secrets configured</h3>
+<p>Applications that use client secrets might store them in configuration files, hardcode them in scripts, or risk their exposure in other ways. The complexities of secret management make client secrets susceptible to leaks and attractive to attackers. Client secrets, when exposed, provide attackers with the ability to blend their activities with legitimate operations, making it easier to bypass security controls. If an attacker compromises an application's client secret, they can escalate their privileges within the system, leading to broader access and control, depending on the permissions of the application.</p>
+<p>Applications and service principals that have permissions for Microsoft Graph APIs or other APIs have a higher risk because an attacker can potentially exploit these additional permissions.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/enterprise-apps/migrate-applications-from-secrets" data-linktype="absolute-path">Move applications away from shared secrets to managed identities and adopt more secure practices</a>.
+<ul>
+<li>Use managed identities for Azure resources</li>
+<li>Deploy Conditional Access policies for workload identities</li>
+<li>Implement secret scanning</li>
+<li>Deploy application authentication policies to enforce secure authentication practices</li>
+<li>Create a least-privileged custom role to rotate application credentials</li>
+<li>Ensure you have a process to triage and monitor applications</li>
+</ul>
+</li>
+</ul>
+<h3 id="service-principals-dont-have-certificates-or-credentials-associated-with-them">Service principals don't have certificates or credentials associated with them</h3>
+<p>Service principals without proper authentication credentials (certificates or client secrets) create security vulnerabilities that allow threat actors to impersonate these identities. This can lead to unauthorized access, lateral movement within your environment, privilege escalation, and persistent access that's difficult to detect and remediate.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li>For your organization's service principals: <a href="/en-us/entra/identity-platform/how-to-add-credentials" data-linktype="absolute-path">Add certificates or client secrets to the app registration</a></li>
+<li>For external service principals: Review and remove any unnecessary credentials to reduce security risk</li>
+</ul>
+<h3 id="applications-dont-have-certificates-with-expiration-longer-than-180-days">Applications don't have certificates with expiration longer than 180 days</h3>
+<p>Certificates, if not securely stored, can be extracted and exploited by attackers, leading to unauthorized access. Long-lived certificates are more likely to be exposed over time. Credentials, when exposed, provide attackers with the ability to blend their activities with legitimate operations, making it easier to bypass security controls. If an attacker compromises an application's certificate, they can escalate their privileges within the system, leading to broader access and control, depending on the privileges of the application.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="https://devblogs.microsoft.com/identity/app-management-policy/" data-linktype="external">Define certificate based application configuration</a></li>
+<li><a href="/en-us/graph/api/resources/certificatebasedapplicationconfiguration" data-linktype="absolute-path">Define trusted certificate authorities for apps and service principals in the tenant</a></li>
+<li><a href="/en-us/graph/api/resources/applicationauthenticationmethodpolicy" data-linktype="absolute-path">Define application management policies</a></li>
+<li><a href="/en-us/entra/identity/enterprise-apps/tutorial-enforce-secret-standards" data-linktype="absolute-path">Enforce secret and certificate standards</a></li>
+<li><a href="/en-us/entra/identity/role-based-access-control/custom-create" data-linktype="absolute-path">Create a least-privileged custom role to rotate application credentials</a></li>
+</ul>
+<h3 id="application-certificates-must-be-rotated-on-a-regular-basis">Application certificates must be rotated on a regular basis</h3>
+<p>If certificates aren't rotated regularly, they can give threat actors an extended window to extract and exploit them, leading to unauthorized access. When credentials like these are exposed, attackers can blend their malicious activities with legitimate operations, making it easier to bypass security controls. If an attacker compromises an application’s certificate, they can escalate their privileges within the system, leading to broader access and control, depending on the application's privileges.</p>
+<p>Query all of your service principals and application registrations that have certificate credentials. Make sure the certificate start date is less than 180 days.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/graph/api/resources/applicationauthenticationmethodpolicy" data-linktype="absolute-path">Define an application management policy to manage certificate lifetimes</a></li>
+<li><a href="/en-us/graph/api/resources/certificatebasedapplicationconfiguration" data-linktype="absolute-path">Define a trusted certificate chain of trust</a></li>
+<li><a href="/en-us/entra/identity/role-based-access-control/custom-create" data-linktype="absolute-path">Create a least privileged custom role to rotate application credentials</a></li>
+<li><a href="https://devblogs.microsoft.com/identity/app-management-policy/" data-linktype="external">Learn more about app management policies to manage certificate based credentials</a></li>
+</ul>
+<h3 id="enforce-standards-for-app-secrets-and-certificates">Enforce standards for app secrets and certificates</h3>
+<p>Without proper application management policies, threat actors can exploit weak or misconfigured application credentials to get unauthorized access to organizational resources. Applications using long-lived password secrets or certificates create extended attack windows where compromised credentials stay valid for extended periods. If an application uses client secrets that are hardcoded in configuration files or have weak password requirements, threat actors can extract these credentials through different means, including source code repositories, configuration dumps, or memory analysis. If threat actors get these credentials, they can perform lateral movement within the environment, escalate privileges if the application has elevated permissions, establish persistence by creating more backdoor credentials, modify application configuration, or exfiltrate data. The lack of credential lifecycle management lets compromised credentials remain active indefinitely, giving threat actors sustained access to organizational assets and the ability to conduct data exfiltration, system manipulation, or deploy more malicious tools without detection.</p>
+<p>Configuring appropriate app management policies helps organizations stay ahead of these threats.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/enterprise-apps/tutorial-enforce-secret-standards" data-linktype="absolute-path">Learn how to enforce secret and certificate standards using application management policies</a></li>
+</ul>
+<h3 id="microsoft-services-applications-dont-have-credentials-configured">Microsoft services applications don't have credentials configured</h3>
+<p>Microsoft services applications that operate in your tenant are identified as service principals with the owner organization ID "f8cdef31-a31e-4b4a-93e4-5f571e91255a." When these service principals have credentials configured in your tenant, they might create potential attack vectors that threat actors can exploit. If an administrator added the credentials and they're no longer needed, they can become a target for attackers. Although less likely when proper preventive and detective controls are in place on privileged activities, threat actors can also maliciously add credentials. In either case, threat actors can use these credentials to authenticate as the service principal, gaining the same permissions and access rights as the Microsoft service application. This initial access can lead to privilege escalation if the application has high-level permissions, allowing lateral movement across the tenant. Attackers can then proceed to data exfiltration or persistence establishment through creating other backdoor credentials.</p>
+<p>When credentials (like client secrets or certificates) are configured for these service principals in your tenant, it means someone - either an administrator or a malicious actor - enabled them to authenticate independently within your environment. These credentials should be investigated to determine their legitimacy and necessity. If they're no longer needed, they should be removed to reduce the risk.</p>
+<p>If this check doesn't pass, the recommendation is to "investigate" because you need to identify and review any applications with unused credentials configured.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li>Confirm if the credentials added are still valid use cases. If not, remove credentials from Microsoft service applications to reduce security risk.
+<ul>
+<li>In the Microsoft Entra admin center, browse to <strong>Entra ID</strong> &gt; <strong>App registrations</strong> and select the affected application.</li>
+<li>Go to the <strong>Certificates &amp; secrets</strong> section and remove any credentials that are no longer needed.</li>
+</ul>
+</li>
+</ul>
+<h3 id="user-consent-settings-are-restricted">User consent settings are restricted</h3>
+<p>Without restricted user consent settings, threat actors can exploit permissive application consent configurations to gain unauthorized access to sensitive organizational data. When user consent is unrestricted, attackers can:</p>
+<ul>
+<li>Use social engineering and illicit consent grant attacks to trick users into approving malicious applications.</li>
+<li>Impersonate legitimate services to request broad permissions, such as access to email, files, calendars, and other critical business data.</li>
+<li>Obtain legitimate OAuth tokens that bypass perimeter security controls, making access appear normal to security monitoring systems.</li>
+<li>Establish persistent access to organizational resources, conduct reconnaissance across Microsoft 365 services, move laterally through connected systems, and potentially escalate privileges.</li>
+</ul>
+<p>Unrestricted user consent also limits an organization's ability to enforce centralized governance over application access, making it difficult to maintain visibility into which non-Microsoft applications have access to sensitive data. This gap creates compliance risks where unauthorized applications might violate data protection regulations or organizational security policies.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/enterprise-apps/configure-user-consent" data-linktype="absolute-path">Configure restricted user consent settings</a> to prevent illicit consent grants by disabling user consent or limiting it to verified publishers with low-risk permissions only.</li>
+</ul>
+<h3 id="admin-consent-workflow-is-enabled">Admin consent workflow is enabled</h3>
+<p>Enabling the admin consent workflow in a Microsoft Entra tenant ensures that users who need access to an application that requires admin consent can submit a request for review rather than being blocked outright. Without the workflow, users who can't consent to an app on their own may resort to shadow IT workarounds, such as using personal accounts or unsanctioned alternatives—that are harder to monitor and secure. When the workflow is enabled, consent requests go through a logged, auditable process where designated reviewers are notified and evaluate each request before consent is granted. This improves observability into which applications users are requesting access to, and ensures that elevated permissions are reviewed and explicitly approved rather than silently blocked or granted without oversight.</p>
+<p><strong>Remediation action</strong></p>
+<p>For admin consent requests, set the <strong>Users can request admin consent to apps they are unable to consent to</strong> setting to <strong>Yes</strong>. Specify other settings, such as who can review requests.</p>
+<ul>
+<li><a href="/en-us/entra/identity/enterprise-apps/configure-admin-consent-workflow#enable-the-admin-consent-workflow" data-linktype="absolute-path">Enable the admin consent workflow</a></li>
+<li>Or use the <a href="/en-us/graph/api/adminconsentrequestpolicy-update" data-linktype="absolute-path">Update adminConsentRequestPolicy</a> API to set the <code>isEnabled</code> property to true and other settings</li>
+</ul>
+<h3 id="high-global-administrator-to-privileged-user-ratio">High Global Administrator to privileged user ratio</h3>
+<p>When organizations maintain a disproportionately high ratio of Global Administrators relative to their total privileged user population, they expose themselves to significant security risks that threat actors might exploit through various attack vectors. Excessive Global Administrator assignments create multiple high-value targets for threat actors who might leverage initial access through credential compromise, phishing attacks, or insider threats to gain unrestricted access to the entire Microsoft Entra ID tenant and connected Microsoft 365 services.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/role-based-access-control/best-practices#5-limit-the-number-of-global-administrators-to-less-than-5" data-linktype="absolute-path">Minimize the number of Global Administrator role assignments</a></li>
+</ul>
+<h3 id="administrative-privileges-are-tightly-limited-to-prevent-compromise">Administrative privileges are tightly limited to prevent compromise</h3>
+<p>Excessive assignment of roles like Global Administrator and Global Secure Access Administrator create a path for threat actors to compromise these identities. With these roles an attacker can authenticate, manipulate security policies, create or elevate accounts, disable monitoring, access all corporate data, and more. Limit access to these roles to a small set of administrators, and enable monitoring of assignments and activation for groups, guests, service principals, and disabled accounts to reduce the attack surface and enforce least privilege.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/fundamentals/zero-trust-protect-engineering-systems#emergency-access-accounts-are-configured-appropriately" data-linktype="absolute-path">Emergency access accounts are configured appropriately</a></li>
+<li><a href="/en-us/entra/fundamentals/zero-trust-protect-identities#high-global-administrator-to-privileged-user-ratio" data-linktype="absolute-path">Limit Global Administrator and Global Secure Access Administrator role assignments to a small set of administrators.</a></li>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings" data-linktype="absolute-path">Configure role settings to require approval for Global Administrator activation</a></li>
+</ul>
+<h3 id="application-admin-rights-are-constrained-to-specific-private-access-apps">Application admin rights are constrained to specific Private Access apps</h3>
+<p>An Application Administrator role scoped at the tenant level can manage every app registration and enterprise application. If a threat actor compromises an Application Administrator with tenant-wide scope, they can add credentials to any service principal, consent to malicious APIs, modify or create applications that enable data exfiltration, and disable or tamper with Private Access apps. Scoping the role to only required Private Access enterprise apps enforces least privilege and limits the blast radius.</p>
+<p>If you don't scope Application Administrator assignments to specific apps:</p>
+<ul>
+<li>A compromised Application Administrator can manage every app registration and enterprise application in your tenant.</li>
+<li>Threat actors can add credentials to any service principal, enabling persistence and lateral movement.</li>
+<li>There's no blast radius containment; a single compromised identity can affect all applications.</li>
+</ul>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/role-based-access-control/custom-enterprise-app-permissions" data-linktype="absolute-path">Assign Application Administrator roles scoped to specific app registrations</a> instead of tenant-wide.</li>
+<li><a href="/en-us/entra/identity/role-based-access-control/manage-roles-portal" data-linktype="absolute-path">Assign Microsoft Entra roles</a> with the least privilege necessary to perform required tasks.</li>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-configure" data-linktype="absolute-path">Use Privileged Identity Management to manage just-in-time role activation</a>.</li>
+<li><a href="/en-us/entra/identity/role-based-access-control/manage-roles-portal" data-linktype="absolute-path">Manage Microsoft Entra role assignments in the admin center</a>.</li>
+</ul>
+<h3 id="privileged-accounts-are-cloud-native-identities">Privileged accounts are cloud native identities</h3>
+<p>If an on-premises account is compromised and is synchronized to Microsoft Entra, the attacker might gain access to the tenant as well. This risk increases because on-premises environments typically have more attack surfaces due to older infrastructure and limited security controls. Attackers might also target the infrastructure and tools used to enable connectivity between on-premises environments and Microsoft Entra. These targets might include tools like Microsoft Entra Connect or Active Directory Federation Services, where they could impersonate or otherwise manipulate other on-premises user accounts.</p>
+<p>If privileged cloud accounts are synchronized with on-premises accounts, an attacker who acquires credentials for on-premises can use those same credentials to access cloud resources and move laterally to the cloud environment.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/architecture/protect-m365-from-on-premises-attacks#specific-security-recommendations" data-linktype="absolute-path">Protecting Microsoft 365 from on-premises attacks</a></li>
+</ul>
+<p>For each role with high privileges (assigned permanently or eligible through Microsoft Entra Privileged Identity Management), you should do the following actions:</p>
+<ul>
+<li>Review the users that have onPremisesImmutableId and onPremisesSyncEnabled set. See <a href="/en-us/graph/api/resources/user" data-linktype="absolute-path">Microsoft Graph API user resource type</a>.</li>
+<li>Create cloud-only user accounts for those individuals and remove their hybrid identity from privileged roles.</li>
+</ul>
+<h3 id="all-privileged-role-assignments-are-activated-just-in-time-and-not-permanently-active">All privileged role assignments are activated just in time and not permanently active</h3>
+<p>Threat actors target privileged accounts because they have access to the data and resources they want. This might include more access to your Microsoft Entra tenant, data in Microsoft SharePoint, or the ability to establish long-term persistence. Without a just-in-time (JIT) activation model, administrative privileges remain continuously exposed, providing attackers with an extended window to operate undetected. Just-in-time access mitigates risk by enforcing time-limited privilege activation with extra controls such as approvals, justification, and Conditional Access policy, ensuring that high-risk permissions are granted only when needed and for a limited duration. This restriction minimizes the attack surface, disrupts lateral movement, and forces adversaries to trigger actions that can be specially monitored and denied when not expected. Without just-in-time access, compromised admin accounts grant indefinite control, letting attackers disable security controls, erase logs, and maintain stealth, amplifying the impact of a compromise.</p>
+<p>Use Microsoft Entra Privileged Identity Management (PIM) to provide time-bound just-in-time access to privileged role assignments. Use access reviews in Microsoft Entra ID Governance to regularly review privileged access to ensure continued need.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-getting-started" data-linktype="absolute-path">Start using Privileged Identity Management</a></li>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-create-roles-and-resource-roles-review" data-linktype="absolute-path">Create an access review of Azure resource and Microsoft Entra roles in PIM</a></li>
+</ul>
+<h3 id="all-microsoft-entra-privileged-role-assignments-are-managed-with-pim">All Microsoft Entra privileged role assignments are managed with PIM</h3>
+<p>Threat actors who compromise permanently assigned privileged accounts gain continuous access to high-impact directory operations. This extended access allows attackers to establish persistent backdoors, modify security configurations, and disable monitoring systems. Without time-limited access controls, compromised privileged accounts provide indefinite tenant control.</p>
+<p>Requiring eligible role assignments to be activated just-in-time, reduces the attack surface and limits attacker dwell time.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-getting-started" data-linktype="absolute-path">Use Privileged Identity Management to manage privileged Microsoft Entra roles</a></li>
+</ul>
+<h3 id="passkey-authentication-method-enabled">Passkey authentication method enabled</h3>
+<p>When passkey authentication isn't enabled in Microsoft Entra ID, organizations rely on password-based authentication methods that are vulnerable to phishing, credential theft, and replay attacks. Attackers can use stolen passwords to gain initial access, bypass traditional multifactor authentication through Adversary-in-the-Middle (AiTM) attacks, and establish persistent access through token theft.</p>
+<p>Passkeys provide phishing-resistant authentication using cryptographic proof that attackers can't phish, intercept, or replay. Enabling passkeys eliminates the foundational vulnerability that enables credential-based attack chains.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li>Learn how to <a href="/en-us/entra/identity/authentication/how-to-enable-passkey-fido2#enable-passkey-fido2-authentication-method" data-linktype="absolute-path">enable the passkey authentication method</a>.</li>
+<li>Learn how to <a href="/en-us/entra/identity/authentication/how-to-plan-prerequisites-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">plan a phishing-resistant passwordless authentication deployment</a>.</li>
+</ul>
+<h3 id="security-key-attestation-is-enforced">Security key attestation is enforced</h3>
+<p>When security key attestation isn't enforced, threat actors can exploit weak or compromised authentication hardware to establish persistent presence within organizational environments. Without attestation validation, malicious actors can register unauthorized or counterfeit FIDO2 security keys that bypass hardware-backed security controls, enabling them to perform credential stuffing attacks using fabricated authenticators that mimic legitimate security keys. This initial access lets threat actors escalate privileges by using the trusted nature of hardware authentication methods, then move laterally through the environment by registering more compromised security keys on high-privilege accounts. The lack of attestation enforcement creates a pathway for threat actors to establish command and control through persistent hardware-based authentication methods, ultimately leading to data exfiltration or system compromise while maintaining the appearance of legitimate hardware-secured authentication throughout the attack chain.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/how-to-enable-passkey-fido2#enable-passkey-fido2-authentication-method" data-linktype="absolute-path">Enable attestation enforcement through the Authentication methods policy configuration</a>.</li>
+<li><a href="/en-us/entra/identity/authentication/concept-fido2-hardware-vendor" data-linktype="absolute-path">Configure approved list of security keys by Authenticator Attestation Globally Unique Identifier (AAGUID)</a>.</li>
+</ul>
+<h3 id="privileged-accounts-have-phishing-resistant-methods-registered">Privileged accounts have phishing-resistant methods registered</h3>
+<p>When passkey authentication isn't enabled in Microsoft Entra ID, organizations rely on password-based authentication methods that are vulnerable to phishing, credential theft, and replay attacks. Attackers can use stolen passwords to gain initial access, bypass traditional multifactor authentication through Adversary-in-the-Middle (AiTM) attacks, and establish persistent access through token theft.</p>
+<p>Passkeys provide phishing-resistant authentication using cryptographic proof that attackers can't phish, intercept, or replay. Enabling passkeys eliminates the foundational vulnerability that enables credential-based attack chains.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li>Learn how to <a href="/en-us/entra/identity/authentication/how-to-enable-passkey-fido2#enable-passkey-fido2-authentication-method" data-linktype="absolute-path">enable the passkey authentication method</a>.</li>
+<li>Learn how to <a href="/en-us/entra/identity/authentication/how-to-plan-prerequisites-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">plan a phishing-resistant passwordless authentication deployment</a>.</li>
+</ul>
+<h3 id="privileged-microsoft-entra-built-in-roles-are-targeted-with-conditional-access-policies-to-enforce-phishing-resistant-methods">Privileged Microsoft Entra built-in roles are targeted with Conditional Access policies to enforce phishing-resistant methods</h3>
+<p>Without phishing-resistant authentication methods, privileged users are more vulnerable to phishing attacks. These types of attacks trick users into revealing their credentials to grant unauthorized access to attackers. If non-phishing-resistant authentication methods are used, attackers might intercept credentials and tokens, through methods like adversary-in-the-middle attacks, undermining the security of the privileged account.</p>
+<p>Once a privileged account or session is compromised due to weak authentication methods, attackers might manipulate the account to maintain long-term access, create other backdoors, or modify user permissions. Attackers can also use the compromised privileged account to escalate their access even further, potentially gaining control over more sensitive systems.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/how-to-plan-prerequisites-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">Get started with a phishing-resistant passwordless authentication deployment</a></li>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-strengths#authentication-strengths" data-linktype="absolute-path">Ensure that privileged accounts register and use phishing resistant methods</a></li>
+<li><a href="/en-us/entra/identity/conditional-access/policy-admin-phish-resistant-mfa" data-linktype="absolute-path">Deploy a Conditional Access policy to target privileged accounts and require phishing resistant credentials</a></li>
+<li><a href="/en-us/entra/identity/monitoring-health/concept-usage-insights-report#authentication-methods-activity" data-linktype="absolute-path">Monitor authentication method activity</a></li>
+</ul>
+<h3 id="conditional-access-policies-enforce-strong-authentication-for-private-apps">Conditional Access policies enforce strong authentication for private apps</h3>
+<p>When Conditional Access policies don't protect Private Access applications by requiring strong authentication, threat actors can use phishing attacks, credential stuffing, or password spraying to get user credentials and sign in to private applications with just a compromised password.</p>
+<p>Without strong authentication:</p>
+<ul>
+<li>Threat actors gain initial access to internal resources that should be protected by stronger controls.</li>
+<li>If multifactor authentication is missing or phishable methods like SMS or voice are used, adversary-in-the-middle attacks can happen where threat actors intercept authentication tokens and session cookies.</li>
+<li>Threat actors can move laterally from the initially compromised private application to other internal resources.</li>
+</ul>
+<p>Microsoft recommends enforcing phishing-resistant authentication methods such as FIDO2 security keys, Windows Hello for Business, or certificate-based authentication for access to private applications, with multifactor authentication as the minimum acceptable baseline.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-mfa-strength" data-linktype="absolute-path">Configure Conditional Access policies to require phishing-resistant authentication</a>.</li>
+</ul>
+<h3 id="application-proxy-applications-require-preauthentication-to-block-anonymous-access">Application Proxy applications require preauthentication to block anonymous access</h3>
+<p>Without Microsoft Entra preauthentication configured on Application Proxy applications, threat actors can directly reach the internal URL of published on-premises applications without first proving their identity. When you use passthrough authentication, Application Proxy forwards traffic without validating the requestor, and all authentication responsibility falls to the internal application.</p>
+<p>If you don't configure preauthentication on Application Proxy applications:</p>
+<ul>
+<li>Threat actors can access internal application endpoints without identity verification, enabling reconnaissance and exploitation of backend vulnerabilities.</li>
+<li>Conditional Access policies can't be enforced, so you can't require multifactor authentication, evaluate sign-in risk, or apply location-based restrictions.</li>
+<li>You can't integrate with Microsoft Defender for Cloud Apps for real-time session monitoring and control.</li>
+</ul>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application#add-an-on-premises-app-to-microsoft-entra-id" data-linktype="absolute-path">Configure Microsoft Entra preauthentication for Application Proxy applications</a> by changing the Pre-Authentication method from <strong>Passthrough</strong> to <strong>Microsoft Entra ID</strong>.</li>
+<li><a href="/en-us/graph/application-proxy-configure-api" data-linktype="absolute-path">Use Microsoft Graph API to programmatically update Application Proxy settings</a>.</li>
+</ul>
+<h3 id="require-password-reset-notifications-for-administrator-roles">Require password reset notifications for administrator roles</h3>
+<p>Configuring password reset notifications for administrator roles in Microsoft Entra ID enhances security by notifying privileged administrators when another administrator resets their password. This visibility helps detect unauthorized or suspicious activity that could indicate credential compromise or insider threats. Without these notifications, malicious actors could exploit elevated privileges to establish persistence, escalate access, or extract sensitive data. Proactive notifications support quick action, preserve privileged access integrity, and strengthen the overall security posture.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/concept-sspr-howitworks#notify-all-admins-when-other-admins-reset-their-passwords" data-linktype="absolute-path">Notify all admins when other admins reset their passwords</a></li>
+</ul>
+<h3 id="block-legacy-authentication-policy-is-configured">Block legacy authentication policy is configured</h3>
+<p>Legacy authentication protocols such as basic authentication for SMTP and IMAP don't support modern security features like multifactor authentication (MFA), which is crucial for protecting against unauthorized access. This lack of protection makes accounts using these protocols vulnerable to password-based attacks, and provides attackers with a means to gain initial access using stolen or guessed credentials.</p>
+<p>When an attacker successfully gains unauthorized access to credentials, they can use them to access linked services, using the weak authentication method as an entry point. Attackers who gain access through legacy authentication might make changes to Microsoft Exchange, such as configuring mail forwarding rules or changing other settings, allowing them to maintain continued access to sensitive communications.</p>
+<p>Legacy authentication also provides attackers with a consistent method to reenter a system using compromised credentials without triggering security alerts or requiring reauthentication.</p>
+<p>From there, attackers can use legacy protocols to access other systems that are accessible via the compromised account, facilitating lateral movement. Attackers using legacy protocols can blend in with legitimate user activities, making it difficult for security teams to distinguish between normal usage and malicious behavior.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-block-legacy-authentication" data-linktype="absolute-path">Deploy a Conditional Access policy to Block legacy authentication</a></li>
+</ul>
+<h3 id="temporary-access-pass-is-enabled">Temporary access pass is enabled</h3>
+<p>Without Temporary Access Pass (TAP) enabled, organizations face significant challenges in securely bootstrapping user credentials, creating a vulnerability where users rely on weaker authentication mechanisms during their initial setup. When users cannot register phishing-resistant credentials like FIDO2 security keys or Windows Hello for Business due to lack of existing strong authentication methods, they remain exposed to credential-based attacks including phishing, password spray, or similar attacks. Threat actors can exploit this registration gap by targeting users during their most vulnerable state, when they have limited authentication options available and must rely on traditional username + password combinations. This exposure enables threat actors to compromise user accounts during the critical bootstrapping phase, allowing them to intercept or manipulate the registration process for stronger authentication methods, ultimately gaining persistent access to organizational resources and potentially escalating privileges before security controls are fully established.</p>
+<p>Enable TAP and use it with security info registration to secure this potential gap in your defenses.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass#enable-the-temporary-access-pass-policy" data-linktype="absolute-path">Learn how to enable Temporary Access Pass in the Authentication methods policy</a></li>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-strength-advanced-options" data-linktype="absolute-path">Learn how to update authentication strength policies to include Temporary Access Pass</a></li>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-security-info-registration" data-linktype="absolute-path">Learn how to create a Conditional Access policy for security info registration with authentication strength enforcement</a></li>
+</ul>
+<h3 id="restrict-temporary-access-pass-to-single-use">Restrict Temporary Access Pass to Single Use</h3>
+<p>When Temporary Access Pass (TAP) is configured to allow multiple uses, threat actors who compromise the credential can reuse it repeatedly during its validity period, extending their unauthorized access window beyond the intended single bootstrapping event. This situation creates an extended opportunity for threat actors to establish persistence by registering additional strong authentication methods under the compromised account during the credential lifetime. A reusable TAP that falls into the wrong hands lets threat actors conduct reconnaissance activities across multiple sessions, gradually mapping the environment and identifying high-value targets while maintaining legitimate-looking access patterns. The compromised TAP can also serve as a reliable backdoor mechanism, allowing threat actors to maintain access even if other compromised credentials are detected and revoked, since the TAP appears as a legitimate administrative tool in security logs.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass#enable-the-temporary-access-pass-policy" data-linktype="absolute-path">Configure Temporary Access Pass for one-time use in authentication methods policy</a></li>
+</ul>
+<h3 id="migrate-from-legacy-mfa-and-sspr-policies">Migrate from legacy MFA and SSPR policies</h3>
+<p>Legacy multifactor authentication (MFA) and self-service password reset (SSPR) policies in Microsoft Entra ID manage authentication methods separately, leading to fragmented configurations and suboptimal user experience. Moreover, managing these policies independently increases administrative overhead and the risk of misconfiguration.</p>
+<p>Migrating to the combined Authentication Methods policy consolidates the management of MFA, SSPR, and passwordless authentication methods into a single policy framework. This unification allows for more granular control, enabling administrators to target specific authentication methods to user groups and enforce consistent security measures across the organization. Additionally, the unified policy supports modern authentication methods, such as FIDO2 security keys and Windows Hello for Business, enhancing the organization's security posture.</p>
+<p>Microsoft announced the deprecation of legacy MFA and SSPR policies, with a retirement date set for September 30, 2025. Organizations are advised to complete the migration to the Authentication Methods policy before this date to avoid potential disruptions and to benefit from the enhanced security and management capabilities of the unified policy.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-registration-mfa-sspr-combined" data-linktype="absolute-path">Enable combined security information registration</a></li>
+<li><a href="/en-us/entra/identity/authentication/how-to-authentication-methods-manage" data-linktype="absolute-path">How to migrate MFA and SSPR policy settings to the Authentication methods policy for Microsoft Entra ID</a></li>
+</ul>
+<h3 id="block-administrators-from-using-sspr">Block administrators from using SSPR</h3>
+<p>Self-Service Password Reset (SSPR) for administrators allows password changes to happen without strong secondary authentication factors or administrative oversight. Threat actors who compromise administrative credentials can use this capability to bypass other security controls and maintain persistent access to the environment.</p>
+<p>Once compromised, attackers can immediately reset the password to lock out legitimate administrators. They can then establish persistence, escalate privileges, and deploy malicious payloads undetected.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/concept-sspr-policy#administrator-reset-policy-differences" data-linktype="absolute-path">Disable SSPR for administrators by updating the authorization policy</a></li>
+</ul>
+<h3 id="self-service-password-reset-doesnt-use-security-questions">Self-service password reset doesn't use security questions</h3>
+<p>Allowing security questions as a self-service password reset (SSPR) method weakens the password reset process because answers are frequently guessable, reused across sites, or discoverable through open-source intelligence (OSINT). Threat actors enumerate or phish users, derive likely responses (family names, schools, and locations), and then trigger password reset flows to bypass stronger methods by exploiting the weaker knowledge-based gate. After they successfully reset a password on an account that isn't protected by multifactor authentication they can: gain valid primary credentials, establish session tokens, and laterally expand by registering more durable authentication methods, add forwarding rules, or exfiltrate sensitive data.</p>
+<p>Eliminating this method removes a weak link in the password reset process. Some organizations might have specific business reasons for leaving security questions enabled, but this isn't recommended.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-security-questions" data-linktype="absolute-path">Disable security questions in SSPR policy</a></li>
+<li><a href="/en-us/entra/identity/authentication/tutorial-enable-sspr#select-authentication-methods-and-registration-options" data-linktype="absolute-path">Select authentication methods and registration options</a></li>
+</ul>
+<h3 id="sms-and-voice-call-authentication-methods-are-disabled">SMS and Voice Call authentication methods are disabled</h3>
+<p>When weak authentication methods like SMS and voice calls remain enabled in Microsoft Entra ID, threat actors can exploit these vulnerabilities through multiple attack vectors. Initially, attackers often conduct reconnaissance to identify organizations using these weaker authentication methods through social engineering or technical scanning. Then they can execute initial access through credential stuffing attacks, password spraying, or phishing campaigns targeting user credentials.</p>
+<p>Once basic credentials are compromised, threat actors use these weaknesses in SMS and voice-based authentication. SMS messages can be intercepted through SIM swapping attacks, SS7 network vulnerabilities, or malware on mobile devices, while voice calls are susceptible to voice phishing (vishing) and call forwarding manipulation. With these weak second factors bypassed, attackers achieve persistence by registering their own authentication methods. Compromised accounts can be used to target higher-privileged users through internal phishing or social engineering, allowing attackers to escalate privileges within the organization. Finally, threat actors achieve their objectives through data exfiltration, lateral movement to critical systems, or deployment of other malicious tools, all while maintaining stealth by using legitimate authentication pathways that appear normal in security logs.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/graph/api/authenticationmethodspolicy-update?view=graph-rest-beta&amp;preserve-view=true" data-linktype="absolute-path">Deploy authentication method registration campaigns to encourage stronger methods</a></li>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-methods-manage" data-linktype="absolute-path">Disable authentication methods</a></li>
+<li><a href="/en-us/entra/identity/authentication/howto-mfa-mfasettings" data-linktype="absolute-path">Disable phone-based methods in legacy MFA settings</a></li>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-strength-how-it-works" data-linktype="absolute-path">Deploy Conditional Access policies using authentication strength</a></li>
+</ul>
+<h3 id="turn-off-seamless-sso-if-there-is-no-usage">Turn off Seamless SSO if there is no usage</h3>
+<p>Microsoft Entra seamless single sign-on (Seamless SSO) is a legacy authentication feature designed to provide passwordless access for domain-joined devices that are not hybrid Microsoft Entra ID joined. Seamless SSO relies on Kerberos authentication and is primarily beneficial for older operating systems like Windows 7 and Windows 8.1, which do not support Primary Refresh Tokens (PRT). If these legacy systems are no longer present in the environment, continuing to use Seamless SSO introduces unnecessary complexity and potential security exposure. Threat actors could exploit misconfigured or stale Kerberos tickets, or compromise the <code>AZUREADSSOACC</code> computer account in Active Directory, which holds the Kerberos decryption key used by Microsoft Entra ID. Once compromised, attackers could impersonate users, bypass modern authentication controls, and gain unauthorized access to cloud resources. Disabling Seamless SSO in environments where it is no longer needed reduces the attack surface and enforces the use of modern, token-based authentication mechanisms that offer stronger protections.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/hybrid/connect/how-to-connect-sso-how-it-works" data-linktype="absolute-path">Review how Seamless SSO works</a></li>
+<li><a href="/en-us/entra/identity/hybrid/connect/how-to-connect-sso-faq#how-can-i-disable-seamless-sso-" data-linktype="absolute-path">Disable Seamless SSO</a></li>
+<li><a href="/en-us/entra/identity/devices/manage-stale-devices" data-linktype="absolute-path">Clean up stale devices in Microsoft Entra ID</a></li>
+</ul>
+<h3 id="secure-the-mfa-registration-my-security-info-page">Secure the MFA registration (My Security Info) page</h3>
+<p>Without Conditional Access policies protecting security information registration, threat actors can exploit unprotected registration flows to compromise authentication methods. When users register multifactor authentication and self-service password reset methods without proper controls, threat actors can intercept these registration sessions through adversary-in-the-middle attacks or exploit unmanaged devices accessing registration from untrusted locations. Once threat actors gain access to an unprotected registration flow, they can register their own authentication methods, effectively hijacking the target's authentication profile. The threat actors can bypass security controls and potentially escalate privileges throughout the environment because they can maintain persistent access by controlling the MFA methods. The compromised authentication methods then become the foundation for lateral movement as threat actors can authenticate as the legitimate user across multiple services and applications.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-security-info-registration" data-linktype="absolute-path">Deploy a Conditional Access policy for security info registration</a></li>
+<li><a href="/en-us/entra/identity/conditional-access/concept-assignment-network" data-linktype="absolute-path">Configure known network locations</a></li>
+<li><a href="/en-us/entra/identity/authentication/howto-registration-mfa-sspr-combined" data-linktype="absolute-path">Enable combined security info registration</a></li>
+</ul>
+<h3 id="use-cloud-authentication">Use cloud authentication</h3>
+<p>An on-premises federation server introduces a critical attack surface by serving as a central authentication point for cloud applications. Threat actors often gain a foothold by compromising a privileged user such as a help desk representative or an operations engineer through attacks like phishing, credential stuffing, or exploiting weak passwords. They might also target unpatched vulnerabilities in infrastructure, use remote code execution exploits, attack the Kerberos protocol, or use pass-the-hash attacks to escalate privileges. Misconfigured remote access tools like remote desktop protocol (RDP), virtual private network (VPN), or jump servers provide other entry points, while supply chain compromises or malicious insiders further increase exposure. Once inside, threat actors can manipulate authentication flows, forge security tokens to impersonate any user, and pivot into cloud environments. Establishing persistence, they can disable security logs, evade detection, and exfiltrate sensitive data.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication" data-linktype="absolute-path">Migrate from federation to cloud authentication like Microsoft Entra Password hash synchronization (PHS)</a>.</li>
+</ul>
+<h3 id="all-users-are-required-to-register-for-mfa">All users are required to register for MFA</h3>
+<p>Require multifactor authentication (MFA) registration for all users. Based on studies, your account is more than 99% less likely to be compromised if you're using MFA. Even if you don't require MFA all the time, this policy ensures your users are ready when it's needed.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/id-protection/howto-identity-protection-configure-mfa-policy" data-linktype="absolute-path">Configure the multifactor authentication registration policy</a></li>
+</ul>
+<h3 id="users-have-strong-authentication-methods-configured">Users have strong authentication methods configured</h3>
+<p>Attackers might gain access if multifactor authentication (MFA) isn't universally enforced or if there are exceptions in place. Attackers might gain access by exploiting vulnerabilities of weaker MFA methods like SMS and phone calls through social engineering techniques. These techniques might include SIM swapping or phishing, to intercept authentication codes.</p>
+<p>Attackers might use these accounts as entry points into the tenant. By using intercepted user sessions, attackers can disguise their activities as legitimate user actions, evade detection, and continue their attack without raising suspicion. From there, they might attempt to manipulate MFA settings to establish persistence, plan, and execute further attacks based on the privileges of compromised accounts.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-mfa-getstarted" data-linktype="absolute-path">Deploy multifactor authentication</a></li>
+<li><a href="/en-us/entra/identity/authentication/how-to-plan-prerequisites-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">Get started with a phishing-resistant passwordless authentication deployment</a></li>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-mfa-strength" data-linktype="absolute-path">Deploy a Conditional Access policy to require phishing-resistant MFA for all users</a></li>
+<li><a href="/en-us/entra/identity/monitoring-health/concept-usage-insights-report?tabs=microsoft-entra-admin-center#authentication-methods-activity" data-linktype="absolute-path">Review authentication methods activity</a></li>
+</ul>
+<h3 id="reduce-the-user-visible-password-surface-area">Reduce the user-visible password surface area</h3>
+<p>Organizations with extensive user-facing password surfaces expose multiple entry points for credential-based attacks. Threat actors often begin with credential stuffing using compromised credentials from data breaches, followed by password spraying to test common passwords across multiple accounts. Once initial access is gained, they conduct credential discovery by examining browser password stores, cached credentials in memory, and credential managers to harvest additional authentication materials. These stolen credentials enable lateral movement to more systems and applications, often escalating privileges by targeting administrative accounts that still rely on password authentication.</p>
+<p>Without passwordless methods like Windows Hello for Business, FIDO2 security keys, and Microsoft Authenticator deployed broadly, every password prompt is an opportunity for interception and exploitation. Reducing the password surface area limits these attack vectors and reduces the overall exposure to credential-based threats.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/how-to-plan-prerequisites-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">Plan a phishing-resistant passwordless authentication deployment</a>.</li>
+<li><a href="/en-us/entra/identity/authentication/how-to-enable-passkey-fido2" data-linktype="absolute-path">Enable passkeys (FIDO2)</a>.</li>
+<li><a href="/en-us/windows/security/identity-protection/hello-for-business/" data-linktype="absolute-path">Configure Windows Hello for Business</a>.</li>
+</ul>
+<h3 id="user-sign-in-activity-uses-token-protection">User sign-in activity uses token protection</h3>
+<p>A threat actor can intercept or extract authentication tokens from memory, local storage on a legitimate device, or by inspecting network traffic. The attacker might replay those tokens to bypass authentication controls on users and devices, get unauthorized access to sensitive data, or run further attacks. Because these tokens are valid and time bound, traditional anomaly detection often fails to flag the activity, which might allow sustained access until the token expires or is revoked.</p>
+<p>Token protection, also called token binding, helps prevent token theft by making sure a token is usable only from the intended device. Token protection uses cryptography so that without the client device key, no one can use the token.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/concept-token-protection" data-linktype="absolute-path">Deploy a Conditional Access policy to require token protection</a></li>
+</ul>
+<h3 id="token-protection-policies-are-configured">Token protection policies are configured</h3>
+<p>Without the Token Protection Conditional Access policy, threat actors who steal sign-in session tokens can replay them from any device to gain unauthorized access to resources. Token theft allows attackers to bypass authentication entirely because the stolen token is already a valid proof of identity. This access vector enables lateral movement, privilege escalation, and data exfiltration without triggering reauthentication challenges.</p>
+<p>Token protection in Microsoft Entra ID binds sign-in session tokens to the device where they were originally issued, rendering stolen tokens unusable on attacker-controlled devices. Configuring the Conditional Access Token Protection policy for Windows and Apple platforms ensures that sign-in session tokens for critical services like SharePoint Online and Exchange Online can't be replayed from unauthorized endpoints.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/concept-token-protection#create-a-conditional-access-policy" data-linktype="absolute-path">Configure token protection in Conditional Access</a>.</li>
+</ul>
+<h3 id="all-user-sign-in-activity-uses-phishing-resistant-authentication-methods">All user sign-in activity uses phishing-resistant authentication methods</h3>
+<p>Phishing-resistant authentication methods like passkeys and FIDO2 security keys provide the strongest protection against credential theft and sophisticated phishing attacks. Traditional MFA methods remain vulnerable to adversary-in-the-middle attacks and social engineering. Enforcing phishing-resistant methods for all users through Conditional Access policies helps prevent unauthorized access even when attackers attempt to intercept authentication flows.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-mfa-strength" data-linktype="absolute-path">Configure Conditional Access for all users with MFA strength</a></li>
+<li><a href="/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication" data-linktype="absolute-path">Deploy phishing-resistant passwordless authentication</a></li>
+</ul>
+<h3 id="all-sign-in-activity-comes-from-managed-devices">All sign-in activity comes from managed devices</h3>
+<p>Requiring sign-ins from managed devices ensures that users access organizational resources only from devices that meet your security and compliance requirements. Unmanaged devices lack organizational security controls and endpoint protection, creating potential entry points for attackers. Using Conditional Access to require compliant or Microsoft Entra hybrid joined devices helps protect against credential theft and unauthorized access from untrusted endpoints.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-device-compliance" data-linktype="absolute-path">Require compliant or hybrid joined devices with Conditional Access</a></li>
+<li><a href="/en-us/mem/intune/protect/device-compliance-get-started" data-linktype="absolute-path">Configure device compliance policies in Microsoft Intune</a></li>
+</ul>
+<h3 id="security-key-authentication-method-enabled">Security key authentication method enabled</h3>
+<p>FIDO2 security keys provide hardware-backed, phishing-resistant authentication that protects against credential theft and unauthorized access. Security keys use cryptographic proof of identity bound to a specific device, making credentials impossible to replicate or phish. Enabling this authentication method allows users to register security keys for strong passwordless authentication.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/how-to-enable-passkey-fido2#enable-passkey-fido2-authentication-method" data-linktype="absolute-path">Enable FIDO2 security key authentication method</a></li>
+<li><a href="/en-us/entra/identity/authentication/concept-authentication-methods-manage" data-linktype="absolute-path">Manage authentication methods</a></li>
+</ul>
+<h3 id="privileged-roles-arent-assigned-to-stale-identities">Privileged roles aren't assigned to stale identities</h3>
+<p>Privileged roles should not remain assigned to identities that show no recent sign-in activity. Stale accounts with administrative privileges are attractive targets for attackers because they can be compromised without triggering behavioral analytics alerts. Regularly reviewing and removing privileged role assignments from inactive identities reduces the risk of credential-based attacks and helps maintain least-privilege access.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-create-roles-and-resource-roles-review" data-linktype="absolute-path">Review privileged role assignments using access reviews</a></li>
+<li><a href="/en-us/entra/id-governance/privileged-identity-management/pim-resource-roles-assign-roles#update-or-remove-an-existing-role-assignment" data-linktype="absolute-path">Remove privileged role assignments from inactive identities</a></li>
+<li><a href="/en-us/entra/id-governance/access-reviews-overview" data-linktype="absolute-path">Configure automated access reviews for privileged roles</a></li>
+</ul>
+<h3 id="restrict-device-code-flow">Restrict device code flow</h3>
+<p>Device code flow is a cross-device authentication flow designed for input-constrained devices. It can be exploited in phishing attacks, where an attacker initiates the flow and tricks a user into completing it on their device, thereby sending the user's tokens to the attacker. Given the security risks and the infrequent legitimate use of device code flow, you should enable a Conditional Access policy to block this flow by default.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-block-authentication-flows#device-code-flow-policies" data-linktype="absolute-path">Deploy a Conditional Access policy to block device code flow</a>.</li>
+</ul>
+<h3 id="authentication-transfer-is-blocked">Authentication transfer is blocked</h3>
+<p>Blocking authentication transfer in Microsoft Entra ID is a critical security control. It helps protect against token theft and replay attacks by preventing the use of device tokens to silently authenticate on other devices or browsers. When authentication transfer is enabled, a threat actor who gains access to one device can access resources to nonapproved devices, bypassing standard authentication and device compliance checks. When administrators block this flow, organizations can ensure that each authentication request must originate from the original device, maintaining the integrity of the device compliance and user session context.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-block-authentication-flows#authentication-transfer-policies" data-linktype="absolute-path">Deploy a Conditional Access policy to block authentication transfer</a></li>
+</ul>
+<h3 id="microsoft-authenticator-app-shows-sign-in-context">Microsoft Authenticator app shows sign-in context</h3>
+<p>Without sign-in context, threat actors can exploit authentication fatigue by flooding users with push notifications, increasing the chance that a user accidentally approves a malicious request. When users get generic push notifications without the application name or geographic location, they don't have the information they need to make informed approval decisions. This lack of context makes users vulnerable to social engineering attacks, especially when threat actors time their requests during periods of legitimate user activity. This vulnerability is especially dangerous when threat actors gain initial access through credential harvesting or password spraying attacks and then try to establish persistence by approving multifactor authentication (MFA) requests from unexpected applications or locations. Without contextual information, users can't detect unusual sign-in attempts, allowing threat actors to maintain access and escalate privileges by moving laterally through systems after bypassing the initial authentication barrier. Without application and location context, security teams also lose valuable telemetry for detecting suspicious authentication patterns that can indicate ongoing compromise or reconnaissance activities.</p>
+<p><strong>Remediation action</strong>
+Give users the context they need to make informed approval decisions. Configure Microsoft Authenticator notifications by setting the Authentication methods policy to include the application name and geographic location.</p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/how-to-mfa-additional-context" data-linktype="absolute-path">Use additional context in Authenticator notifications - Authentication methods policy</a></li>
+</ul>
+<h3 id="microsoft-authenticator-app-report-suspicious-activity-setting-is-enabled">Microsoft Authenticator app report suspicious activity setting is enabled</h3>
+<p>Threat actors increasingly rely on prompt bombing and real-time phishing proxies to coerce or trick users into approving fraudulent multifactor authentication (MFA) challenges. Without the Microsoft Authenticator app's <strong>Report suspicious activity</strong> capability enabled, an attacker can iterate until a fatigued user accepts. This type of attack can lead to privilege escalation, persistence, lateral movement into sensitive workloads, data exfiltration, or destructive actions.</p>
+<p>When reporting is enabled for all users, any unexpected push or phone prompt can be actively flagged, immediately elevating the user to high user risk and generating a high-fidelity user risk detection (userReportedSuspiciousActivity) that risk-based Conditional Access policies or other response automation can use to block or require secure remediation.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-mfa-mfasettings#report-suspicious-activity" data-linktype="absolute-path">Enable the report suspicious activity setting in the Microsoft Authenticator app</a></li>
+</ul>
+<h3 id="password-expiration-is-disabled">Password expiration is disabled</h3>
+<p>When password expiration policies remain enabled, threat actors can exploit the predictable password rotation patterns that users typically follow when forced to change passwords regularly. Users frequently create weaker passwords by making minimal modifications to existing ones, such as incrementing numbers or adding sequential characters. Threat actors can easily anticipate and exploit these types of changes through credential stuffing attacks or targeted password spraying campaigns. These predictable patterns enable threat actors to establish persistence through:</p>
+<ul>
+<li>Compromised credentials</li>
+<li>Escalated privileges by targeting administrative accounts with weak rotated passwords</li>
+<li>Maintaining long-term access by predicting future password variations</li>
+</ul>
+<p>Research shows that users create weaker, more predictable passwords when they are forced to expire. These predictable passwords are easier for experienced attackers to crack, as they often make simple modifications to existing passwords rather than creating entirely new, strong passwords. Additionally, when users are required to frequently change passwords, they might resort to insecure practices such as writing down passwords or storing them in easily accessible locations, creating more attack vectors for threat actors to exploit during physical reconnaissance or social engineering campaigns.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/microsoft-365/admin/manage/set-password-expiration-policy" data-linktype="absolute-path">Set the password expiration policy for your organization</a>.
+<ul>
+<li>Sign in to the <a href="https://admin.microsoft.com/" data-linktype="external">Microsoft 365 admin center</a>. Go to <strong>Settings</strong> &gt; <strong>Org Settings</strong> &gt;** Security &amp; Privacy** &gt; <strong>Password expiration policy</strong>. Ensure the <strong>Set passwords to never expire</strong> setting is checked.</li>
+</ul>
+</li>
+<li><a href="/en-us/graph/api/domain-update?view=graph-rest-1.0&amp;preserve-view=true" data-linktype="absolute-path">Disable password expiration using Microsoft Graph</a>.</li>
+<li><a href="/en-us/microsoft-365/admin/add-users/set-password-to-never-expire" data-linktype="absolute-path">Set individual user passwords to never expire using Microsoft Graph PowerShell</a>
+<ul>
+<li><code>Update-MgUser -UserId &lt;UserID&gt; -PasswordPolicies DisablePasswordExpiration</code></li>
+</ul>
+</li>
+</ul>
+<h3 id="smart-lockout-threshold-set-to-10-or-less">Smart lockout threshold set to 10 or less</h3>
+<p>When the smart lockout threshold is set to more than 10, threat actors can exploit the configuration to conduct reconnaissance, identify valid user accounts without triggering lockout protections, and establish initial access without detection. Once attackers gain initial access, they can move laterally through the environment by using the compromised account to access resources and escalate privileges.</p>
+<p>Smart lockout helps lock out bad actors who try to guess your users' passwords or use brute force methods to get in. Smart lockout recognizes sign-ins that come from valid users and treats them differently than ones of attackers and other unknown sources. A threshold of more than 10 provides insufficient protection against automated password spray attacks, making it easier for threat actors to compromise accounts while evading detection mechanisms.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-password-smart-lockout" data-linktype="absolute-path">Set Microsoft Entra smart lockout threshold to 10 or less</a>.</li>
+</ul>
+<h3 id="smart-lockout-duration-is-set-to-a-minimum-of-60">Smart lockout duration is set to a minimum of 60</h3>
+<p>When Smart Lockout duration is configured below the default 60 seconds, threat actors can exploit shortened lockout periods to conduct password spray and credential stuffing attacks more effectively. Reduced lockout windows allow attackers to resume authentication attempts more rapidly, increasing their success probability while potentially evading detection systems that rely on longer observation periods.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/howto-password-smart-lockout#manage-microsoft-entra-smart-lockout-values" data-linktype="absolute-path">Set Smart Lockout duration to 60 seconds or higher</a></li>
+</ul>
+<h3 id="add-organizational-terms-to-the-banned-password-list">Add organizational terms to the banned password list</h3>
+<p>Organizations that don't populate and enforce the custom banned password list expose themselves to a systematic attack chain where threat actors exploit predictable organizational password patterns. These threat actors typically start with reconnaissance phases, where they gather open-source intelligence (OSINT) from websites, social media, and public records to identify likely password components. With this knowledge, they launch password spray attacks that test organization-specific password variations across multiple user accounts, staying under lockout thresholds to avoid detection. Without the protection the custom banned password list offers, employees often add familiar organizational terms to their passwords, like locations, product names, and industry terms, creating consistent attack vectors.</p>
+<p>The custom banned password list helps organizations plug this critical gap to prevent easily guessed passwords that could lead to initial access and subsequent lateral movement within the environment.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/authentication/tutorial-configure-custom-password-protection" data-linktype="absolute-path">Learn how to enable custom banned password protection and add organizational terms</a></li>
+</ul>
+<h3 id="require-multifactor-authentication-for-device-join-and-device-registration-using-user-action">Require multifactor authentication for device join and device registration using user action</h3>
+<p>Threat actors can exploit the lack of multifactor authentication during new device registration. Once authenticated, they can register rogue devices, establish persistence, and circumvent security controls tied to trusted endpoints. This foothold enables attackers to exfiltrate sensitive data, deploy malicious applications, or move laterally, depending on the permissions of the accounts being used by the attacker. Without MFA enforcement, risk escalates as adversaries can continuously reauthenticate, evade detection, and execute objectives.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-all-users-device-registration" data-linktype="absolute-path">Deploy a Conditional Access policy to require multifactor authentication for device registration</a>.</li>
+</ul>
+<h3 id="local-admin-password-solution-is-deployed">Local Admin Password Solution is deployed</h3>
+<p>Without Local Admin Password Solution (LAPS) deployed, threat actors exploit static local administrator passwords to establish initial access. After threat actors compromise a single device with a shared local administrator credential, they can move laterally across the environment and authenticate to other systems sharing the same password. Compromised local administrator access gives threat actors system-level privileges, which lets them accomplish a wide range of malicious activities, including:</p>
+<ul>
+<li>Disable security controls</li>
+<li>Install persistent backdoors</li>
+<li>Exfiltrate sensitive data</li>
+<li>Establish command and control channels</li>
+</ul>
+<p>The automated password rotation and centralized management of LAPS closes this security gap and adds controls to help manage who has access to these critical accounts. Without solutions like LAPS, you can't detect or respond to unauthorized use of local administrator accounts, giving threat actors extended dwell time to achieve their objectives while remaining undetected.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/devices/howto-manage-local-admin-passwords" data-linktype="absolute-path">Configure Windows Local Administrator Password Solution</a>.</li>
+</ul>
+<h3 id="entra-connect-sync-is-configured-with-service-principal-credentials">Entra Connect Sync is configured with Service Principal Credentials</h3>
+<p>Microsoft Entra Connect Sync using user accounts instead of service principals creates security vulnerabilities. Legacy user account authentication with passwords is more susceptible to credential theft and password attacks than service principal authentication with certificates. Compromised connector accounts allow threat actors to manipulate identity synchronization, create backdoor accounts, escalate privileges, or disrupt hybrid identity infrastructure.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/hybrid/connect/authenticate-application-id?tabs=default#onboard-to-application-based-authentication" data-linktype="absolute-path">Configure service principal authentication for Entra Connect</a></li>
+<li><a href="/en-us/entra/identity/hybrid/connect/authenticate-application-id?tabs=default#remove-a-legacy-service-account" data-linktype="absolute-path">Remove legacy Directory Synchronization Accounts</a></li>
+</ul>
+<h3 id="directory-sync-account-is-locked-down-to-specific-named-location">Directory sync account is locked down to specific named location</h3>
+<p>Directory synchronization accounts are highly privileged service accounts that facilitate identity synchronization between on-premises Active Directory and Microsoft Entra ID. Without location-based access controls, threat actors who compromise these accounts can synchronize malicious changes from any location, including unauthorized networks or geographic regions.</p>
+<p>Once a directory sync account is compromised, threat actors can:</p>
+<ul>
+<li>Manipulate identity synchronization processes</li>
+<li>Create unauthorized user accounts</li>
+<li>Escalate privileges of existing accounts</li>
+<li>Persist access by modifying synchronization rules</li>
+</ul>
+<p>Unrestricted network access allows threat actors to operate remotely from compromised infrastructure, making detection harder while maintaining long-term access to the hybrid identity environment. Restricting these accounts to trusted named locations through Conditional Access policies limits the attack surface by ensuring synchronization operations only occur from authorized network locations.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/conditional-access/policy-block-by-location" data-linktype="absolute-path">Block access by location with Conditional Access</a>.</li>
+</ul>
+<h3 id="no-usage-of-adal-in-the-tenant">No usage of ADAL in the tenant</h3>
+<p>Microsoft ended support and security fixes for ADAL on June 30, 2023. Continued ADAL usage bypasses modern security protections available only in MSAL, including Conditional Access enforcement, Continuous Access Evaluation (CAE), and advanced token protection. ADAL applications create security vulnerabilities by using weaker legacy authentication patterns, often calling deprecated Azure AD Graph endpoints, and preventing adoption of hardened authentication flows that could mitigate future security advisories.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity-platform/msal-migration" data-linktype="absolute-path">Migrate applications to the Microsoft Authentication Library (MSAL)</a></li>
+</ul>
+<h3 id="block-legacy-azure-ad-powershell-module">Block legacy Azure AD PowerShell module</h3>
+<p>Threat actors frequently target legacy management interfaces such as the Azure AD PowerShell module (AzureAD and AzureADPreview), which don't support modern authentication, Conditional Access enforcement, or advanced audit logging. Continued use of these modules exposes the environment to risks including weak authentication, bypass of security controls, and incomplete visibility into administrative actions. Attackers can exploit these weaknesses to gain unauthorized access, escalate privileges, and perform malicious changes.</p>
+<p>Block the Azure AD PowerShell module (appID: 00001111-aaaa-2222-bbbb-3333cccc4444) and enforce the use of Microsoft Graph PowerShell or Microsoft Entra PowerShell to ensure that only secure, supported, and auditable management channels are available, which closes critical gaps in the attack chain.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal" data-linktype="absolute-path">Disable user sign-in for application</a></li>
+</ul>
+<h3 id="enable-microsoft-entra-id-security-defaults-for-free-tenants">Enable Microsoft Entra ID security defaults for free tenants</h3>
+<p>Enabling security defaults in Microsoft Entra is essential for organizations with Microsoft Entra Free licenses to protect against identity-related attacks. These attacks can lead to unauthorized access, financial loss, and reputational damage. Security defaults require all users to register for multifactor authentication (MFA), ensure administrators use MFA, and block legacy authentication protocols. This significantly reduces the risk of successful attacks, as more than 99% of common identity-related attacks are stopped by using MFA and blocking legacy authentication. Security defaults offer baseline protection at no extra cost, making them accessible for all organizations.</p>
+<p><strong>Remediation action</strong></p>
+<ul>
+<li><a href="/en-us/entra/fundamentals/security-defaults#enabling-security-defaults" data-linktype="absolute-path">Enable security defaults in Microsoft Entra ID</a></li>
+</ul>
+</div>
+					
+		<div
+			id="ms--inline-notifications"
+			class="margin-block-xs"
+			data-bi-name="inline-notification"
+		></div>
+	 
+		<div
+			id="assertive-live-region"
+			role="alert"
+			aria-live="assertive"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+		<div
+			id="polite-live-region"
+			role="status"
+			aria-live="polite"
+			class="visually-hidden"
+			aria-relevant="additions"
+			aria-atomic="true"
+		></div>
+	
+					
+		<!-- feedback section -->
+		<section
+			id="site-user-feedback-footer"
+			class="font-size-sm margin-top-md display-none-print display-none-desktop"
+			data-test-id="site-user-feedback-footer"
+			data-bi-name="site-feedback-section"
+		>
+			<hr class="hr" />
+			<h2 id="ms--feedback" class="title is-3">Feedback</h2>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="buttons">
+					<button
+						class="thumb-rating-button like button button-primary button-sm"
+						data-test-id="footer-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+						<span>Yes</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike button button-primary button-sm"
+						id="standard-rating-no-button"
+						hidden
+						data-test-id="footer-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+						<span>No</span>
+					</button>
+					<details
+						class="popover popover-top"
+						id="mobile-help-popover"
+						data-test-id="footer-feedback-popover"
+					>
+						<summary
+							class="thumb-rating-button dislike button button-primary button-sm"
+							data-test-id="details-footer-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+							<span>No</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading"
+							aria-describedby="popover-description"
+						>
+							<p id="popover-heading" class="font-size-lg margin-bottom-xxs font-weight-semibold">
+								Need help with this topic?
+							</p>
+							<p id="popover-description" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+		<!-- end feedback section -->
+	
+				</div>
+				
+		<div id="ms--additional-resources-mobile" class="display-none-print">
+			<hr class="hr" hidden />
+			<h2 id="ms--additional-resources-mobile-heading" class="title is-3" hidden>
+				Additional resources
+			</h2>
+			
+		<section
+			id="right-rail-recommendations-mobile"
+			class=""
+			data-bi-name="recommendations"
+			hidden
+		></section>
+	 
+		<section
+			id="right-rail-training-mobile"
+			class=""
+			data-bi-name="learning-resource-card"
+			hidden
+		></section>
+	 
+		<section
+			id="right-rail-events-mobile"
+			class=""
+			data-bi-name="events-card"
+			hidden
+		></section>
+	
+		</div>
+	 
+		<div
+			id="article-metadata-footer"
+			data-bi-name="article-metadata-footer"
+			data-test-id="article-metadata-footer"
+			class="page-metadata-container"
+		>
+			<hr class="hr" />
+			<ul class="metadata page-metadata" data-bi-name="page info" lang="en-us" dir="ltr">
+				<li class="visibility-hidden-visual-diff">
+			<span class="badge badge-sm text-wrap-pretty">
+				<span>Last updated on <local-time format="twoDigitNumeric"
+		datetime="2026-01-28T23:07:00.000Z"
+		data-article-date-source="calculated"
+		class="is-invisible"
+	>
+		2026-01-28
+	</local-time></span>
+			</span>
+		</li>
+			</ul>
+		</div>
+	
+			</div>
+		
+				</main>
+				<aside
+					id="layout-body-aside"
+					class="layout-body-aside  "
+					data-bi-name="aside"
+					aria-label="Additional resources"
+			  >
+					
+		<div
+			id="ms--additional-resources"
+			class="right-container padding-sm display-none display-block-desktop height-full"
+			data-bi-name="pageactions"
+		>
+			<div id="affixed-right-container" data-bi-name="right-column">
+				
+		<nav
+			id="side-doc-outline"
+			class="doc-outline border-bottom padding-bottom-xs margin-bottom-xs scrollbar-width-thin"
+			data-bi-name="intopic toc"
+			aria-label="In this article"
+		>
+			<h3>In this article</h3>
+		</nav>
+	
+				<!-- Feedback -->
+				
+		<section
+			id="ms--site-user-feedback-right-rail"
+			class="font-size-sm display-none-print"
+			data-test-id="site-user-feedback-right-rail"
+			data-bi-name="site-feedback-right-rail"
+		>
+			<div class="display-flex flex-wrap-wrap align-items-center">
+				<p class="font-weight-semibold margin-xxs margin-left-none">
+					Was this page helpful?
+				</p>
+				<div class="display-flex flex-wrap-nowrap">
+					<button
+						class="thumb-rating-button like inner-focus"
+						data-test-id="right-rail-rating-yes"
+						data-binary-rating-response="rating-yes"
+						type="button"
+						title="This article is helpful"
+						aria-label="This article is helpful"
+						data-bi-name="button-rating-yes"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-like"></span>
+						</span>
+					</button>
+					<button
+						class="thumb-rating-button dislike inner-focus"
+						id="right-rail-no-button"
+						hidden
+						data-test-id="right-rail-rating-no"
+						data-binary-rating-response="rating-no"
+						type="button"
+						title="This article is not helpful"
+						aria-label="This article is not helpful"
+						data-bi-name="button-rating-no"
+						aria-pressed="false"
+					>
+						<span class="icon" aria-hidden="true">
+							<span class="docon docon-dislike"></span>
+						</span>
+					</button>
+					<details class="popover popover-right" id="help-popover" data-test-id="feedback-popover">
+						<summary
+							tabindex="0"
+							class="thumb-rating-button dislike inner-focus"
+							data-test-id="details-right-rail-rating-no"
+							data-binary-rating-response="rating-no"
+							title="This article is not helpful"
+							aria-label="This article is not helpful"
+							data-bi-name="button-rating-no"
+							aria-pressed="false"
+							data-bi-an="feedback-unhelpful-popover"
+						>
+							<span class="icon" aria-hidden="true">
+								<span class="docon docon-dislike"></span>
+							</span>
+						</summary>
+						<div
+							class="popover-content width-200 width-300-tablet"
+							role="dialog"
+							aria-labelledby="popover-heading-right-rail"
+							aria-describedby="popover-description-right-rail"
+						>
+							<p
+								id="popover-heading-right-rail"
+								class="font-size-lg margin-bottom-xxs font-weight-semibold"
+							>
+								Need help with this topic?
+							</p>
+							<p id="popover-description-right-rail" class="font-size-sm margin-bottom-xs">
+								Want to try using Ask Learn to clarify or guide you through this topic?
+							</p>
+							
+		<div class="buttons flex-direction-row flex-wrap justify-content-center gap-xxs">
+			<div>
+		<button
+			class="button button-sm border inner-focus display-none margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-test-id="ask-learn-assistant-modal-entry-mobile-feedback"
+			data-ask-learn-modal-entry-feedback
+			data-bi-an=feedback-unhelpful-popover
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-label="Ask Learn"
+			hidden
+		>
+			<span class="icon" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+		</button>
+		<button
+			class="button button-sm display-inline-flex display-none-desktop flex-shrink-0 margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-modal-entry-tablet-feedback"
+			data-ask-learn-modal-entry-feedback
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+		<button
+			class="button button-sm display-none flex-shrink-0 display-inline-flex-desktop margin-right-xxs border-color-ask-learn margin-right-xxs"
+			data-bi-name="ask-learn-assistant-entry-troubleshoot"
+			data-bi-an=feedback-unhelpful-popover
+			data-test-id="ask-learn-assistant-flyout-entry-feedback"
+			data-ask-learn-flyout-entry-show-only
+			data-flyout-button="toggle"
+			type="button"
+			style="min-width: max-content;"
+			aria-expanded="false"
+			aria-controls="ask-learn-flyout"
+			hidden
+		>
+			<span class="icon font-size-lg" aria-hidden="true">
+				<span class="docon docon-chat-sparkle-fill gradient-ask-learn-logo"></span>
+			</span>
+			<span>Ask Learn</span>
+		</button>
+	</div>
+			<button
+				type="button"
+				class="button button-sm margin-right-xxs"
+				data-help-option="suggest-fix"
+				data-bi-name="feedback-suggest"
+				data-bi-an="feedback-unhelpful-popover"
+				data-test-id="suggest-fix"
+			>
+				<span class="icon" aria-hidden="true">
+					<span class="docon docon-feedback"></span>
+				</span>
+				<span> Suggest a fix? </span>
+			</button>
+		</div>
+	
+						</div>
+					</details>
+				</div>
+			</div>
+		</section>
+	
+			</div>
+		</div>
+	
+			  </aside> <section
+					id="layout-body-flyout"
+					class="layout-body-flyout "
+					data-bi-name="flyout"
+			  >
+					 <div
+	class="height-full border-left background-color-body-medium"
+	id="ask-learn-flyout"
+></div>
+			  </section> <div class="layout-body-footer " data-bi-name="layout-footer">
+		<footer
+			id="footer"
+			data-test-id="footer"
+			data-bi-name="footer"
+			class="footer-layout padding-xs padding-sm-desktop has-default-focus border-top"
+			role="contentinfo"
+		>
+			<div class="display-flex gap-xs flex-wrap-wrap is-full-height padding-right-lg-desktop">
+				
+		<a
+			data-mscc-ic="false"
+			href="#"
+			data-bi-name="select-locale"
+			class="locale-selector-link flex-shrink-0 button button-sm button-clear external-link-indicator"
+			id=""
+			title=""
+			><span class="icon" aria-hidden="true"
+				><span class="docon docon-world"></span></span
+			><span class="local-selector-link-text">en-us</span></a
+		>
+	 <div class="ccpa-privacy-link" data-ccpa-privacy-link hidden>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://aka.ms/yourcaliforniaprivacychoices"
+			data-bi-name="your-privacy-choices"
+			class="button button-sm button-clear flex-shrink-0 external-link-indicator"
+			id=""
+			title=""
+			>
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			viewBox="0 0 30 14"
+			xml:space="preserve"
+			height="16"
+			width="43"
+			aria-hidden="true"
+			focusable="false"
+		>
+			<path
+				d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"
+			></path>
+			<path
+				d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z"
+				style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"
+			></path>
+			<path
+				d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z"
+				style="fill:#fff"
+			></path>
+			<path
+				d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z"
+				style="fill:#06f"
+			></path>
+		</svg>
+	
+			<span>Your Privacy Choices</span></a
+		>
+	
+	</div>
+				<div class="flex-shrink-0">
+		<div class="dropdown has-caret-up">
+			<button
+				data-test-id="theme-selector-button"
+				class="dropdown-trigger button button-clear button-sm inner-focus theme-dropdown-trigger"
+				aria-controls="{{ themeMenuId }}"
+				aria-haspopup="true"
+				aria-expanded="false"
+				data-bi-name="theme"
+			>
+				<span class="icon" aria-hidden="true"><span class="docon docon-sun"></span></span>
+				<span>Theme</span>
+				<span class="icon expanded-indicator" aria-hidden="true">
+					<span class="docon docon-chevron-down-light"></span>
+				</span>
+			</button>
+			<div class="dropdown-menu" id="{{ themeMenuId }}" role="menu">
+				<ul class="theme-selector padding-xxs" data-test-id="theme-dropdown-menu" role="none">
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="light"
+							tabindex="-1"
+						>
+							<span class="theme-light margin-right-xxs">
+								<span
+									class="theme-selector-icon border display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Light </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="dark"
+							tabindex="-1"
+						>
+							<span class="theme-dark margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> Dark </span>
+						</button>
+					</li>
+					<li class="theme display-block" role="none">
+						<button
+							class="button button-clear button-sm theme-control button-block justify-content-flex-start text-align-left"
+							role="menuitemradio"
+							aria-checked="false"
+							data-theme-to="high-contrast"
+							tabindex="-1"
+						>
+							<span class="theme-high-contrast margin-right-xxs">
+								<span
+									class="border theme-selector-icon display-inline-block has-body-background"
+									aria-hidden="true"
+								>
+									<svg class="svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14">
+										<rect width="22" height="14" class="has-fill-body-background" />
+										<rect x="5" y="5" width="12" height="4" class="has-fill-secondary" />
+										<rect x="5" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="8" y="2" width="2" height="1" class="has-fill-secondary" />
+										<rect x="11" y="2" width="3" height="1" class="has-fill-secondary" />
+										<rect x="1" y="1" width="2" height="2" class="has-fill-secondary" />
+										<rect x="5" y="10" width="7" height="2" rx="0.3" class="has-fill-primary" />
+										<rect x="19" y="1" width="2" height="2" rx="1" class="has-fill-secondary" />
+									</svg>
+								</span>
+							</span>
+							<span> High contrast </span>
+						</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+			</div>
+			<ul class="links" data-bi-name="footerlinks">
+				<li class="manage-cookies-holder" hidden=""></li>
+				<li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/principles-for-ai-generated-content"
+			data-bi-name="aiDisclaimer"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>AI Disclaimer</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/previous-versions/"
+			data-bi-name="archivelink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Previous Versions</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog"
+			data-bi-name="bloglink"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Blog</a
+		>
+	
+	</li> <li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/contribute"
+			data-bi-name="contributorGuide"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Contribute</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?LinkId=521839"
+			data-bi-name="privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://go.microsoft.com/fwlink/?linkid=2259814"
+			data-bi-name="consumer-health-privacy"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Consumer Health Privacy</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://learn.microsoft.com/en-us/legal/termsofuse"
+			data-bi-name="termsofuse"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Terms of Use</a
+		>
+	
+	</li><li>
+		
+		<a
+			data-mscc-ic="false"
+			href="https://www.microsoft.com/legal/intellectualproperty/Trademarks/"
+			data-bi-name="trademarks"
+			class=" external-link-indicator"
+			id=""
+			title=""
+			>Trademarks</a
+		>
+	
+	</li>
+				<li>&copy; Microsoft 2026</li>
+			</ul>
+		</footer>
+	</footer>
+			<noscript><img src="https://learn.microsoft.com/akam/13/pixel_73c42ef5?a=dD0zMDAyYWZmYjliODc1YWQ1MmE3ZGFmYmUyZDRmMDE2NzdjN2QyMDRmJmpzPW9mZg==" style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript></body>
+		</html>
