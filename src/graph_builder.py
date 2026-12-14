@@ -4,7 +4,7 @@ import re
 from time import perf_counter, sleep
 
 import networkx as nx
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 from langchain_core.prompts import ChatPromptTemplate
 
 from src.llm import get_llm, get_text
@@ -154,7 +154,10 @@ def parse_triplets(text: str) -> list[Triplet]:
         flags=re.IGNORECASE
     ).strip()
 
-    data = json.loads(text)
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        data = json.loads(text, strict=False)
 
     if not isinstance(data, list):
         raise ValueError("Expected a JSON array.")
@@ -181,10 +184,38 @@ class GraphBuilder:
             report=report.text
         )
 
-        response = self.llm.invoke(messages)
+        max_attempts = 3
 
-        return parse_triplets(get_text(response))
+        for attempt in range(1, max_attempts + 1):
 
+            try:
+                response = self.llm.invoke(messages)
+
+                triplets = parse_triplets(
+                    get_text(response)
+                )
+
+                return triplets
+
+            except (ValueError, ValidationError) as error:
+
+                print(
+                    f"  Attempt {attempt}/{max_attempts} "
+                    f"failed: {error}"
+                )
+
+                if attempt == max_attempts:
+                    raise
+
+                sleep(5)
+
+                messages = EXTRACTION_PROMPT.format_messages(
+                    report=report.text
+                )
+
+        raise RuntimeError(
+            f"Extraction failed for {report.id}"
+        )
     def add_triplet(self, triplet, report):
 
         # Evidence validation
