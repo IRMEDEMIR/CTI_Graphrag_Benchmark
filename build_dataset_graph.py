@@ -8,7 +8,7 @@ from src.graph_builder_v2 import GraphBuilderV2
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset", choices=["pilot", "benchmark"], required=True)
+    parser.add_argument("--dataset", choices=["pilot", "benchmark", "benchmark_v2"], required=True)
     parser.add_argument("--stage", choices=["v1", "v2"], required=True)
     args = parser.parse_args()
     config = get_dataset_config(args.dataset)

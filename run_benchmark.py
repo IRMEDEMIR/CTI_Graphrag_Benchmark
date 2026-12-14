@@ -109,7 +109,7 @@ def evaluate_checkpoint(path, manifest, questions, factory, delay=5):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--dataset', choices=['pilot','benchmark'], default='benchmark')
+    parser.add_argument('--dataset', choices=['pilot','benchmark','benchmark_v2'], default='benchmark')
     parser.add_argument('--system', choices=[*SYSTEMS,'all'], default='all')
     parser.add_argument('--run-id', required=True)
     parser.add_argument('--resume', action='store_true')

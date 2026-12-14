@@ -104,6 +104,15 @@ def main():
         benchmark.questions_path.exists()
     )
 
+    benchmark_v2 = get_dataset_config("benchmark_v2")
+    configs = [pilot, benchmark, benchmark_v2]
+    for field in ("reports_path", "questions_path", "graph_v1_path", "graph_v2_path", "baseline_graph_path", "results_dir"):
+        assert len({getattr(c, field) for c in configs}) == 3, field
+    assert benchmark_v2.reports_path.parent.name == "benchmark_v2"
+    assert benchmark_v2.graph_v1_path.parent.name == "benchmark_v2"
+    assert benchmark_v2.results_dir.name == "benchmark_v2"
+    assert benchmark_v2.baseline_graph_path == benchmark_v2.graph_v1_path
+    print("Benchmark V2 path isolation: PASSED")
     print("\nALL TESTS PASSED")
 
 

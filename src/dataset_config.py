@@ -64,19 +64,19 @@ def get_dataset_config(
             )
         )
 
-    if dataset == "benchmark":
+    if dataset in ("benchmark", "benchmark_v2"):
 
         data_dir = (
-            PROJECT_ROOT / "data" / "benchmark"
+            PROJECT_ROOT / "data" / dataset
         )
 
         graph_dir = (
             PROJECT_ROOT / "data" / "processed"
-            / "benchmark"
+            / dataset
         )
 
         return DatasetConfig(
-            name="benchmark",
+            name=dataset,
             role="independent_test",
 
             reports_path=data_dir / "cti_reports.json",
@@ -93,11 +93,11 @@ def get_dataset_config(
 
             results_dir=(
                 PROJECT_ROOT / "results"
-                / "experiments" / "benchmark"
+                / "experiments" / dataset
             )
         )
 
     raise ValueError(
         f"Unknown dataset: {dataset}. "
-        "Expected 'pilot' or 'benchmark'."
+        "Expected 'pilot', 'benchmark' or 'benchmark_v2'."
     )
