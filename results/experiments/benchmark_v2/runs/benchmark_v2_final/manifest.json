@@ -1,0 +1,28 @@
+{
+  "dataset": "benchmark_v2",
+  "dataset_role": "independent_test",
+  "systems": [
+    "classic",
+    "graph_v1",
+    "graph_v2"
+  ],
+  "k": 2,
+  "depth": 3,
+  "weights": [
+    0.7,
+    0.3,
+    0.0
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "embedding_model": "gemini-embedding-001",
+  "fingerprints": {
+    "reports": "e8085e41f4d4edfca3fc45155faee52fbb334c3fa9d00b66f284fd52b544516c",
+    "questions": "9d55c798e50c8604ee82004c6e5dd5548ad929362b32b6523c338f641b04fa51",
+    "graph_v1": "3376b4488daa6c18c117869b4740a6411df79ea08a74e301e8e1d12f1d17278f",
+    "graph_v2": "de75b8b5978b34ee11ca68d8f7815d35d56000b5f59950f1d97237e833c26c20"
+  },
+  "prompt_sha256": "91cf4fd65dd44c985a2d8a17ebd00e82b842936a0e24914b70a63efc10c739e6",
+  "question_count": 125,
+  "report_count": 50,
+  "runner_version": 1
+}
